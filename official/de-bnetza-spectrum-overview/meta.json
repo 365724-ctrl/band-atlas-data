@@ -1,0 +1,25 @@
+{
+ "id": "de-bnetza-spectrum-overview",
+ "country": "DE",
+ "publisher": "Bundesnetzagentur",
+ "what": "Übersicht Mobilfunkspektrum nach der Auktion 2019 (700 MHz to 3.6 GHz, who holds which block; marked valid to 31.12.2025 - the 800/1800/2600 MHz assignments were then extended, decisions of 13 June 2025)",
+ "url": "https://bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/Projekt2018/Frequenzen700bis3600_pdf.pdf?__blob=publicationFile&v=1",
+ "fetched": "2026-12-03T14:00:41Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/Projekt2018/Frequenzen700bis3600_pdf.pdf?__blob=publicationFile&v=1",
+   "name": "Frequenzen700bis3600_pdf.pdf",
+   "bytes": 180640,
+   "sha256": "d53d68c3f8445a1516332f27af1ef40d379f77fb5b9c16fc430c1dea936ca5bc",
+   "last_modified": "Thu, 03 Dec 2026 14:00:42 GMT",
+   "content_type": "application/pdf;charset=UTF-8"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/Projekt2018/Frequenzen700bis3600_pdf.pdf?__blob=publicationFile&v=1",
+ "changed": [],
+ "new": [
+  "Frequenzen700bis3600_pdf.pdf"
+ ]
+}
