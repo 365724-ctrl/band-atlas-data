@@ -1,3 +1,3 @@
-=== search (53 bytes)
-JSON object, keys: next_cursor, duration_ms, results
-results: 0 entries; first: -
+=== search (0 bytes)
+TEXT/HTML: 0 bytes
+
