@@ -4,7 +4,7 @@
  "publisher": "Ofcom",
  "what": "Frequency allocations: mobile and wireless broadband below 5 GHz, June 2024 (PDF; who holds which block, band by band) - for the spectrum chart",
  "url": "https://www.ofcom.org.uk/siteassets/resources/documents/manage-your-licence/mobile-wireless-and-broadband/2.3-3.4-ghz/frequency-allocations-mobile-and-broadband-below-5-ghz-june-2024.pdf",
- "fetched": "2026-12-03T15:01:21Z",
+ "fetched": "2026-12-03T15:19:11Z",
  "ok": false,
  "files": [],
  "error": "HTTPError: HTTP Error 403: Forbidden"

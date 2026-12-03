@@ -1,0 +1,11 @@
+{
+ "id": "at-rtr-tk-frequenzbuch",
+ "country": "AT",
+ "publisher": "RTR-GmbH (Telekom-Control-Kommission), Open Data",
+ "what": "tk_frequenzbuch: every mobile frequency range assigned by the TKK - holder, band, FDD downlink/uplink edges in Hz, start and expiry, coverage, tradable (ECC/EFIS structure; free work under section 7 UrhG, no restriction on use). For the Austria spectrum chart (P2 third batch).",
+ "url": "https://data.rtr.at/api/v1/tables/tk_frequenzbuch",
+ "fetched": "2026-12-03T15:19:11Z",
+ "ok": false,
+ "files": [],
+ "error": "HTTPError: HTTP Error 404: "
+}

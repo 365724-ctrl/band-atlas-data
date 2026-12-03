@@ -4,7 +4,7 @@
  "publisher": "Ofcom",
  "what": "The newest \"Frequency allocations: mobile and wireless broadband below 5 GHz\" PDF linked from Ofcom's below-5 GHz page",
  "url": "https://www.ofcom.org.uk/spectrum/frequencies/below-5ghz",
- "fetched": "2026-12-03T15:01:21Z",
+ "fetched": "2026-12-03T15:19:11Z",
  "ok": false,
  "files": [],
  "error": "HTTPError: HTTP Error 403: Forbidden"
