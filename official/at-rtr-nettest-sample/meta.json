@@ -1,0 +1,25 @@
+{
+ "id": "at-rtr-nettest-sample",
+ "country": "AT",
+ "publisher": "RTR-GmbH, RTR-NetTest open data (CC BY 4.0)",
+ "what": "Five recent 4G tests from the RTR-NetTest open-data search, to see which fields are published (operator, radio band, channel number) before using it as B-level measurement evidence (owner decision 12-03).",
+ "url": "https://www.netztest.at/RMBTStatisticServer/opentests/search?max_results=5&cat_technology=4G",
+ "fetched": "2026-12-03T15:32:03Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://www.netztest.at/RMBTStatisticServer/opentests/search?max_results=5&cat_technology=4G",
+   "name": "search",
+   "bytes": 53,
+   "sha256": "ca3989f986e42fcf6fbb1a87a6b2cefbcdbc4d3efbc79e180a061b6689440858",
+   "last_modified": null,
+   "content_type": "application/json;charset=UTF-8"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://m-cloud.netztest.at/RMBTStatisticServer/opentests/search?max_results=5&cat_technology=4G?max_results=5&cat_technology=4G",
+ "changed": [],
+ "new": [
+  "search"
+ ]
+}
