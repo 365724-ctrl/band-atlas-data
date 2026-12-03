@@ -87,13 +87,12 @@
    "cycle_days": 91
   },
   {
-   "id": "at-rtr-nettest-sample",
-   "country": "AT",
-   "publisher": "RTR-GmbH, RTR-NetTest open data (CC BY 4.0)",
-   "what": "Five recent 4G tests from the RTR-NetTest open-data search, to see which fields are published (operator, radio band, channel number) before using it as B-level measurement evidence (owner decision 12-03).",
-   "url": "https://www.netztest.at/RMBTStatisticServer/opentests/search?max_results=3",
-   "probe": true,
-   "cycle_days": 30
+   "id": "ie-comreg-23-06",
+   "country": "IE",
+   "publisher": "ComReg",
+   "what": "Multi Band Spectrum Award, Final Assignment Plan (ComReg 23/06, 12 Jan 2023): who holds which 700 MHz, 2.1 GHz, 2.3 GHz and 2.6 GHz blocks - for the Ireland spectrum chart (the ECO entry lists old and new 2.1 GHz assignments together).",
+   "url": "https://comreg.ie/publication-download/multi-band-spectrum-award-final-assignment-plan",
+   "cycle_days": 180
   }
  ]
 }
