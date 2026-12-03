@@ -1,0 +1,25 @@
+{
+ "id": "lu-cadastre-5g700",
+ "country": "LU",
+ "publisher": "Administration de l'environnement (geoportail.lu)",
+ "what": "Cadastre hertzien: 5G 700 MHz base stations >= 50 W (OGC API Features, GeoJSON) - which operators run 5G at 700 MHz",
+ "url": "https://features.geoportail.lu/collections/1930/items?limit=2000&f=json",
+ "fetched": "2026-12-03T15:01:21Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://features.geoportail.lu/collections/1930/items?limit=2000&f=json",
+   "name": "items",
+   "bytes": 845956,
+   "sha256": "d36f539337839e01ec95ebfbd458f51abbc8538e88e329555a1cec989dd5b5d4",
+   "last_modified": null,
+   "content_type": "application/json"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://features.geoportail.lu/collections/1930/items?limit=2000&f=json",
+ "changed": [],
+ "new": [
+  "items"
+ ]
+}

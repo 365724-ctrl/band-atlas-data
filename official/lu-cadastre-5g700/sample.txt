@@ -1,0 +1,2 @@
+=== items (845956 bytes)
+JSON object, keys: type, features, numberReturned, numberMatched, links, timeStamp
