@@ -1,0 +1,11 @@
+{
+ "id": "ie-comreg-23-06",
+ "country": "IE",
+ "publisher": "ComReg",
+ "what": "Multi Band Spectrum Award, Final Assignment Plan (ComReg 23/06, 12 Jan 2023): who holds which 700 MHz, 2.1 GHz, 2.3 GHz and 2.6 GHz blocks - for the Ireland spectrum chart (the ECO entry lists old and new 2.1 GHz assignments together).",
+ "url": "https://comreg.ie/publication-download/multi-band-spectrum-award-final-assignment-plan",
+ "fetched": "2026-12-03T16:00:49Z",
+ "ok": false,
+ "files": [],
+ "error": "HTTPError: HTTP Error 307: Temporary Redirect"
+}
