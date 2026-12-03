@@ -1,3 +1,3 @@
-=== tables.json (1245 bytes)
-JSON object, keys: data, message, status, timestamp, total_elements
-data: 90 entries; first: "MedKFTGAmpelliste"
+=== tk-freq.json (16779 bytes)
+JSON object, keys: data, message, status, timestamp, total_elements, version
+data: 37 entries; first: {"company": "A1 Telekom Austria Aktiengesellschaft", "betreiberid": 1522, "frequencyband": "1500 MHz (Band 75)", "duplex": false, "lowerfrequency": 1487000000, "higherfrequency": 1517000000, "downlinklowerfrequency": null, "downlinkhigherfrequency": null, "uplinklowerfrequency": null, "uplinkhigherfrequency": null, "startdate": "2020-10-19", "expiry": "2044-12-31", "coverage": "national", "tradable": true, "application": "Digital cellular", "rightofuseinfono": "RTRTK2610901"}

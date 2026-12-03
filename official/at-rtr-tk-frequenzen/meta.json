@@ -1,0 +1,25 @@
+{
+ "id": "at-rtr-tk-frequenzen",
+ "country": "AT",
+ "publisher": "RTR-GmbH (Telekom-Control-Kommission), Open Data",
+ "what": "Second candidate table name in the RTR open-data API list (tk_frequenzen) for the assigned mobile frequencies.",
+ "url": "https://data.rtr.at/api/v1/tables/tk_frequenzen",
+ "fetched": "2026-12-03T15:22:42Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://data.rtr.at/api/v1/tables/tk_frequenzen",
+   "name": "tk_frequenzen.json",
+   "bytes": 16779,
+   "sha256": "863c90a265b0ef828b33e244141809bd14a093025a029e6cbc4523399c06f8cf",
+   "last_modified": null,
+   "content_type": "application/json"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://data.rtr.at/api/v1/tables/tk_frequenzen.json",
+ "changed": [],
+ "new": [
+  "tk_frequenzen.json"
+ ]
+}
