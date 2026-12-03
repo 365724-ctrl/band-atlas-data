@@ -61,6 +61,14 @@
    "what": "Übersicht Mobilfunkspektrum nach der Auktion 2019 (700 MHz to 3.6 GHz, who holds which block; marked valid to 31.12.2025 - the 800/1800/2600 MHz assignments were then extended, decisions of 13 June 2025)",
    "url": "https://bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/Projekt2018/Frequenzen700bis3600_pdf.pdf?__blob=publicationFile&v=1",
    "cycle_days": 91
+  },
+  {
+   "id": "lu-cadastre-5g700",
+   "country": "LU",
+   "publisher": "Administration de l'environnement (geoportail.lu)",
+   "what": "Cadastre hertzien: 5G 700 MHz base stations >= 50 W (OGC API Features, GeoJSON) - which operators run 5G at 700 MHz",
+   "url": "https://features.geoportail.lu/collections/1930/items?limit=2000&f=json",
+   "cycle_days": 91
   }
  ]
 }
