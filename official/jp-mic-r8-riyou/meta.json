@@ -1,0 +1,25 @@
+{
+ "id": "jp-mic-r8-riyou",
+ "country": "JP",
+ "publisher": "MIC (総務省 移動通信課)",
+ "what": "令和8年度 携帯電話及び全国BWAに係る電波の利用状況調査の結果 (October 2026): p.6 移動通信システム用周波数の割当状況 (assignments per operator and band)",
+ "url": "https://www.soumu.go.jp/main_content/001098797.pdf",
+ "fetched": "2026-12-03T23:59:04Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://www.soumu.go.jp/main_content/001098797.pdf",
+   "name": "001098797.pdf",
+   "bytes": 3942257,
+   "sha256": "715d1e0f3f951529f78b186e3357074fc7b9cbe607ae0f19d72673de87144873",
+   "last_modified": "Fri, 30 Oct 2026 05:18:18 GMT",
+   "content_type": "application/pdf"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.soumu.go.jp/main_content/001098797.pdf",
+ "changed": [],
+ "new": [
+  "001098797.pdf"
+ ]
+}
