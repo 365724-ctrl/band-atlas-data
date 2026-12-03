@@ -93,6 +93,22 @@
    "what": "Multi Band Spectrum Award, Final Assignment Plan (ComReg 23/06, 12 Jan 2023): who holds which 700 MHz, 2.1 GHz, 2.3 GHz and 2.6 GHz blocks - for the Ireland spectrum chart (the ECO entry lists old and new 2.1 GHz assignments together).",
    "url": "https://www.comreg.ie/media/2023/01/ComReg-2306.pdf",
    "cycle_days": 180
+  },
+  {
+   "id": "itu-e212-mnc-2023",
+   "country": "INT",
+   "publisher": "ITU TSB",
+   "what": "List of Mobile Network Codes (MNC) for the international identification plan, annex to ITU Operational Bulletin No. 1280 (position on 15 November 2023): MCC + MNC per network, by country",
+   "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+   "cycle_days": 180
+  },
+  {
+   "id": "jp-mic-r8-riyou",
+   "country": "JP",
+   "publisher": "MIC (総務省 移動通信課)",
+   "what": "令和8年度 携帯電話及び全国BWAに係る電波の利用状況調査の結果 (October 2026): p.6 移動通信システム用周波数の割当状況 (assignments per operator and band)",
+   "url": "https://www.soumu.go.jp/main_content/001098797.pdf",
+   "cycle_days": 180
   }
  ]
 }
