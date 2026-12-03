@@ -75,7 +75,15 @@
    "country": "AT",
    "publisher": "RTR-GmbH (Telekom-Control-Kommission), Open Data",
    "what": "tk_frequenzbuch: every mobile frequency range assigned by the TKK - holder, band, FDD downlink/uplink edges in Hz, start and expiry, coverage, tradable (ECC/EFIS structure; free work under section 7 UrhG, no restriction on use). - first the list of tables of the RTR open-data API (the 2016 table address now answers 404). For the Austria spectrum chart (P2 third batch).",
-   "url": "https://data.rtr.at/api/v1/tables/",
+   "url": "https://data.rtr.at/api/v1/tables/tk-freq",
+   "cycle_days": 91
+  },
+  {
+   "id": "at-rtr-tk-frequenzen",
+   "country": "AT",
+   "publisher": "RTR-GmbH (Telekom-Control-Kommission), Open Data",
+   "what": "Second candidate table name in the RTR open-data API list (tk_frequenzen) for the assigned mobile frequencies.",
+   "url": "https://data.rtr.at/api/v1/tables/tk_frequenzen",
    "cycle_days": 91
   }
  ]
