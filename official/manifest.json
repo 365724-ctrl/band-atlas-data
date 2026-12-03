@@ -85,6 +85,24 @@
    "what": "Second candidate table name in the RTR open-data API list (tk_frequenzen) for the assigned mobile frequencies.",
    "url": "https://data.rtr.at/api/v1/tables/tk_frequenzen",
    "cycle_days": 91
+  },
+  {
+   "id": "at-rtr-nettest-sample",
+   "country": "AT",
+   "publisher": "RTR-GmbH, RTR-NetTest open data (CC BY 4.0)",
+   "what": "Five recent 4G tests from the RTR-NetTest open-data search, to see which fields are published (operator, radio band, channel number) before using it as B-level measurement evidence (owner decision 12-03).",
+   "url": "https://www.netztest.at/RMBTStatisticServer/opentests/search?max_results=5&cat_technology=4G",
+   "probe": true,
+   "cycle_days": 30
+  },
+  {
+   "id": "at-rtr-nettest-opendata-page",
+   "country": "AT",
+   "publisher": "RTR-GmbH, RTR-NetTest",
+   "what": "The RTR-NetTest open-data page (field list and download links).",
+   "url": "https://www.netztest.at/en/Opendata",
+   "probe": true,
+   "cycle_days": 30
   }
  ]
 }
