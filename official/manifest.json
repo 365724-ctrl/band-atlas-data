@@ -141,6 +141,14 @@
    "what": "4.9GHz帯における第５世代移動通信システムの普及のための特定基地局の開設計画の認定 (資料40-1, Dec 2024): SoftBank 4900-5000 MHz and the 3.6-4.1 GHz layout",
    "url": "https://www.soumu.go.jp/main_content/000998814.pdf",
    "cycle_days": 365
+  },
+  {
+   "id": "kr-msit-2024-mobile-assignments",
+   "country": "KR",
+   "publisher": "MSIT / spectrummap.kr (과학기술정보통신부 주파수맵)",
+   "cycle_days": 180,
+   "url": "https://spectrummap.kr/images/pdf/frequency_2_2_4.pdf",
+   "what": "이동통신 사업자 주파수 할당현황 (2024. 06): band-by-band chart of the frequencies assigned to SKT, KT and LGU+ (800/900 MHz to 3.5 GHz)"
   }
  ]
 }
