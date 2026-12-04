@@ -21,3 +21,4 @@ Fetched by `.github/workflows/fetch-official.yml` from the addresses in `manifes
 | `jp-mic-2026-06-per-operator` | JP | 携帯電話事業者等の周波数帯ごとの利用状況 (June 2026): per operator, the assigned width in each band, base stations, coverage | ok | 2026-12-04 | Mon, 01 Jun 2026 08:00:09 GMT |
 | `jp-mic-2023-700-rakuten` | JP | 700MHz帯における移動通信システムの普及のための特定基地局の開設計画の認定について (参考, Oct 2023): the 3 MHz x 2 assignment to Rakuten Mobile | ok | 2026-12-04 | Fri, 18 Oct 2024 00:52:35 GMT |
 | `jp-mic-2024-49ghz` | JP | 4.9GHz帯における第５世代移動通信システムの普及のための特定基地局の開設計画の認定 (資料40-1, Dec 2024): SoftBank 4900-5000 MHz and the 3.6-4.1 GHz layout | ok | 2026-12-04 | Wed, 26 Mar 2025 00:58:36 GMT |
+| `kr-msit-2024-mobile-assignments` | KR | 이동통신 사업자 주파수 할당현황 (2024. 06): band-by-band chart of the frequencies assigned to SKT, KT and LGU+ (800/900 MHz to 3.5 GHz) | ok | 2026-12-04 | Sat, 31 Aug 2024 14:30:12 GMT |

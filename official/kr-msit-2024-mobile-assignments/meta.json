@@ -1,0 +1,25 @@
+{
+ "id": "kr-msit-2024-mobile-assignments",
+ "country": "KR",
+ "publisher": "MSIT / spectrummap.kr (과학기술정보통신부 주파수맵)",
+ "what": "이동통신 사업자 주파수 할당현황 (2024. 06): band-by-band chart of the frequencies assigned to SKT, KT and LGU+ (800/900 MHz to 3.5 GHz)",
+ "url": "https://spectrummap.kr/images/pdf/frequency_2_2_4.pdf",
+ "fetched": "2026-12-04T00:44:16Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://spectrummap.kr/images/pdf/frequency_2_2_4.pdf",
+   "name": "frequency_2_2_4.pdf",
+   "bytes": 404715,
+   "sha256": "a25029ac9c314d751bde86bf437760974244bcbd7aaebb9af01bf4660b53ec5a",
+   "last_modified": "Sat, 31 Aug 2024 14:30:12 GMT",
+   "content_type": "application/pdf"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://spectrummap.kr/images/pdf/frequency_2_2_4.pdf",
+ "changed": [],
+ "new": [
+  "frequency_2_2_4.pdf"
+ ]
+}
