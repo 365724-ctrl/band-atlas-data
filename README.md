@@ -6,7 +6,11 @@
 - Also in Español <https://www.aiotrf.com/es/ai/band-atlas/> · Português <https://www.aiotrf.com/pt/ai/band-atlas/> · Français <https://www.aiotrf.com/fr/ai/band-atlas/> · Italiano <https://www.aiotrf.com/it/ai/band-atlas/>
 - Global IoT readiness index (172 countries): <https://www.aiotrf.com/en/ai/band-atlas/readiness/> · data checks: <https://www.aiotrf.com/en/ai/band-atlas/quality/>
 - Fewest-SKU planner: <https://www.aiotrf.com/en/ai/band-atlas/sku/> · multi-country project report: <https://www.aiotrf.com/en/ai/band-atlas/project/>
-- Maintained by [Hyper Nexus](https://www.aiotrf.com/en/) · data checked 2026-10-06 · synced here every day · every value carries a source with an evidence grade
+- Maintained by [Hyper Nexus](https://www.aiotrf.com/en/) · synced here every morning from the live site (the CSV files are rewritten from each release since 4 Dec 2026) · every value carries a source with an evidence grade
+
+## Contributing · 参与共建
+
+Spotted an error, or have an operator or regulator document, a field measurement or PSM/eDRX results? See [CONTRIBUTING.md](CONTRIBUTING.md), open an issue with a template, or use the form on the live site: <https://www.aiotrf.com/en/ai/band-atlas/contribute/> (中文 <https://www.aiotrf.com/ai/band-atlas/contribute/>). Accepted contributions are credited in the update log.
 
 ## Files
 

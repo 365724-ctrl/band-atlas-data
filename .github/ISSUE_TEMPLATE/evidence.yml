@@ -1,0 +1,51 @@
+name: "Evidence: a band, a network or a device · 提供证据"
+description: "An official document or a field measurement for a band a network uses (or does not use) · 某张网络在用（或不用）某个频段的官方文件或实测"
+title: "[evidence] <country> · <network> · <band>"
+labels: ["evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Official documents can confirm a record on their own; field measurements count as supporting evidence (several independent ones are needed).
+        谢谢！官方文件可以单独确认记录；实测算旁证（需要多次独立实测）。请遮住截图里的手机号、IMSI/IMEI 和精确位置。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Kind · 类型"
+      options:
+        - "Official document (operator / regulator) · 官方文件"
+        - "Screenshot of the band in engineering mode · 工程模式截图"
+        - "Drive-test or lab log · 路测或实验室日志"
+        - "PSM / eDRX measurement · PSM / eDRX 实测"
+        - "Device datasheet or approval · 型号规格书或认证"
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: "Country or region · 国家或地区"
+      placeholder: "IE"
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: "Network · 网络"
+      placeholder: "Eir"
+  - type: input
+    id: band
+    attributes:
+      label: "Band or device · 频段或型号"
+      placeholder: "B8 / n78 / EG25-G"
+  - type: input
+    id: link
+    attributes:
+      label: "Link to the document or file · 文件或截图链接"
+      placeholder: "https://"
+  - type: textarea
+    id: what
+    attributes:
+      label: "What it shows · 说明"
+      description: "Date of the measurement, device used, and anything else that helps · 测量日期、所用设备等"
+    validations:
+      required: true

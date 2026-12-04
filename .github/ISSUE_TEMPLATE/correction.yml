@@ -1,0 +1,17 @@
+name: "Correction · 纠错"
+description: "A verdict, a code, a date or a name that looks wrong · 判定、代码、日期或名称不对"
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page address · 页面地址"
+      placeholder: "https://www.aiotrf.com/en/ai/band-atlas/..."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong, and how you know · 哪里不对、依据是什么"
+      description: "One sentence is enough; a link to an official source helps most · 一句话即可，附官方来源最好"
+    validations:
+      required: true
