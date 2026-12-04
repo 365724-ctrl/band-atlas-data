@@ -1,0 +1,25 @@
+{
+ "id": "jp-mic-2024-49ghz",
+ "country": "JP",
+ "publisher": "MIC (総務省 移動通信課)",
+ "what": "4.9GHz帯における第５世代移動通信システムの普及のための特定基地局の開設計画の認定 (資料40-1, Dec 2024): SoftBank 4900-5000 MHz and the 3.6-4.1 GHz layout",
+ "url": "https://www.soumu.go.jp/main_content/000998814.pdf",
+ "fetched": "2026-12-04T00:05:20Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://www.soumu.go.jp/main_content/000998814.pdf",
+   "name": "000998814.pdf",
+   "bytes": 695350,
+   "sha256": "e6c6fb3abeb7ad979a0dc2a9bfc916c2611843b4522c60e9cfe05a1a1281057f",
+   "last_modified": "Wed, 26 Mar 2025 00:58:36 GMT",
+   "content_type": "application/pdf"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.soumu.go.jp/main_content/000998814.pdf",
+ "changed": [],
+ "new": [
+  "000998814.pdf"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "jp-kddi-toranomaki-2022-freq",
+ "country": "JP",
+ "publisher": "KDDI (Telecom 関連情報ファイル 2022)",
+ "what": "国内における周波数利用状況（移動通信）, as of 31 May 2022: every operator's FDD/TDD ranges in MHz, 700 MHz to 28 GHz",
+ "url": "https://KDDI.com/extlib/files/corporate/teletora/pdf/kddi_toranomaki2022_part4_05.pdf",
+ "fetched": "2026-12-04T00:05:20Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://KDDI.com/extlib/files/corporate/teletora/pdf/kddi_toranomaki2022_part4_05.pdf",
+   "name": "kddi_toranomaki2022_part4_05.pdf",
+   "bytes": 895708,
+   "sha256": "d6bdef006e8b2b823994fc231907a9bdba44be1f12cb74646b590e26f9b4c423",
+   "last_modified": "Tue, 13 Sep 2022 01:21:13 GMT",
+   "content_type": "application/pdf"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.kddi.com/extlib/files/corporate/teletora/pdf/kddi_toranomaki2022_part4_05.pdf",
+ "changed": [],
+ "new": [
+  "kddi_toranomaki2022_part4_05.pdf"
+ ]
+}

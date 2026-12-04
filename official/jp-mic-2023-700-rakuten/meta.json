@@ -1,0 +1,25 @@
+{
+ "id": "jp-mic-2023-700-rakuten",
+ "country": "JP",
+ "publisher": "MIC (総務省 移動通信課)",
+ "what": "700MHz帯における移動通信システムの普及のための特定基地局の開設計画の認定について (参考, Oct 2023): the 3 MHz x 2 assignment to Rakuten Mobile",
+ "url": "https://www.soumu.go.jp/main_content/000973133.pdf",
+ "fetched": "2026-12-04T00:05:20Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://www.soumu.go.jp/main_content/000973133.pdf",
+   "name": "000973133.pdf",
+   "bytes": 1204945,
+   "sha256": "d8aca860e878425d3ffa6c7519b2f04f30ebb7b3a70a48d83af132dc616cd6f3",
+   "last_modified": "Fri, 18 Oct 2024 00:52:35 GMT",
+   "content_type": "application/pdf"
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.soumu.go.jp/main_content/000973133.pdf",
+ "changed": [],
+ "new": [
+  "000973133.pdf"
+ ]
+}
