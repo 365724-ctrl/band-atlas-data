@@ -5,7 +5,7 @@ US,United States,U.S. Cellular,LTE-M,commercial,gsma-iot
 US,United States,Verizon,LTE-M,commercial,gsma-iot
 US,United States,T-Mobile,NB-IoT,commercial,gsma-iot
 US,United States,Verizon,NB-IoT,commercial,gsma-iot
-US,United States,AT&T,NB-IoT,shut down 2025-Q1,lr-att-nb;cp-att-nb
+US,United States,AT&T,NB-IoT,shut down 2025-Q1,gsma-iot
 CA,Canada,Bell,LTE-M,commercial,gsma-iot
 CA,Canada,Rogers,LTE-M,commercial,gsma-iot
 CA,Canada,Telus,LTE-M,commercial,gsma-iot

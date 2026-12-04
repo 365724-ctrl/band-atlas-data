@@ -9,10 +9,10 @@ NZ,spark-nz,3G,2026-03-31,off,dcd-spark-3g
 NL,vodafone-nl,3G,2020-01,off,bright-2g
 NL,kpn,3G,2022-03,off,totaltele-kpn
 NL,odido,2G,2023-06,off,acm-2g3g
-NL,odido,3G,2026-08,planned,emerce-odido
+NL,odido,3G,2026-08,planned,odido-3g-2026
 NL,kpn,2G,2027-12-01,planned,bright-2g
 PL,tmobile-pl,3G,2023-04,off,telepolis-pl
-PL,orange-pl,3G,2025-12,planned,telepolis-pl
+PL,orange-pl,3G,2025-11,off,gsmmaniak-orange-3g
 PL,play-pl,3G,2026-12,planned,prepaid-pl
 BR,,2G/3G (expected nationwide),2028,planned,teletime-br
 IN,airtel,3G,2020-03,off,telenet-airtel
@@ -22,10 +22,10 @@ SG,singtel,3G,2024-11,off,abi-3g-sg
 SG,starhub,3G,2024-11,off,abi-3g-sg
 IT,vodafone-it,3G,2021-02,off,sostariffe-3g-it
 IT,tim-it,3G,2022-10-15,off,sostariffe-3g-it
-IT,windtre-it,3G,2025-12,planned,comparasemplice-3g
+IT,windtre-it,3G,2025-12,planned,tecnoandroid-windtre-2026
 ES,vodafone-es,3G,2024,off,xataka-3g-es
 ES,movistar-es,3G,2027,planned,xataka-3g-es
-ES,movistar-es,2G,2026,planned,bandaancha-mov
+ES,movistar-es,2G,2027,planned,telefonica-q1-2026
 ES,masorange-es,3G,2027-12-31,planned,roams-masorange
 ES,masorange-es,2G,2030-12-31,planned,roams-masorange
 CA,rogers-ca,3G,2025,off,ms-3g-ca
@@ -63,7 +63,7 @@ IL,,2G,2025-12-31,off,partner-sunset
 IL,,3G,2025-12-31,off,partner-sunset
 GB,ee,3G,2024,off,csl-uk
 GB,vodafone,3G,2024,off,csl-uk
-GB,three,3G,2024,off,csl-uk
+GB,three,3G,2025-11-27,off,ispreview-three-3g
 GB,o2,3G,2026-03,off,csl-uk
 GB,,2G (all operators),2033,planned,csl-uk
 KR,kt,2G,2012,off,yonhap-2g
@@ -74,5 +74,12 @@ KR,skt,3G,2027,planned,mt-3g
 CN,china-telecom,"3G (CDMA, Yunnan first)",2020-06,off,ithome-cu
 CN,china-mobile,2G (900/1800 MHz licence ends),2025-12-31,off,jiemian
 CN,china-unicom,3G (Zhejiang),2026-06-15,off,itsb-3g
-JP,NTT Docomo,NB-IoT,2020,off,eseye-nb
-US,AT&T,NB-IoT,2025-Q1,off,lr-att-nb;cp-att-nb
+GB,ee,2G,2029-05,planned,ofcom-uk-2g
+GB,o2,2G,2029,planned,ofcom-uk-2g
+GB,vodafone,2G,2030,planned,ofcom-uk-2g
+TR,,2G (all operators),2026,planned,cullen-mena-2023
+TR,,3G (all operators),2029,planned,cullen-mena-2023
+RW,,3G (all networks),2027-06-30,planned,minict-rw-3g-2027
+MU,,3G (all networks),2028,planned,icta-mu-3g-2026
+TN,,3G (all networks),2027,planned,osiris-tn-3g-2027
+ZA,,2G/3G (all networks),2027-12-31,planned,techcentral-za-sunset-2025

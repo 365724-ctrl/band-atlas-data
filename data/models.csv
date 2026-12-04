@@ -1,40 +1,416 @@
 ﻿id,name,vendor,kind,category,region,lte_bands,nr_bands,umts_bands,gsm_mhz,sources
-e5576-320,Huawei E5576-320,Huawei,module,MiFi · Cat 4,"Pocket Wi-Fi · Europe, Asia and Africa version",B1 B3 B7 B8 B20 B28 B38,,B1/B8,,lteanb-e5576 mall-e5576
-e5577-320,Huawei E5577-320,Huawei,module,MiFi · Cat 4,"Pocket Wi-Fi with display · Europe, Asia and Middle East version",B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,,vms-e5577 ubb-e5577
-m7350,TP-Link M7350,TP-Link,module,MiFi · Cat 4,Pocket Wi-Fi · Europe and Asia-Pacific version,B1 B3 B7 B8 B20,,B1/B8,850/900/1800/1900,eds-m7350 tfg-m7350
-m7450,TP-Link M7450,TP-Link,module,MiFi · Cat 6,Pocket Wi-Fi · European version,B1 B3 B7 B8 B20 B38 B40 B41,,B1/B8,,ocuk-m7450 eds-m7350
-rm520n-gl,Quectel RM520N-GL,Quectel,module,5G Sub-6,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B66 B71 B34 B38 B39 B40 B41 B42 B43 B48,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n70 n71 n75 n76 n77 n78 n79,B1/B2/B4/B5/B8/B19,,q-rm520n sixfab-rm520n
-eg912u-gl,Quectel EG912U-GL,Quectel,module,Cat 1 bis,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B66 B34 B38 B39 B40 B41,,,850/900/1800/1900,q-eg912u qpy-eg912u
-bg77,Quectel BG77,Quectel,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg-intro erf-bg77
-bg770a-gl,Quectel BG770A-GL,Quectel,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-bg770a erf-bg77xa
-eg25-g,Quectel EG25-G,Quectel,module,Cat 4,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,q-eg25g erf-eg25g
-sim7600g-h,SIMCom SIM7600G-H,SIMCom,module,Cat 4,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B34 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,sc-7600gh avnet-7600gh
-bg95-m3,Quectel BG95-M3,Quectel,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,q-bg95 cnx-bg95
-eg915u-eu,Quectel EG915U-EU,Quectel,module,Cat 1 bis,"EMEA, Australia, New Zealand, Brazil",B1 B3 B5 B7 B8 B20 B28,,,850/900/1800/1900,q-eg915u mct-eg915u
-sara-r510m8s,u-blox SARA-R510M8S,u-blox,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-r5ds macnica-r510
-nrf9160,Nordic nRF9160,Nordic Semiconductor,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B66,,,,nordic-9160 digikey-9160
-ec25-e,Quectel EC25-E,Quectel,module,Cat 4,EMEA,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,q-ec25 erf-ec25e
-ec200u-eu,Quectel EC200U-EU,Quectel,module,Cat 1 bis,EMEA,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,q-ec200u lm-ec200u
-a7670e,SIMCom A7670E,SIMCom,module,Cat 1,EMEA and parts of Asia,B1 B3 B5 B7 B8 B20,,,900/1800,sc-a7670 erf-a7670e
-sim7080g,SIMCom SIM7080G,SIMCom,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,sc-7080g macnica-7080g
-bg96,Quectel BG96,Quectel,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B39,,,850/900/1800/1900,q-bg96 avnet-bg96
-eg21-g,Quectel EG21-G,Quectel,module,Cat 1,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,q-eg21g mct-eg21g
-lara-r6001d,u-blox LARA-R6001D,u-blox,module,Cat 1,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B26 B28 B38 B39 B40 B41,,B1/B2/B5/B8,850/900/1800/1900,ub-lara-r6 erf-lara-r6
-me910c1-ww,Telit ME910C1-WW,Telit Cinterion,module,LTE-M / NB-IoT,global,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B26 B28,,,850/900/1800/1900,telit-me910c1 sectron-me910c1
-rg255c-gl,Quectel RG255C-GL,Quectel,module,5G RedCap,global,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B66 B70 B71 B34 B38 B39 B40 B41 B42 B43 B48,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78 n79,,,q-rg255c tmo-rg255c
-trb140-0,Teltonika TRB140 (0*****),Teltonika,module,DTU / Gateway · Cat 4,"DTU / industrial gateway · Europe, Middle East, Africa, Korea, Thailand",B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,900/1800,tn-trb140 tn-trb140-ds mx-trb140
-trb140-1,Teltonika TRB140 (1*****),Teltonika,module,DTU / Gateway · Cat 4,"DTU / industrial gateway · South America, Australia, New Zealand",B1 B2 B3 B4 B5 B7 B8 B28 B40,,,,tn-trb140-ds pt-trb140
-rutx12-0,Teltonika RUTX12 (0*****),Teltonika,module,Industrial router · Cat 6,"Dual-modem industrial router · Europe, Middle East, Africa, Australia, APAC, Brazil, Malaysia",B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rutx12
-rutx12-1,Teltonika RUTX12 (1*****),Teltonika,module,Industrial router · Cat 6,Dual-modem industrial router · North America,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,B2/B4/B5,,tn-rutx12
-fmc130-me3,Teltonika FMC130-ME3,Teltonika,module,Vehicle tracker · Cat 1,Vehicle tracker · Europe and most of the world,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,tt-fmc130 tt-fmc130-ds vk-fmc130
-fmc130-mcib0,Teltonika FMC130-MCIB0,Teltonika,module,Vehicle tracker · Cat 1,Vehicle tracker · Latin America,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,tt-fmc130 tt-fmc130-ds
-ec25-af,Quectel EC25-AF,Quectel,module,Cat 4,North America,B2 B4 B5 B12 B13 B14 B66 B71,,B2/B4/B5,,q-ec25 mouser-ec25 erf-ec25af
-ec25-eux,Quectel EC25-EUX,Quectel,module,Cat 4,Europe (with B28),B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,,q-ec25 mouser-ec25
-ec25-mx,Quectel EC25-MX,Quectel,module,Cat 4,Mexico,B2 B4 B5 B7 B28 B66,,B2/B4/B5,,dt-ec25-var mouser-ec25
-ec25-au,Quectel EC25-AU,Quectel,module,Cat 4,"Australia, New Zealand, Latin America",B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,dt-ec25-var mouser-ec25
-e3372h-320,Huawei E3372h-320,Huawei,module,Dongle · Cat 4,"USB dongle · Europe, Asia-Pacific and most of the world",B1 B3 B7 B8 B20 B28,,B1/B8,850/900/1800/1900,gcf-e3372h320 so-e3372h320
-usr-g771-e,USR IOT USR-G771-E,USR IOT,module,DTU · Cat 1,RS232/RS485 DTU · Europe,B1 B3 B7 B8 B20 B28,,,,gt-g771e
-usr-dr154-e,USR IOT USR-DR154-E,USR IOT,module,DTU · Cat 1,Lipstick-size RS485 DTU · international version,B1 B3 B5 B7 B8 B20 B28,,,,usr-dr154-ds sos-dr154e
-mf833v,MF833V,Hyper Nexus,ours,LTE Cat 4,Hyper Nexus dongle,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,,,hn-products
-dongle-400,Dongle 400,Hyper Nexus,ours,LTE Cat 4,Hyper Nexus dongle,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,,,hn-products
-f40,F40,Hyper Nexus,ours,5G RedCap,Hyper Nexus dongle,B1 B3 B5 B8 B28 B34 B38 B39 B40 B41,n1 n3 n5 n8 n28 n41 n78,,,hn-products
+e5576-320,Huawei E5576-320,Huawei,module,MiFi · Cat 4,,B1 B3 B7 B8 B20 B28 B38,,,,lteanb-e5576 mall-e5576
+e5577-320,Huawei E5577-320,Huawei,module,MiFi · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,vms-e5577 ubb-e5577
+m7350,TP-Link M7350,TP-Link,module,MiFi · Cat 4,,B1 B3 B7 B8 B20,,,,eds-m7350 tfg-m7350
+m7450,TP-Link M7450,TP-Link,module,MiFi · Cat 6,,B1 B3 B7 B8 B20 B38 B40 B41,,,,ocuk-m7450 eds-m7350
+rm520n-gl,Quectel RM520N-GL,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n70 n71 n75 n76 n77 n78 n79,,,q-rm520n sixfab-rm520n
+eg912u-gl,Quectel EG912U-GL,Quectel,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B34 B38 B39 B40 B41 B66,,,,q-eg912u qpy-eg912u
+bg77,Quectel BG77,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg-intro erf-bg77
+bg770a-gl,Quectel BG770A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-bg770a erf-bg77xa
+eg25-g,Quectel EG25-G,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,,,q-eg25g erf-eg25g
+sim7600g-h,SIMCom SIM7600G-H,SIMCom,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B34 B38 B39 B40 B41 B66,,,,sc-7600gh avnet-7600gh
+bg95-m3,Quectel BG95-M3,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg95 cnx-bg95
+eg915u-eu,Quectel EG915U-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,q-eg915u mct-eg915u
+sara-r510m8s,u-blox SARA-R510M8S,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-r5ds macnica-r510
+nrf9160,Nordic nRF9160,Nordic Semiconductor,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B66,,,,nordic-9160 digikey-9160
+ec25-e,Quectel EC25-E,Quectel,module,Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,,,q-ec25 erf-ec25e
+ec200u-eu,Quectel EC200U-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,,q-ec200u lm-ec200u
+a7670e,SIMCom A7670E,SIMCom,module,Cat 1,,B1 B3 B5 B7 B8 B20,,,,sc-a7670 erf-a7670e
+sim7080g,SIMCom SIM7080G,SIMCom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,sc-7080g macnica-7080g
+bg96,Quectel BG96,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B39,,,,q-bg96 avnet-bg96
+eg21-g,Quectel EG21-G,Quectel,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,,,q-eg21g mct-eg21g
+lara-r6001d,u-blox LARA-R6001D,u-blox,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B26 B28 B38 B39 B40 B41,,,,ub-lara-r6 erf-lara-r6
+me910c1-ww,Telit ME910C1-WW,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B26 B28,,,,telit-me910c1 sectron-me910c1
+rg255c-gl,Quectel RG255C-GL,Quectel,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B70 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78 n79,,,q-rg255c tmo-rg255c
+trb140-0,Teltonika TRB140 (0*****),Teltonika,module,DTU / Gateway · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,tn-trb140 tn-trb140-ds mx-trb140
+trb140-1,Teltonika TRB140 (1*****),Teltonika,module,DTU / Gateway · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,,,tn-trb140-ds pt-trb140
+rutx12-0,Teltonika RUTX12 (0*****),Teltonika,module,Industrial router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,,tn-rutx12
+rutx12-1,Teltonika RUTX12 (1*****),Teltonika,module,Industrial router · Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,,,tn-rutx12
+fmc130-me3,Teltonika FMC130-ME3,Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,tt-fmc130 tt-fmc130-ds vk-fmc130
+fmc130-mcib0,Teltonika FMC130-MCIB0,Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,,tt-fmc130 tt-fmc130-ds
+ec25-af,Quectel EC25-AF,Quectel,module,Cat 4,,B2 B4 B5 B12 B13 B14 B66 B71,,,,q-ec25 mouser-ec25 erf-ec25af
+ec25-eux,Quectel EC25-EUX,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,q-ec25 mouser-ec25
+ec25-mx,Quectel EC25-MX,Quectel,module,Cat 4,,B2 B4 B5 B7 B28 B66,,,,dt-ec25-var mouser-ec25
+ec25-au,Quectel EC25-AU,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,,,dt-ec25-var mouser-ec25
+e3372h-320,Huawei E3372h-320,Huawei,module,Dongle · Cat 4,,B1 B3 B7 B8 B20 B28,,,,gcf-e3372h320 so-e3372h320
+usr-g771-e,USR IOT USR-G771-E,USR IOT,module,DTU · Cat 1,,B1 B3 B7 B8 B20 B28,,,,gt-g771e
+usr-dr154-e,USR IOT USR-DR154-E,USR IOT,module,DTU · Cat 1,,B1 B3 B5 B7 B8 B20 B28,,,,usr-dr154-ds sos-dr154e
+td191-b,JACS TD191-B,JACS Solutions,module,USB dongle · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B17 B20 B39 B41 B66 B71,,B1/B2/B4/B5/B8,850/900/1800/1900,jacs-td191b jacs-td191b-ds
+eg800k-eu,Quectel EG800K-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,q-eg800k-spec
+eg800k-cn,Quectel EG800K-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-eg800k-spec
+ec800k-cn,Quectel EC800K-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-ec800k-cn-spec
+e3372-325,Huawei E3372-325,Huawei,module,USB dongle,,B1 B3 B7 B8 B20 B28 B38 B40,,B1/B8,,hw-e3372-325-pd
+ec200a-au,Quectel EC200A-AU,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40 B66,,B1/B2/B4/B5/B8,850/900/1800/1900,quectel-ec200a-au quectel-ec200a-spec
+ec200a-eu,Quectel EC200A-EU,Quectel,module,Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,900/1800,quectel-ec200a-spec
+ec200a-cn,Quectel EC200A-CN,Quectel,module,Cat 4,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,B1/B5/B8,900/1800,quectel-ec200a-spec
+ec200a-el,Quectel EC200A-EL,Quectel,module,Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,,quectel-ec200a-spec
+ec200u-cn,Quectel EC200U-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,quectel-ec200u-spec14 q-ec200u
+ec200u-au,Quectel EC200U-AU,Quectel,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B28 B38 B40 B41 B66,,,850/900/1800/1900,quectel-ec200u-spec14 q-ec200u
+eg915u-la,Quectel EG915U-LA,Quectel,module,Cat 1 bis,,B2 B3 B4 B5 B7 B8 B28 B66,,,850/900/1800/1900,quectel-eg915u-doc
+eg915u-cn,Quectel EG915U-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,900/1800,quectel-eg915u-doc
+eg915n-eu,Quectel EG915N-EU,Quectel,module,Cat 1 bis,,B1 B3 B7 B8 B20,,,900/1800,quectel-eg915n-spec13
+eg915n-la,Quectel EG915N-LA,Quectel,module,Cat 1 bis,,B2 B3 B4 B5 B7 B8 B28 B66,,,850/900/1800/1900,quectel-eg915n-spec13
+eg915n-ea,Quectel EG915N-EA,Quectel,module,Cat 1 bis,,B1 B3 B7 B8 B20 B28,,,900/1800,quectel-eg915n-spec13
+bg95-m2,Quectel BG95-M2,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg-intro
+bg95-m4,Quectel BG95-M4,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B31 B66 B72 B73 B85,,,,q-bg-intro
+bg95-m5,Quectel BG95-M5,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,q-bg-intro
+bg95-m6,Quectel BG95-M6,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg-intro
+bg600l-m3,Quectel BG600L-M3,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,q-bg-intro
+a7670c,SIMCom A7670C,SIMCom,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,900/1800,simcom-a7670x-page sc-a7670
+a7670sa,SIMCom A7670SA,SIMCom,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B66,,,850/900/1800/1900,simcom-a7670x-page sc-a7670
+a7670g,SIMCom A7670G,SIMCom,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66,,,850/900/1800/1900,simcom-a7670g-spec
+a7672g,SIMCom A7672G,SIMCom,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66,,,850/900/1800/1900,simcom-a7670g-spec
+ec25-a,Quectel EC25-A,Quectel,module,Cat 4,,B2 B4 B12,,B2/B4/B5,,quectel-ec25-spec31
+ec25-v,Quectel EC25-V,Quectel,module,Cat 4,,B4 B13,,,,quectel-ec25-spec31
+ec25-j,Quectel EC25-J,Quectel,module,Cat 4,,B1 B3 B8 B18 B19 B26 B41,,B1/B6/B8/B19,,quectel-ec25-spec31
+ec25-ec,Quectel EC25-EC,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-ec25-spec31
+ec25-em,Quectel EC25-EM,Quectel,module,Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,900/1800,quectel-ec25-spec31
+eg95-na,Quectel EG95-NA,Quectel,module,Cat 4,,B2 B4 B5 B12 B13,,B2/B4/B5,,quectel-eg95-spec22
+eg95-nax,Quectel EG95-NAX,Quectel,module,Cat 4,,B2 B4 B5 B12 B13 B25 B26,,B2/B4/B5,,quectel-eg95-spec22
+eg95-aux,Quectel EG95-AUX,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B66,,B1/B2/B5/B8,850/900/1800/1900,quectel-eg95-spec22
+eg95-e,Quectel EG95-E,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-eg95-spec22
+eg95-ex,Quectel EG95-EX,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-eg95-spec22
+eg95-jp,Quectel EG95-JP,Quectel,module,Cat 4,,B1 B3 B8 B18 B19 B26 B41,,,,quectel-eg95-spec22
+eg91-na,Quectel EG91-NA,Quectel,module,Cat 1,,B2 B4 B5 B12 B13,,B2/B4/B5,,quectel-eg91-spec28
+eg91-vx,Quectel EG91-VX,Quectel,module,Cat 1,,B4 B13,,,,quectel-eg91-spec28
+eg91-nax,Quectel EG91-NAX,Quectel,module,Cat 1,,B2 B4 B5 B12 B13 B25 B26,,B2/B4/B5,,quectel-eg91-spec28
+eg91-aux,Quectel EG91-AUX,Quectel,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B66,,B1/B2/B5/B8,850/900/1800/1900,quectel-eg91-spec28
+eg91-e,Quectel EG91-E,Quectel,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-eg91-spec28
+eg91-ex,Quectel EG91-EX,Quectel,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-eg91-spec28
+eg91-jp,Quectel EG91-JP,Quectel,module,Cat 1,,B1 B3 B8 B18 B19 B26,,,,quectel-eg91-spec28
+lara-r6401,u-blox LARA-R6401,u-blox,module,Cat 1,,B2 B4 B5 B12 B13 B14 B66 B71,,,,ub-lara-r6
+lara-r6801,u-blox LARA-R6801,u-blox,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28,,B1/B2/B5/B8,850/900/1800/1900,ub-lara-r6
+lara-l6004,u-blox LARA-L6004,u-blox,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B26 B28 B38 B39 B40 B41,,B1/B2/B5/B8,850/900/1800/1900,ublox-lara-l6-summary
+lara-l6804d,u-blox LARA-L6804D,u-blox,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28,,B1/B2/B5/B8,850/900/1800/1900,ublox-lara-l6-summary
+lara-l6404,u-blox LARA-L6404,u-blox,module,Cat 4,,B2 B4 B5 B12 B13 B14 B66 B71,,,,ublox-lara-l6-summary
+lara-l6824d,u-blox LARA-L6824D,u-blox,module,Cat 4,,B1 B3 B19,,,,ublox-lara-l6-summary
+sara-r510s,u-blox SARA-R510S,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-r5ds
+sara-r500s,u-blox SARA-R500S,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-r5ds
+me910g1-ww,Telit Cinterion ME910G1-WW,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,telit-me910g1-page
+me910g1-w1,Telit Cinterion ME910G1-W1,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,telit-me910g1-page
+le910c1-wwx,Telit Cinterion LE910C1-WWX,Telit Cinterion,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B14 B18 B19 B20 B25 B26 B28,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,telit-le910cx-page
+le910c4-wwx,Telit Cinterion LE910C4-WWX,Telit Cinterion,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B14 B18 B19 B20 B25 B26 B28,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,telit-le910cx-page
+le910c1-eux,Telit Cinterion LE910C1-EUX,Telit Cinterion,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B3/B8,900/1800,telit-le910cx-page
+le910c1-nfx,Telit Cinterion LE910C1-NFX,Telit Cinterion,module,Cat 1,,B2 B4 B5 B12 B13 B14 B66 B71,,,,telit-le910cx-page
+le910c1-snx,Telit Cinterion LE910C1-SNX,Telit Cinterion,module,Cat 1,,B2 B4 B5 B12 B13 B66,,,,telit-le910cx-page
+le910c1-inx,Telit Cinterion LE910C1-INX,Telit Cinterion,module,Cat 1,,B1 B3 B5 B8 B40 B41,,,900/1800,telit-le910cx-page
+nrf9151,Nordic nRF9151,Nordic Semiconductor,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B65 B66 B85,,,,nordic-9151
+sim7070g,SIMCom SIM7070G,SIMCom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,simcom-sim7070g-page
+ma510-gl,Fibocom MA510-GL,Fibocom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,fibocom-ma510-page
+rm500q-gl,Quectel RM500Q-GL,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n66 n71 n77 n78 n79,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-5g-brochure
+rm502q-ae,Quectel RM502Q-AE,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n48 n66 n71 n77 n78 n79,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-5g-brochure quectel-rm502q-pr
+fm350-gl,Fibocom FM350-GL,Fibocom,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n20 n25 n28 n30 n38 n40 n41 n48 n66 n71 n77 n78 n79,B1/B2/B4/B5/B8,,fibocom-fm350-ds
+fg132-gl,Fibocom FG132-GL,Fibocom,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78,,,fibocom-fg132-page
+fn990a28,Telit Cinterion FN990A28,Telit Cinterion,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n71 n75 n76 n77 n78 n79,,,telit-fn990-page
+fn990a40,Telit Cinterion FN990A40,Telit Cinterion,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n71 n75 n76 n77 n78 n79,,,telit-fn990-page
+eg800q-eu,Quectel EG800Q-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,quectel-eg800q-doc
+eg800q-na,Quectel EG800Q-NA,Quectel,module,Cat 1 bis,,B2 B4 B5 B12 B13 B66,,,,quectel-eg800q-doc
+eg800q-nad,Quectel EG800Q-NAD,Quectel,module,Cat 1 bis,,B2 B4 B5 B12 B13 B25 B66 B71,,,,quectel-eg800q-doc
+eg800q-in,Quectel EG800Q-IN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B40 B41,,,,quectel-eg800q-doc
+eg810m-cn,Quectel EG810M-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,quectel-eg810m-spec13
+eg810m-eu,Quectel EG810M-EU,Quectel,module,Cat 1,,B1 B3 B5 B7 B8 B20 B28,,,,quectel-eg810m-spec13
+eg800g-cn,Quectel EG800G-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,quectel-eg800g-doc
+eg800g-eu,Quectel EG800G-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,quectel-eg800g-doc
+eg800g-la,Quectel EG800G-LA,Quectel,module,Cat 1 bis,,B2 B3 B4 B5 B7 B8 B28 B66,,,,quectel-eg800g-doc
+ec800m-cn,Quectel EC800M-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,quectel-ec800m-cn-spec12
+eg800ak-eu,Quectel EG800AK-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,quectel-eg800ak-doc
+mc610-eu,Fibocom MC610-EU,Fibocom,module,Cat 1 bis,,B1 B3 B7 B8 B20 B28,,,900/1800,fibocom-mc610-page
+mc610-gl,Fibocom MC610-GL,Fibocom,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B34 B38 B39 B40 B41 B66,,,850/900/1800/1900,fibocom-mc610-page
+l610-cn,Fibocom L610-CN,Fibocom,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,900/1800,fibocom-l610-page
+l610-gl,Fibocom L610-GL,Fibocom,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66,,,850/900/1800/1900,fibocom-l610-page
+ml307r,China Mobile IoT ML307R,China Mobile IoT (OneMO),module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,onemo-ml307r-hdm
+sim7600a-h,SIMCom SIM7600A-H,SIMCom,module,Cat 4,,B2 B4 B12,,B2/B5,,simcom-sim7600h-page simcom-sim7600h-pcie-spec
+sim7600v-h,SIMCom SIM7600V-H,SIMCom,module,Cat 4,,B2 B4 B5 B13,,,,simcom-sim7600h-page simcom-sim7600h-pcie-spec
+sim7600sa-h,SIMCom SIM7600SA-H,SIMCom,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40 B66,,B1/B2/B5/B8,850/900/1800/1900,simcom-sim7600h-page simcom-sim7600h-pcie-spec
+sim7600jc-h,SIMCom SIM7600JC-H,SIMCom,module,Cat 4,,B1 B3 B8 B18 B19 B26,,,,simcom-sim7600h-page simcom-sim7600h-pcie-spec
+sim7600e-h,SIMCom SIM7600E-H,SIMCom,module,Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,simcom-sim7600h-page simcom-sim7600h-spec2020
+sim7600na-h,SIMCom SIM7600NA-H,SIMCom,module,Cat 4,,B2 B4 B5 B12 B13 B14 B25 B26 B41 B66 B71,,,,simcom-sim7600h-page simcom-sim7600h-spec2020
+ec21-a,Quectel EC21-A,Quectel,module,Cat 1,,B2 B4 B12,,B2/B4/B5,,quectel-ec21-doc
+ec21-v,Quectel EC21-V,Quectel,module,Cat 1,,B4 B13,,,,quectel-ec21-doc
+ec21-aut,Quectel EC21-AUT,Quectel,module,Cat 1,,B1 B3 B5 B7 B28,,B1/B5,,quectel-ec21-doc
+ec21-au,Quectel EC21-AU,Quectel,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,quectel-ec21-doc
+ec21-aux,Quectel EC21-AUX,Quectel,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B4/B5/B8,850/900/1800/1900,quectel-ec21-doc
+ec21-kl,Quectel EC21-KL,Quectel,module,Cat 1,,B1 B3 B5 B7 B8,,,,quectel-ec21-doc
+ec21-e,Quectel EC21-E,Quectel,module,Cat 1,,B1 B3 B5 B7 B8 B20,,B1/B5/B8,900/1800,quectel-ec21-doc
+ec21-eu,Quectel EC21-EU,Quectel,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-ec21-doc
+ec21-eux,Quectel EC21-EUX,Quectel,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-ec21-doc
+ec21-ec,Quectel EC21-EC,Quectel,module,Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,quectel-ec21-doc
+ec21-j,Quectel EC21-J,Quectel,module,Cat 1,,B1 B3 B8 B18 B19 B26,,,,quectel-ec21-doc
+ec21-in,Quectel EC21-IN,Quectel,module,Cat 1,,B1 B3 B5 B8 B40 B41,,,,quectel-ec21-doc
+nl668-eau,Fibocom NL668-EAU,Fibocom,module,Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,850/900/1800,fibocom-nl668-page
+nl668-am,Fibocom NL668-AM,Fibocom,module,Cat 4,,B2 B4 B5 B12 B13 B17 B66 B71,,B2/B4/B5,,fibocom-nl668-page
+nl668-la,Fibocom NL668-LA,Fibocom,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B17 B28 B38 B40 B66,,B1/B2/B3/B4/B5/B8,850/900/1800/1900,fibocom-nl668-page
+nl668-jp,Fibocom NL668-JP,Fibocom,module,Cat 4,,B1 B3 B8 B11 B18 B19 B21 B26 B28 B41,,B1/B6/B8/B19,,fibocom-nl668-page
+nl668-cn,Fibocom NL668-CN,Fibocom,module,Cat 4,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,B1/B8,900/1800,fibocom-nl668-page
+eg06-e,Quectel EG06-E,Quectel,module,Cat 6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg06-spec20
+eg06-a,Quectel EG06-A,Quectel,module,Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B29 B30 B66,,B2/B4/B5,,quectel-eg06-spec20
+eg06-autl,Quectel EG06-AUTL,Quectel,module,Cat 6,,B3 B7 B28,,,,quectel-eg06-spec20
+eg06-ea,Quectel EG06-EA,Quectel,module,Cat 6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg06-spec20
+em06-e,Quectel EM06-E,Quectel,module,Cat 6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-em06-spec19
+em06-j,Quectel EM06-J,Quectel,module,Cat 6,,B1 B3 B8 B18 B19 B26 B28 B41,,B1/B3/B6/B8/B19,,quectel-em06-spec19
+em06-a,Quectel EM06-A,Quectel,module,Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B29 B30 B41 B66,,B2/B4/B5,,quectel-em06-spec19
+em05-cn,Quectel EM05-CN,Quectel,module,Cat 4,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,B1/B5/B8,,quectel-em05-spec17
+em05-e,Quectel EM05-E,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28 B38 B41,,B1/B8,,quectel-em05-spec17
+em05-g,Quectel EM05-G,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66 B71,,B1/B2/B4/B5/B6/B8/B19,,quectel-em05-spec17
+eg060k-ea,Quectel EG060K-EA,Quectel,module,Cat 6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg060k-spec14
+eg060k-na,Quectel EG060K-NA,Quectel,module,Cat 6,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B29 B30 B41 B48 B66 B71,,,,quectel-eg060k-spec14
+eg060k-la,Quectel EG060K-LA,Quectel,module,Cat 6,,B2 B4 B5 B7 B8 B25 B28 B42 B43 B66,,B2/B4/B5/B8,,quectel-eg060k-spec14
+eg060k-jp,Quectel EG060K-JP,Quectel,module,Cat 6,,B1 B3 B5 B8 B18 B19 B26 B28 B41,,B1/B3/B5/B6/B8/B9/B19,,quectel-eg060k-spec14
+eg060k-gt,Quectel EG060K-GT,Quectel,module,Cat 6,,B41 B48,,,,quectel-eg060k-spec14
+em060k-gl,Quectel EM060K-GL,Quectel,module,Cat 6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-em060k-doc
+em060k-na,Quectel EM060K-NA,Quectel,module,Cat 6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B41 B42 B43 B48 B66 B71,,,,quectel-em060k-doc
+em060k-ea,Quectel EM060K-EA,Quectel,module,Cat 6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-em060k-doc
+eg120k-ea,Quectel EG120K-EA,Quectel,module,Cat 12,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg120k-spec11
+eg120k-na,Quectel EG120K-NA,Quectel,module,Cat 12,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B29 B30 B41 B48 B66 B71,,,,quectel-eg120k-spec11
+eg120k-la,Quectel EG120K-LA,Quectel,module,Cat 12,,B2 B4 B5 B7 B8 B25 B28 B66,,B2/B4/B5/B8,,quectel-eg120k-spec11
+eg12-ea,Quectel EG12-EA,Quectel,module,Cat 12,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg12-spec12
+eg12-gt,Quectel EG12-GT,Quectel,module,Cat 12,,B42 B43 B48,,,,quectel-eg12-spec12
+eg18-ea,Quectel EG18-EA,Quectel,module,Cat 18,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,quectel-eg18-spec11
+eg18-na,Quectel EG18-NA,Quectel,module,Cat 18,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B41 B66 B71,,B2/B4/B5,,quectel-eg18-spec11
+eg065k-na,Quectel EG065K-NA,Quectel,module,Cat 6,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B30 B66,,,,quectel-eg065k-spec13
+eg065k-ea,Quectel EG065K-EA,Quectel,module,Cat 6,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,,quectel-eg065k-spec13
+em120k-gl,Quectel EM120K-GL,Quectel,module,Cat 12,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-em120k-spec12
+em7690,Sierra Wireless EM7690,Sierra Wireless,module,Cat 20,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,,B1/B2/B3/B4/B5/B8/B9,,sierra-4g-modules-page sierra-em7690-page
+em7590,Sierra Wireless EM7590,Sierra Wireless,module,Cat 13,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B14 B18 B19 B20 B25 B26 B28 B29 B32 B38 B39 B40 B41 B42 B43 B48 B66 B71,,B1/B2/B4/B5/B6/B8/B9/B19,,sierra-4g-modules-page sierra-em7590-page
+em7595,Sierra Wireless EM7595,Sierra Wireless,module,Cat 12,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B25 B26 B28 B29 B32 B38 B39 B40 B41 B42 B43 B48 B66 B71,,B1/B2/B4/B5/B6/B8/B9/B19,,sierra-4g-modules-page sierra-em7595-page
+em7565,Sierra Wireless EM7565,Sierra Wireless,module,Cat 12,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B18 B19 B20 B26 B28 B29 B30 B32 B41 B42 B43 B46 B48 B66,,B1/B2/B4/B5/B6/B8/B9/B19,,sierra-4g-modules-page sierra-em7565-page
+em7511,Sierra Wireless EM7511,Sierra Wireless,module,Cat 12,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B14 B18 B19 B20 B26 B29 B30 B32 B41 B42 B43 B46 B48 B66,,B1/B2/B4/B5/B6/B8/B9/B19,,sierra-4g-modules-page sierra-em7511-page
+em7411,Sierra Wireless EM7411,Sierra Wireless,module,Cat 7,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B41 B42 B43 B48 B66 B71,,B2/B4/B5,,sierra-4g-modules-page sierra-em7411-page
+em7421,Sierra Wireless EM7421,Sierra Wireless,module,Cat 7,,B1 B3 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,,B1/B5/B8,,sierra-4g-modules-page sierra-em7421-page
+em7431,Sierra Wireless EM7431,Sierra Wireless,module,Cat 7,,B1 B3 B5 B8 B18 B19 B39 B41 B42 B43,,B1/B5/B6/B19,,sierra-4g-modules-page sierra-em7431-page
+mc7411,Sierra Wireless MC7411,Sierra Wireless,module,Cat 7,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B41 B42 B43 B48 B66 B71,,B2/B4/B5,,sierra-4g-modules-page sierra-mc7411-page
+mc7421,Sierra Wireless MC7421,Sierra Wireless,module,Cat 7,,B1 B3 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,,B1/B5/B8,,sierra-4g-modules-page sierra-mc7421-page
+mc7431,Sierra Wireless MC7431,Sierra Wireless,module,Cat 7,,B1 B3 B5 B8 B18 B19 B39 B41 B42 B43,,B1/B5/B6/B19,,sierra-4g-modules-page sierra-mc7431-page
+sara-r410m-02b,u-blox SARA-R410M-02B,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28,,,,ub-sara-r4-ds
+sara-r412m-02b,u-blox SARA-R412M-02B,u-blox,module,LTE-M / NB-IoT,,B2 B3 B4 B5 B8 B12 B13 B20 B26 B28,,,850/900/1800/1900,ub-sara-r4-ds
+sara-r422,u-blox SARA-R422,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B85,,,850/900/1800/1900,ub-sara-r4-ds
+sara-r422s,u-blox SARA-R422S,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B85,,,850/900/1800/1900,ub-sara-r4-ds
+sara-r422m10s,u-blox SARA-R422M10S,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B85,,,850/900/1800/1900,ub-sara-r4-ds
+lexi-r422,u-blox LEXI-R422,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B85,,,850/900/1800/1900,ub-lexi-r422-ds
+lexi-r10401d,u-blox LEXI-R10401D,u-blox,module,Cat 1 bis,,B2 B4 B5 B12 B13 B14 B66 B71,,,,ub-lexi-r10-summary
+lexi-r10801d,u-blox LEXI-R10801D,u-blox,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,ub-lexi-r10-summary
+sara-r10001d,u-blox SARA-R10001D,u-blox,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B20 B28 B34 B38 B39 B40 B41 B66,,,,ub-sara-r10-page
+sara-r10001m10d,u-blox SARA-R10001M10D,u-blox,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B20 B28 B34 B38 B39 B40 B41 B66,,,,ub-sara-r10-page
+lena-r8001,u-blox LENA-R8001,u-blox,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B20 B28 B38 B40 B41 B66,,,850/900/1800/1900,ub-lena-r8-summary
+lena-r8001m10,u-blox LENA-R8001M10,u-blox,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B20 B28 B38 B40 B41 B66,,,850/900/1800/1900,ub-lena-r8-summary
+sim7000g,SIMCom SIM7000G,SIMCom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B26 B28 B39,,,850/900/1800/1900,simcom-sim7000x-page
+sim7000e,SIMCom SIM7000E,SIMCom,module,LTE-M / NB-IoT,,B3 B5 B8 B20 B28,,,900/1800,simcom-sim7000x-page
+sim7000jc,SIMCom SIM7000JC,SIMCom,module,LTE-M / NB-IoT,,B1 B3 B5 B8 B18 B19 B26,,,,simcom-sim7000x-page
+a7608sa-h,SIMCom A7608SA-H,SIMCom,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,,B1/B2/B5/B8,850/900/1800/1900,simcom-a7608sa-h-page
+a7606e-h,SIMCom A7606E-H,SIMCom,module,Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,simcom-a7606e-h-page
+a7602e-h,SIMCom A7602E-H,SIMCom,module,Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B8,900/1800,simcom-a7602e-h-page
+sim7672g,SIMCom SIM7672G,SIMCom,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B34 B38 B39 B40 B41 B66,,,,simcom-sim7672g-spec
+a7683e,SIMCom A7683E,SIMCom,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28,,,,simcom-a7683e-spec
+mc116-na,Fibocom MC116-NA,Fibocom,module,Cat 1,,B2 B4 B5 B12 B13 B17 B66,,,,fibocom-mc116-page
+mc116-jp,Fibocom MC116-JP,Fibocom,module,Cat 1,,B1 B3 B8 B18 B19 B26,,,,fibocom-mc116-page
+mc116-eul,Fibocom MC116-EUL,Fibocom,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B2/B5/B8,850/900/1800/1900,fibocom-mc116-page
+l716-cn,Fibocom L716-CN,Fibocom,module,Cat 4,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,B1/B5/B8,900/1800,fibocom-l716-page
+l716-eu,Fibocom L716-EU,Fibocom,module,Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,850/900/1800,fibocom-l716-page
+l716-la,Fibocom L716-LA,Fibocom,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B38 B40 B66,,B1/B2/B3/B4/B5/B8,850/900/1800/1900,fibocom-l716-page
+mc665-cn,Fibocom MC665-CN,Fibocom,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,fibocom-mc665-page
+mc665-eu,Fibocom MC665-EU,Fibocom,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,,fibocom-mc665-page
+mc669-cn,Fibocom MC669-CN,Fibocom,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,fibocom-mc669-page
+rg255c-na,Quectel RG255C-NA,Quectel,module,5G RedCap,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n13 n14 n25 n26 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,quectel-rg255c-doc
+rg255c-eu,Quectel RG255C-EU,Quectel,module,5G RedCap,,B1 B3 B5 B7 B8 B20 B26 B28 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n77 n78,,,quectel-rg255c-doc
+rg255c-cn,Quectel RG255C-CN,Quectel,module,5G RedCap,,B1 B3 B5 B8 B34 B38 B39 B40 B41,n1 n3 n5 n8 n28 n40 n41 n78 n79,,,quectel-rg255c-doc
+sim8262e-m2,SIMCom SIM8262E-M2,SIMCom,module,5G Sub-6,,B1 B3 B5 B7 B8 B18 B19 B20 B26 B28 B32 B38 B39 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n77 n78 n79,B1/B5/B8,,simcom-sim8262x-page
+sim8262a-m2,SIMCom SIM8262A-M2,SIMCom,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B25 B26 B29 B30 B41 B46 B48 B66 B71,n2 n5 n7 n12 n13 n14 n25 n30 n41 n48 n66 n71 n77 n78 n79,B2/B4/B5,,simcom-sim8262x-page
+apple-watch-series-12,Apple Watch Series 12 (GPS + Cellular),Apple,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66 B71,n1 n2 n3 n5 n7 n8 n12 n14 n20 n25 n26 n28 n38 n40 n41 n66 n71,,,apple-watch-cellular apple-watch-s12-specs
+apple-watch-ultra-4,Apple Watch Ultra 4,Apple,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B53 B66 B71,n1 n2 n3 n5 n7 n8 n12 n14 n20 n25 n26 n28 n38 n40 n41 n53 n66 n71,,,apple-watch-cellular apple-watch-ultra4-specs
+apple-watch-se-3,Apple Watch SE 3 (GPS + Cellular),Apple,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41 B66 B71,n1 n2 n3 n5 n7 n8 n12 n14 n20 n25 n26 n28 n38 n40 n41 n66 n71,,,apple-watch-cellular apple-watch-se3-specs
+huawei-watch-5,HUAWEI WATCH 5 (eSIM),Huawei,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28 B34 B38 B39 B40 B41 B66,,B1/B2/B5/B6/B8,,huawei-watch5-esim huawei-esim-cmcc huawei-esim-cucc huawei-esim-ctcc gcf-huawei-watch5
+huawei-watch-6,HUAWEI WATCH 6 / WATCH 6 Pro (eSIM),Huawei,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28 B34 B38 B39 B40 B41 B66,,B1/B2/B5/B6/B8,,huawei-watch6-esim huawei-esim-cn-series gcf-huawei-watch6
+huawei-watch-ultimate-2,HUAWEI WATCH Ultimate 2 (eSIM),Huawei,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28 B34 B38 B39 B40 B41 B66,,B1/B2/B5/B6/B8,,huawei-watchu2-esim huawei-esim-cn-series gcf-huawei-watchu2
+huawei-watch-4,HUAWEI WATCH 4 / WATCH 4 Pro (eSIM),Huawei,module,Smartwatch · eSIM,,B1 B2 B3 B4 B5 B7 B8 B18 B19 B20 B26 B28 B34 B38 B39 B40 B41 B66,,B1/B2/B5/B6/B8,,huawei-watch4-esim huawei-esim-cn-series gcf-huawei-watch4pro
+rut200-0,Teltonika RUT200 (*0****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B40,,B1/B5/B8,900/1800,tn-rut200-bands tn-rut200-ds
+rut200-1,Teltonika RUT200 (*1****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B5/B8,900/1800,tn-rut200-bands tn-rut200-ds
+rut200-2,Teltonika RUT200 (*2****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40 B66,,B1/B2/B4/B5/B8,850/900/1800/1900,tn-rut200-bands tn-rut200-ds
+rut241-0,Teltonika RUT241 (*0****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-rut241-bands tn-rut241-flyer
+rut241-1,Teltonika RUT241 (*1****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B40,,B1/B5/B8,900/1800,tn-rut241-bands tn-rut241-flyer
+rut951-0,Teltonika RUT951 (0*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-rut951-bands tn-rut951-page
+rut951-1,Teltonika RUT951 (1*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B40,,B1/B5/B8,900/1800,tn-rut951-bands tn-rut951-page
+rut240-0,Teltonika RUT240 (*0****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,tn-rut240-bands tn-rut240-page
+rut240-1,Teltonika RUT240 (*1****),Teltonika,module,Industrial router · Cat 4,,B2 B4 B12,,B2/B4/B5,,tn-rut240-bands tn-rut240-page
+rut240-2,Teltonika RUT240 (*2****),Teltonika,module,Industrial router · Cat 4,,B4 B13,,,,tn-rut240-bands tn-rut240-page
+rut240-4,Teltonika RUT240 (*4****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-rut240-bands tn-rut240-page
+rut240-5,Teltonika RUT240 (*5****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B8 B18 B19 B26 B41,,B1/B6/B8/B19,,tn-rut240-bands tn-rut240-page
+rut240-6,Teltonika RUT240 (*6****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-rut240-bands tn-rut240-page
+rut240-7,Teltonika RUT240 (*7****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,tn-rut240-bands tn-rut240-page
+rutx11-0,Teltonika RUTX11 (0*****),Teltonika,module,Industrial router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rutx11-bands tn-rutx11-page
+rutx11-1,Teltonika RUTX11 (1*****),Teltonika,module,Industrial router · Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,B2/B4/B5,,tn-rutx11-bands tn-rutx11-page
+rutx14-0,Teltonika RUTX14 (0*****),Teltonika,module,Industrial router · Cat 12,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rutx14-bands tn-rutx14-page
+rutx50-0,Teltonika RUTX50 (0*****),Teltonika,module,Industrial router · 5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n77 n78,B1/B5/B8,,tn-rutx50-bands tn-rutx50-wiki
+trb141-0,Teltonika TRB141 (0*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-trb141-bands tn-trb141-wiki
+trb141-1,Teltonika TRB141 (1*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-trb141-bands tn-trb141-wiki
+bg95-m1,Quectel BG95-M1,Quectel,module,LTE-M,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B85,,,,q-bg-intro q-bg95
+xiaomi-watch-s4-esim,Xiaomi Watch S4 eSIM (China),Xiaomi,module,Smartwatch · eSIM,,,,,,xiaomi-s4-esim xiaomi-s4-specs
+imoo-z7-eu,imoo Watch Phone Z7 (Europe),imoo,module,Kids watch · SIM card,,B1 B3 B8 B20 B34 B38 B39 B40 B41,,B1/B8,900/1800,imoo-z7-uk imoo-z7-en imoo-z7-faq
+imoo-z1-ap,imoo Watch Phone Z1 (Asia-Pacific),imoo,module,Kids watch · SIM card,,B1 B3 B5 B28 B34 B38 B39 B40,,B1/B5/B8,900/1800,imoo-z1-sg
+rutx09-0,Teltonika RUTX09 (0*****),Teltonika,module,Industrial router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rutx09-bands tn-rutx09-ds tn-rutx09-page
+rutx09-1,Teltonika RUTX09 (1*****),Teltonika,module,Industrial router · Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,B2/B4/B5,,tn-rutx09-bands tn-rutx09-ds tn-rutx09-page
+rutx09-4,Teltonika RUTX09 (4*****),Teltonika,module,Industrial router · Cat 6,,B3 B7 B28,,,,tn-rutx09-bands tn-rutx09-ds tn-rutx09-page
+rutxr1-0,Teltonika RUTXR1 (0*****),Teltonika,module,Industrial router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rutxr1-bands tn-rutxr1-ds
+rutxr1-1,Teltonika RUTXR1 (1*****),Teltonika,module,Industrial router · Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,B2/B4/B5,,tn-rutxr1-bands tn-rutxr1-ds
+rut360-0,Teltonika RUT360 (0*****),Teltonika,module,Industrial router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-rut360-bands tn-rut360-wiki em-rut360
+rut360-1,Teltonika RUT360 (1*****),Teltonika,module,Industrial router · Cat 6,,B2 B4 B5 B7 B12 B13 B25 B26 B30 B66,,B2/B4/B5,,tn-rut360-bands tn-rut360-wiki em-rut360
+tcr100-0,Teltonika TCR100 (0*****),Teltonika,module,Home router · Cat 6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,B1/B3/B5/B8,,tn-tcr100-bands tn-tcr100-ds
+rut950-0,Teltonika RUT950 (0*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B40,,B1/B5/B8,900/1800,tn-rut950-bands tn-rut950-ds
+rut950-h,Teltonika RUT950 (H*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,tn-rut950-bands tn-rut950-ds
+rut950-j,Teltonika RUT950 (J*****),Teltonika,module,Industrial router · Cat 4,,B2 B4 B12,,B2/B4/B5,,tn-rut950-bands tn-rut950-ds
+rut950-k,Teltonika RUT950 (K*****),Teltonika,module,Industrial router · Cat 4,,B4 B13,,,,tn-rut950-bands tn-rut950-ds
+rut950-m,Teltonika RUT950 (M*****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-rut950-bands tn-rut950-ds
+rut950-p,Teltonika RUT950 (P*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B8 B18 B19 B26 B41,,B1/B6/B8/B19,,tn-rut950-bands tn-rut950-ds
+rut950-t,Teltonika RUT950 (T*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,900/1800,tn-rut950-bands tn-rut950-ds
+rut950-u,Teltonika RUT950 (U*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-rut950-bands tn-rut950-ds
+rut950-v,Teltonika RUT950 (V*****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,tn-rut950-bands tn-rut950-ds
+rut955-h,Teltonika RUT955 (H*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,B1/B5/B8,900/1800,tn-rut955-bands tn-rut955-flyer
+rut955-j,Teltonika RUT955 (J*****),Teltonika,module,Industrial router · Cat 4,,B2 B4 B12,,B2/B4/B5,,tn-rut955-bands tn-rut955-flyer
+rut955-k,Teltonika RUT955 (K*****),Teltonika,module,Industrial router · Cat 4,,B4 B13,,,,tn-rut955-bands tn-rut955-flyer
+rut955-m,Teltonika RUT955 (M*****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-rut955-bands tn-rut955-flyer
+rut955-p,Teltonika RUT955 (P*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B8 B18 B19 B26 B41,,B1/B6/B8/B19,,tn-rut955-bands tn-rut955-flyer
+rut955-t,Teltonika RUT955 (T*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,900/1800,tn-rut955-bands tn-rut955-flyer
+rut955-v,Teltonika RUT955 (V*****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,tn-rut955-bands tn-rut955-flyer
+rut955-w,Teltonika RUT955 (W*****),Teltonika,module,Industrial router · Cat 4,,B2 B4 B5 B12 B13 B14 B66 B71,,B2/B4/B5,,tn-rut955-bands tn-rut955-flyer
+rut955-z,Teltonika RUT955 (Z*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,900/1800,tn-rut955-bands tn-rut955-flyer
+trb142-0,Teltonika TRB142 (0*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-trb142-bands tn-trb142-wiki
+trb142-1,Teltonika TRB142 (1*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-trb142-bands tn-trb142-wiki
+trb142-2,Teltonika TRB142 (2*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B3 B40,,B1,900/1800,tn-trb142-bands tn-trb142-wiki
+trb145-0,Teltonika TRB145 (0*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tn-trb145-bands tn-trb145-wiki
+trb145-1,Teltonika TRB145 (1*****),Teltonika,module,DTU / Gateway · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B40,,B1/B2/B5/B8,850/900/1800/1900,tn-trb145-bands tn-trb145-wiki
+fmc00a-3d,Teltonika FMC00A (3D****),Teltonika,module,Vehicle tracker · Cat 1,,B2 B4 B5 B12 B13,,,850/900/1800/1900,tt-freq-bands
+fmc001-86,Teltonika FMC001 (86****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tt-freq-bands
+fmc003-x4,Teltonika FMC003 (X4****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,tt-freq-bands
+fmc003-wm,Teltonika FMC003 (WM****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,tt-freq-bands
+fmc225-83,Teltonika FMC225 (83****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,tt-freq-bands
+fmc225-f3,Teltonika FMC225 (F3****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,tt-freq-bands
+fmc230-ky,Teltonika FMC230 (KY****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,tt-freq-bands
+fmc230-4o,Teltonika FMC230 (4O****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,tt-freq-bands
+fmc920-lo,Teltonika FMC920 (LO****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28,,,850/900/1800/1900,tt-freq-bands
+fmc920-o2,Teltonika FMC920 (O2****),Teltonika,module,Vehicle tracker · Cat 1,,B2 B3 B4 B5 B7 B8 B20 B28 B66,,,850/900/1800/1900,tt-freq-bands
+fmc125-tl,Teltonika FMC125 (TL****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,tt-freq-bands
+fmc125-47,Teltonika FMC125 (47****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,900/1800,tt-freq-bands
+fmc130-8h,Teltonika FMC130 (8H****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,,850/900/1800/1900,tt-freq-bands
+fmc640-ux,Teltonika FMC640 (UX****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B28 B66,,B1/B2/B5/B8,850/900/1800/1900,tt-freq-bands
+fmc640-25,Teltonika FMC640 (25****),Teltonika,module,Vehicle tracker · Cat 1,,B1 B3 B7 B8 B20 B28,,B1/B8,900/1800,tt-freq-bands
+fmm00a-1k,Teltonika FMM00A (1K****),Teltonika,module,Vehicle tracker · LTE-M,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B85,,,850/900/1800/1900,tt-freq-bands
+fmm001-cc,Teltonika FMM001 (CC****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,tt-freq-bands
+fmm003-7f,Teltonika FMM003 (7F****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,tt-freq-bands
+fmm125-7v,Teltonika FMM125 (7V****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B28 B39,,,850/900/1800/1900,tt-freq-bands
+fmm130-6v,Teltonika FMM130 (6V****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B28 B39,,,850/900/1800/1900,tt-freq-bands
+fmm130-ln,Teltonika FMM130 (LN****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,tt-freq-bands
+fmm230-ln,Teltonika FMM230 (LN****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,tt-freq-bands
+fmm920-34,Teltonika FMM920 (34****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,tt-freq-bands
+fmm640-xj,Teltonika FMM640 (XJ****),Teltonika,module,Vehicle tracker · LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B26 B28 B39,,,850/900/1800/1900,tt-freq-bands
+rg520n-eu,Quectel RG520N-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86 q-rg520n-spec
+rg520n-na,Quectel RG520N-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n13 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,q-brochure-86 q-rg520n-spec
+rg520n-eb,Quectel RG520N-EB,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n71 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86
+rg520n-la,Quectel RG520N-LA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B8 B26 B28 B40 B42 B66,n2 n5 n7 n8 n28 n40 n66 n78,B2/B4/B5,,q-brochure-86
+rg520f-eu,Quectel RG520F-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86
+rg520f-na,Quectel RG520F-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n13 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,q-brochure-86
+rm520n-eu,Quectel RM520N-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n71 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86
+rm530n-gl,Quectel RM530N-GL,Quectel,module,5G Sub-6 / mmWave,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n70 n71 n75 n76 n77 n78 n79,B1/B2/B4/B5/B8/B19,,q-brochure-86
+rm551e-gl,Quectel RM551E-GL,Quectel,module,5G Sub-6 / mmWave,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B53 B66 B70 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n53 n66 n70 n71 n75 n76 n77 n78 n79,B1/B2/B4/B5/B8/B19,,q-brochure-86
+rg650e-eu,Quectel RG650E-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n67 n71 n75 n77 n78,B1/B5/B8,,q-brochure-86
+rg650e-na,Quectel RG650E-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n14 n25 n26 n30 n38 n41 n66 n71 n77 n78,,,q-brochure-86
+rg650v-eu,Quectel RG650V-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n71 n75 n77 n78,B1/B5/B8,,q-brochure-86
+rg650v-na,Quectel RG650V-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n14 n25 n26 n30 n38 n41 n66 n71 n77 n78,,,q-brochure-86
+rm500u-ea,Quectel RM500U-EA,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n66 n77 n78,B1/B2/B5/B8,,q-brochure-86
+bg950a-gl,Quectel BG950A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-brochure-86
+bg951a-gl,Quectel BG951A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-brochure-86
+bg955a-gl,Quectel BG955A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,850/900/1800/1900,q-brochure-86
+bg773a-gl,Quectel BG773A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-brochure-86
+bc660k-gl,Quectel BC660K-GL,Quectel,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B28 B66 B70 B85,,,,q-brochure-86
+bc950k-gl,Quectel BC950K-GL,Quectel,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B28 B66 B70 B85,,,,q-brochure-86
+rm255c-gl,Quectel RM255C-GL,Quectel,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78,,,q-brochure-86
+eg120k-jp,Quectel EG120K-JP,Quectel,module,Cat 12,,B1 B3 B5 B8 B18 B19 B26 B28 B41,,B1/B3/B5/B6/B8/B9/B19,,q-brochure-86
+em12-g,Quectel EM12-G,Quectel,module,Cat 12,,B1 B2 B3 B4 B5 B7 B8 B9 B12 B13 B14 B17 B18 B19 B20 B21 B25 B26 B28 B29 B30 B32 B38 B39 B40 B41 B66,,B1/B2/B3/B4/B5/B8/B9/B19,,q-brochure-86
+em160r-gl,Quectel EM160R-GL,Quectel,module,Cat 16,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B38 B39 B40 B41 B42 B43 B48 B66,,B1/B2/B3/B4/B5/B6/B8/B19,,q-brochure-86
+rg500u-ea,Quectel RG500U-EA,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n66 n77 n78,B1/B2/B5/B8,,q-brochure-86
+rg500u-eb,Quectel RG500U-EB,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n66 n77 n78,B1/B2/B5/B8,,q-brochure-86
+rg500u-la,Quectel RG500U-LA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B8 B26 B28 B38 B40 B66 B71,n2 n5 n7 n8 n28 n38 n40 n66 n71 n78,B2/B4/B5,,q-brochure-86
+rm500u-cnv,Quectel RM500U-CNV,Quectel,module,5G Sub-6,,B1 B3 B5 B8 B34 B38 B39 B40 B41,n1 n3 n5 n8 n28 n41 n77 n78 n79,B1/B5/B8,,q-brochure-86
+rg500l-eu,Quectel RG500L-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n77 n78,B1/B5/B8,,q-brochure-86
+rg500l-na,Quectel RG500L-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n25 n38 n41 n48 n66 n71 n77 n78,,,q-brochure-86
+rg600l-euaa,Quectel RG600L-EU (EUAA),Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86
+rg600l-euab,Quectel RG600L-EU (EUAB),Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n71 n77 n78,B1/B5/B8,,q-brochure-86
+rg600l-jp,Quectel RG600L-JP,Quectel,module,5G Sub-6,,B1 B3 B5 B8 B12 B17 B18 B19 B21 B26 B28 B38 B41 B42,n1 n3 n28 n38 n41 n77 n78 n79,,,q-brochure-86
+rg620t-eu,Quectel RG620T-EU,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,q-brochure-86
+rg620t-na,Quectel RG620T-NA,Quectel,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B70 B71,n2 n5 n7 n12 n13 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,q-brochure-86
+rg620t-ep,Quectel RG620T-EP,Quectel,module,5G Sub-6,,B1 B3 B7 B8 B28 B40,n1 n3 n7 n8 n28 n78,,,q-brochure-86
+rg620t-em,Quectel RG620T-EM,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n71 n77 n78,B1/B5/B8,,q-brochure-86
+rg620t-eg,Quectel RG620T-EG,Quectel,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n77 n78 n79,B1/B5/B8,,q-brochure-86
+rg620t-sbk,Quectel RG620T-SBK,Quectel,module,5G Sub-6,,B1 B8 B41 B42,n3 n28 n77 n79,,,q-brochure-86
+fm160-eau,Fibocom FM160-EAU,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,fibocom-fm160-page
+fm160-na,Fibocom FM160-NA,Fibocom,module,5G Sub-6,,B2 B4 B5 B12 B13 B29 B30 B41 B48 B66 B71,n2 n5 n12 n14 n25 n30 n41 n48 n66 n70 n71 n77,,,fibocom-fm160-page
+fm160-jk,Fibocom FM160-JK,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B18 B19 B21 B26 B28 B39 B41 B42,n1 n3 n7 n8 n28 n41 n77 n78 n79,,,fibocom-fm160-page
+fg160-eau,Fibocom FG160-EAU,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78 n79,B1/B5/B8,,fibocom-fg160-page
+fg160-eau-31,Fibocom FG160-EAU-31,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B28 B38 B40 B42 B66,n1 n3 n7 n28 n38 n40 n66 n78,B1/B5/B8,,fibocom-fg160-page
+fg160-na,Fibocom FG160-NA,Fibocom,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B29 B30 B41 B48 B66 B71,n2 n5 n7 n12 n14 n25 n30 n41 n48 n66 n71 n77 n78,,,fibocom-fg160-page
+fg160-in,Fibocom FG160-IN,Fibocom,module,5G Sub-6,,B1 B3 B5 B8 B40 B41,n1 n3 n5 n8 n28 n40 n41 n78,,,fibocom-fg160-page
+fg370-eau,Fibocom FG370-EAU,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B26 B28 B32 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n71 n75 n76 n77 n78,B1/B5/B8,,fibocom-fg370-page
+fg370-na,Fibocom FG370-NA,Fibocom,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,fibocom-fg370-page
+fg370-mea,Fibocom FG370-MEA,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B26 B28 B38 B40 B41 B42 B43 B71,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n71 n77 n78,B1/B5/B8,,fibocom-fg370-page
+fg190w-eau,Fibocom FG190W-EAU,Fibocom,module,5G Sub-6 / mmWave,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n26 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,fibocom-fg190w-page
+fg190w-na,Fibocom FG190W-NA,Fibocom,module,5G Sub-6 / mmWave,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,fibocom-fg190w-page
+fg190w-jp,Fibocom FG190W-JP,Fibocom,module,5G Sub-6 / mmWave,,B1 B3 B8 B18 B19 B21 B26 B28 B41 B42,n1 n3 n8 n28 n41 n77 n78 n79,,,fibocom-fg190w-page
+fg170-eau,Fibocom FG170-EAU,Fibocom,module,5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78 n79,B1/B5/B8,,fibocom-fg170-page
+fg170-na,Fibocom FG170-NA,Fibocom,module,5G Sub-6,,B2 B4 B5 B7 B12 B13 B29 B30 B41 B48 B66 B71,n2 n5 n7 n12 n14 n25 n30 n41 n48 n66 n70 n71 n77 n78,,,fibocom-fg170-page
+eg912u-eal,Quectel EG912U-EAL,Quectel,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,,,850/900/1800/1900,q-brochure-86
+ec800ug-cn,Quectel EC800UG-CN,Quectel,module,Cat 1 bis,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-86
+eg912n-en,Quectel EG912N-EN,Quectel,module,Cat 1,,B1 B3 B5 B7 B8 B20 B28 B31 B72,,,900/1800,q-brochure-86
+eg915k-eu,Quectel EG915K-EU,Quectel,module,Cat 1 bis,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,,q-brochure-86
+eg915k-la,Quectel EG915K-LA,Quectel,module,Cat 1 bis,,B2 B3 B4 B5 B7 B8 B28 B66,,,,q-brochure-86
+em9191,Sierra Wireless EM9191,Sierra Wireless,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n48 n66 n71 n77 n78 n79,,,sw-em9191-page sw-5g-modules
+em9291,Sierra Wireless EM9291,Sierra Wireless,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B21 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n70 n71 n75 n76 n77 n78 n79,,,sw-em9291-page sw-5g-modules
+em8695,Sierra Wireless EM8695,Sierra Wireless,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B70 B71 B106,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78 n79,,,sw-5g-modules
+fe910c04-ww,Telit Cinterion FE910C04-WW,Telit Cinterion,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n53 n66 n70 n71 n77 n78 n79,,,telit-fe910c04-pb
+fe910c04-na,Telit Cinterion FE910C04-NA,Telit Cinterion,module,5G RedCap,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B30 B38 B40 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n14 n25 n30 n38 n41 n48 n53 n66 n70 n71 n77 n78,,,telit-fe910c04-pb
+ec200n-cn,Quectel EC200N-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,900/1800,q-brochure-cn-79
+ec600u-cn,Quectel EC600U-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+ec600u-eu,Quectel EC600U-EU,Quectel,module,Cat 1,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,q-brochure-cn-79
+ec200g-cn,Quectel EC200G-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+ec600g-cn,Quectel EC600G-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+ec600g-eu,Quectel EC600G-EU,Quectel,module,Cat 1,,B1 B3 B5 B7 B8 B20 B28 B38 B40 B41,,,,q-brochure-cn-79
+ec800g-cn,Quectel EC800G-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+ec600e-cn,Quectel EC600E-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+ec800e-cn,Quectel EC800E-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-brochure-cn-79
+me310g1-w1,Telit Cinterion ME310G1-W1,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,telit-me310g1-page telit-me310g1-hwdg
+me310g1-ww,Telit Cinterion ME310G1-WW,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,telit-me310g1-page telit-me310g1-hwdg
+me310g1-w3,Telit Cinterion ME310G1-W3,Telit Cinterion,module,LTE-M,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B85,,,,telit-me310g1-page
+me310g1-w2,Telit Cinterion ME310G1-W2,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B3 B5 B8 B20 B28 B31 B72 B87 B88,,,,telit-me310g1-w2-pb
+me310t1-w1,Telit Cinterion ME310T1-W1,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,telit-me310t1-pb
+me310m1-w1,Telit Cinterion ME310M1-W1,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B85,,,,telit-me310m1-page
+me310m1-w3,Telit Cinterion ME310M1-W3,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B85,,,,telit-me310m1-page
+hl7800,Sierra Wireless HL7800,Sierra Wireless,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B9 B10 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,sw-hl7800-page
+hl7810,Sierra Wireless HL7810,Sierra Wireless,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B23 B25 B26 B28 B66 B85,,,,sw-hl7810-page
+hl7812,Sierra Wireless HL7812,Sierra Wireless,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B23 B25 B26 B28 B66 B85,,,850/900/1800/1900,sw-hl7812-page
+hl7845,Sierra Wireless HL7845,Sierra Wireless,module,LTE-M / NB-IoT,,B1 B3 B5 B8 B20 B28 B31 B72 B73 B87 B88,,,,sw-hl7845-page
+sara-r520,u-blox SARA-R520,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-sara-r52-page ub-sara-r52-ds
+sara-r520m10,u-blox SARA-R520M10,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-sara-r52-page ub-sara-r52-ds
+lexi-r520,u-blox LEXI-R520,u-blox,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B28 B66 B71 B85,,,,ub-lexi-r520-ds
+nrf9161,Nordic Semiconductor nRF9161,Nordic Semiconductor,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B65 B66 B85,,,,nordic-9161
+gm02s,Sequans GM02S,Sequans,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B66 B85,,,,sequans-gm02s-pb
+gm02sp,Sequans GM02SP,Sequans,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B66 B85,,,,sequans-gm02s-pb
+sim7022,SIMCom SIM7022,SIMCom,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B66 B70 B85,,,,simcom-sim7022
+type-1sc,Murata Type 1SC,Murata,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28,,,,murata-type1sc
+bg952a-gl,Quectel BG952A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-brochure-86
+bg953a-gl,Quectel BG953A-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66,,,,q-brochure-86
+bg950s-gl,Quectel BG950S-GL,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-brochure-86
+tractive-dog-6,Tractive DOG 6 (GPS tracker),Tractive,module,Pet tracker · LTE-M + 2G,,,,,,tractive-country-checker tractive-help-where
+e3372h-153,Huawei E3372h-153,Huawei,module,Dongle · Cat 4,,B1 B3 B7 B8 B20,,B1/B8,850/900/1800/1900,huawei-e3372-pd
+e8372h-320,Huawei E8372h-320,Huawei,module,WiFi dongle · Cat 4,,B1 B3 B5 B7 B8 B20 B28,,B1/B5/B8,,huawei-e8372h320-pd
+e8372h-153,Huawei E8372h-153,Huawei,module,WiFi dongle · Cat 4,,B1 B3 B7 B8 B20,,B1/B8,,huawei-e8372h153-pd
+alcatel-ik41ve1,Alcatel LINKKEY IK41VE1,Alcatel (TCL),module,Dongle · Cat 4,,B1 B3 B7 B8 B20 B28,,B1/B8,850/900/1800/1900,alcatel-ik41ve1-spec
+tcl-ik511,TCL LINKPORT IK511 (IK511U),TCL,module,Dongle · 5G RedCap,,B2 B4 B5 B7 B12 B13 B25 B26 B38 B66 B71,n25 n66 n71,,,tcl-ik511-us
+tcl-ik512us,TCL LINKKEY 5G IK512 (IK512US),TCL,module,Dongle · 5G Sub-6,,B2 B4 B5 B7 B12 B14 B17 B25 B26 B30 B38 B41 B48 B66,n2 n5 n38 n41 n48 n66 n77 n78,,,gcf-tcl-ik512us
+meig-slm328-c,MeiG SLM328-C,MeiG Smart,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,meig-slm328-ds
+meig-slm328-e,MeiG SLM328-E,MeiG Smart,module,Cat 1,,B1 B3 B5 B7 B8 B20 B38 B40 B41,,,850/900/1800/1900,meig-slm328-ds
+meig-slm320-pe2c,"MeiG SLM320-PE2C (EU, MEA)",MeiG Smart,module,Cat 1 bis,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,850/900/1800/1900,teltonika-bands-meig
+meig-srm825n-ea,MeiG SRM825N-EA,MeiG Smart,module,5G Sub-6,,B1 B3 B5 B7 B8 B18 B19 B20 B28 B32 B34 B38 B39 B40 B41 B42,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n71 n77 n78 n79,B1/B5/B8,,meig-srm825n-spec
+meig-srm825w-na,MeiG SRM825W-NA,MeiG Smart,module,5G Sub-6 / mmWave,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B41 B42 B43 B46 B48 B66 B71,n2 n5 n12 n25 n41 n48 n66 n71 n77 n78 n258 n260 n261,B2/B4/B5,,meig-srm825w-ds
+meig-slm320-l16a,"MeiG SLM320-L16A (APAC, LATAM)",MeiG Smart,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,teltonika-bands-meig
+pitpat-gps,PitPat Dog GPS Tracker,PitPat,module,Pet tracker · cellular,,,,,,pitpat-countries
+weenect-xt,Weenect XT (GPS tracker for dogs and cats),Weenect,module,Pet tracker · LTE-M / NB-IoT,,,,,,weenect-coverage weenect-help-country
+mf833v,MF833V,Hyper Nexus,ours,Hyper Nexus · LTE Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,B1/B2/B4/B5/B8,850/900/1800/1900,hn-spec-mf833v
+dongle-400,Dongle 400,Hyper Nexus,ours,Hyper Nexus · LTE Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,B1/B2/B4/B5/B8,,hn-spec-dongle400
+f40,F40,Hyper Nexus,ours,Hyper Nexus · 5G RedCap,,B1 B3 B5 B8 B28 B34 B38 B39 B40 B41,n1 n3 n5 n8 n28 n41 n78,,,hn-spec-f40 gizmochina-f40-2026
