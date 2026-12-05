@@ -149,6 +149,24 @@
    "cycle_days": 180,
    "url": "https://spectrummap.kr/images/pdf/frequency_2_2_4.pdf",
    "what": "이동통신 사업자 주파수 할당현황 (2024. 06): band-by-band chart of the frequencies assigned to SKT, KT and LGU+ (800/900 MHz to 3.5 GHz)"
+  },
+  {
+   "id": "us-fcc-uls-market",
+   "country": "US",
+   "publisher": "FCC (Universal Licensing System, weekly public access files)",
+   "cycle_days": 7,
+   "max_mb": 1500,
+   "url": "https://data.fcc.gov/download/pub/uls/complete/l_market.zip",
+   "what": "ULS weekly complete license data, market-based (auctioned) services: PCS, AWS, 600/700 MHz, WCS, 2.5 GHz, CBRS PAL, 3.45 GHz, C-band and others; licensee, market and block of every licence (for the US spectrum charts, owner 12-04: 按 FCC 执照库画各家的实际频块)"
+  },
+  {
+   "id": "us-fcc-uls-cell",
+   "country": "US",
+   "publisher": "FCC (Universal Licensing System, weekly public access files)",
+   "cycle_days": 7,
+   "max_mb": 600,
+   "url": "https://data.fcc.gov/download/pub/uls/complete/l_cell.zip",
+   "what": "ULS weekly complete license data, Cellular service (850 MHz): licensee, CMA market and block A/B of every licence"
   }
  ]
 }

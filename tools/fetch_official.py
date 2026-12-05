@@ -59,7 +59,7 @@ def one(it, force):
         if age < int(it.get('cycle_days') or 30): print('%-24s fetched %d days ago, next after %d' % (it['id'], age, it['cycle_days'])); return
     meta = {'id': it['id'], 'country': it.get('country'), 'publisher': it.get('publisher'), 'what': it.get('what'), 'url': it['url'], 'fetched': NOW.strftime('%Y-%m-%dT%H:%M:%SZ'), 'ok': False, 'files': []}
     try:
-        st, hd, body, final = get(it['url'], 3 * 2 ** 20 if it.get('probe') else 400 * 2 ** 20); meta.update(status=st, final_url=final)
+        st, hd, body, final = get(it['url'], 3 * 2 ** 20 if it.get('probe') else int(it.get('max_mb') or 400) * 2 ** 20)      # max_mb: a large national file (the FCC's licence database); meta.update(status=st, final_url=final)
         targets = [(it['url'], hd, body, final)]
         if it.get('follow'):      # the entry is a page: the files are what it links to
             page = body.decode('utf-8', 'replace'); links = sorted({urllib.parse.urljoin(final, h) for h in re.findall(r'href=["\']([^"\']+)["\']', page) if re.search(it['follow'], h)})[:12]
