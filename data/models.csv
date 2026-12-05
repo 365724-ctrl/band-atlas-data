@@ -411,6 +411,31 @@ meig-srm825w-na,MeiG SRM825W-NA,MeiG Smart,module,5G Sub-6 / mmWave,,B2 B4 B5 B7
 meig-slm320-l16a,"MeiG SLM320-L16A (APAC, LATAM)",MeiG Smart,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,850/900/1800/1900,teltonika-bands-meig
 pitpat-gps,PitPat Dog GPS Tracker,PitPat,module,Pet tracker · cellular,,,,,,pitpat-countries
 weenect-xt,Weenect XT (GPS tracker for dogs and cats),Weenect,module,Pet tracker · LTE-M / NB-IoT,,,,,,weenect-coverage weenect-help-country
+bc66,Quectel BC66,Quectel,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B28 B66,,,,q-bc66-spec
+bc66-na,Quectel BC66-NA,Quectel,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B28 B66 B71 B85,,,,q-bc66na-tmo
+sim7020e,SIMCom SIM7020E,SIMCom,module,NB-IoT,,B1 B3 B5 B8 B20 B28,,,,sc-sim7020-spec
+sim7020g,SIMCom SIM7020G,SIMCom,module,NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B66 B70 B71 B85,,,,sc-sim7020-spec
+em7455,Sierra Wireless EM7455,Sierra Wireless,module,Cat 6,,B1 B2 B3 B4 B5 B7 B12 B13 B20 B25 B26 B29 B30 B41,,B1/B2/B3/B4/B5/B8,,sw-em-series-2017
+em7430,Sierra Wireless EM7430,Sierra Wireless,module,Cat 6,,B1 B3 B5 B7 B8 B18 B19 B21 B28 B38 B39 B40 B41,,B1/B5/B6/B8/B9/B19,,sw-em-series-2017
+l850-gl,Fibocom L850-GL,Fibocom,module,Cat 9,,B1 B2 B3 B4 B5 B7 B8 B11 B12 B13 B17 B18 B19 B20 B21 B26 B28 B29 B30 B38 B39 B40 B41 B66,,B1/B2/B4/B5/B8,,fibocom-l850-page
+l860-gl,Fibocom L860-GL,Fibocom,module,Cat 16,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B21 B25 B26 B28 B29 B30 B32 B38 B39 B40 B41 B42 B66,,B1/B2/B4/B5/B8,,fibocom-l860-ds
+lara-r211,u-blox LARA-R211,u-blox,module,Cat 1,,B3 B7 B20,,,900/1800,ub-lara-r2-summary
+lara-r280,u-blox LARA-R280,u-blox,module,Cat 1,,B3 B8 B28,,B1,,ub-lara-r2-summary
+lara-r204,u-blox LARA-R204,u-blox,module,Cat 1,,B4 B13,,,,ub-lara-r2-summary
+lara-r203,u-blox LARA-R203,u-blox,module,Cat 1,,B2 B4 B12,,,,ub-lara-r2-summary
+els62-w,Telit Cinterion ELS62-W,Telit Cinterion,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B38 B40 B41 B66,,,850/900/1800/1900,telit-els62-page
+els62-e,Telit Cinterion ELS62-E,Telit Cinterion,module,Cat 1 bis,,B1 B3 B7 B8 B20 B28,,,900/1800,telit-els62-page
+exs82-w,Telit Cinterion EXS82-W,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,telit-exs82-page telit-exs6282-brief
+exs62-w,Telit Cinterion EXS62-W,Telit Cinterion,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,telit-exs6282-brief telit-exs82-page
+pls63-w,Telit Cinterion PLS63-W,Telit Cinterion,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B26 B28 B38 B40 B41 B66,,B1/B2/B3/B4/B5/B6/B8/B19,850/900/1800/1900,telit-pls63-page
+pls62-w,Telit Cinterion PLS62-W,Telit Cinterion,module,Cat 1,,B1 B2 B3 B4 B5 B7 B8 B12 B18 B19 B20 B28,,B1/B2/B4/B5/B8/B9/B19,850/900/1800/1900,ebv-pls62w ebv-mpls62w
+ec800n-cn,Quectel EC800N-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-ec800n-cn-intro
+ec600n-cn,Quectel EC600N-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-ec600n-cn-intro
+ec600s-cn,Quectel EC600S-CN,Quectel,module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,q-ec600n-cn-intro
+ml302,China Mobile IoT ML302,China Mobile IoT (OneMO),module,Cat 1,,B1 B3 B5 B8 B34 B38 B39 B40 B41,,,,onemo-ml302-brief
+n58-cn,Neoway N58-CN,Neoway,module,Cat 1 bis,,B1 B3 B5 B8 B38 B39 B40 B41,,,900/1800,neoway-n58-ds
+n58-ea,Neoway N58-EA,Neoway,module,Cat 1 bis,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,900/1800,neoway-n58-ds
+me909s-120,Huawei ME909s-120,Huawei,module,Cat 4,,B1 B2 B3 B5 B7 B8 B20,,B1/B2/B5/B8,850/900/1800/1900,huawei-me909s120-v2-ds
 mf833v,MF833V,Hyper Nexus,ours,Hyper Nexus · LTE Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,B1/B2/B4/B5/B8,850/900/1800/1900,hn-spec-mf833v
 dongle-400,Dongle 400,Hyper Nexus,ours,Hyper Nexus · LTE Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B17 B20,,B1/B2/B4/B5/B8,,hn-spec-dongle400
 f40,F40,Hyper Nexus,ours,Hyper Nexus · 5G RedCap,,B1 B3 B5 B8 B28 B34 B38 B39 B40 B41,n1 n3 n5 n8 n28 n41 n78,,,hn-spec-f40 gizmochina-f40-2026

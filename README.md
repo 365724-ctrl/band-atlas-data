@@ -1,6 +1,6 @@
 # Band Atlas · 全球频段通 — open data
 
-**Which cellular IoT modules and devices work on which networks, country by country** — 4G/5G bands of 491 networks in 174 countries, 2G/3G switch-offs, LTE-M / NB-IoT / 5G RedCap availability, eSIM by network, an IoT readiness index for every country, and network-by-network verdicts for 415 modules, DTUs, industrial routers, vehicle trackers and dongles.
+**Which cellular IoT modules and devices work on which networks, country by country** — 4G/5G bands of 491 networks in 174 countries, 2G/3G switch-offs, LTE-M / NB-IoT / 5G RedCap availability, eSIM by network, an IoT readiness index for every country, and network-by-network verdicts for 440 modules, DTUs, industrial routers, vehicle trackers and dongles.
 
 - Live tool: <https://www.aiotrf.com/en/ai/band-atlas/> · 中文：<https://www.aiotrf.com/ai/band-atlas/> · 繁體：<https://www.aiotrf.com/zh-hant/ai/band-atlas/>
 - Also in Español <https://www.aiotrf.com/es/ai/band-atlas/> · Português <https://www.aiotrf.com/pt/ai/band-atlas/> · Français <https://www.aiotrf.com/fr/ai/band-atlas/> · Italiano <https://www.aiotrf.com/it/ai/band-atlas/>
@@ -20,8 +20,8 @@ Spotted an error, or have an operator or regulator document, a field measurement
 | `bands.csv` | 4G/5G band reference | 148 |
 | `iot_networks.csv` | LTE-M and NB-IoT networks | 208 |
 | `model_verdicts.csv` | Every module and device rated on every network, with the bands it lacks | 18135 |
-| `models.csv` | Modules and IoT devices (DTUs, routers, trackers): bands and sources | 415 |
-| `network_bands.csv` | The 4G/5G bands each network uses | 2075 |
+| `models.csv` | Modules and IoT devices (DTUs, routers, trackers): bands and sources | 440 |
+| `network_bands.csv` | The 4G/5G bands each network uses | 2088 |
 | `networks.csv` | Networks: market, operator, technologies and switch-off status | 491 |
 | `pulse.csv` | Network pulse: industry indicators over time, with sources | 44 |
 | `redcap_networks.csv` | 5G RedCap launches, deployments and trials | 19 |
@@ -59,7 +59,7 @@ Found something out of date? Open an issue with a link to the operator's or make
 
 # 全球频段通 · 开放数据
 
-**哪些蜂窝物联网模组与设备，能在哪个国家的哪张网络上使用**：174 个国家 491 张网络的 4G/5G 频段、2G/3G 退网时间、LTE-M / NB-IoT / 5G RedCap 状态，以及 415 款模组、DTU、工业路由器、车载定位器与数据卡的逐网评级。每一项数据都附来源与证据等级；数据核对日期 2026-10-06，每天自动同步。另有 172 个国家的物联网联接就绪指数和各网络的 eSIM 开通情况。
+**哪些蜂窝物联网模组与设备，能在哪个国家的哪张网络上使用**：174 个国家 491 张网络的 4G/5G 频段、2G/3G 退网时间、LTE-M / NB-IoT / 5G RedCap 状态，以及 440 款模组、DTU、工业路由器、车载定位器与数据卡的逐网评级。每一项数据都附来源与证据等级；数据核对日期 2026-10-06，每天自动同步。另有 172 个国家的物联网联接就绪指数和各网络的 eSIM 开通情况。
 
 | 文件 | 内容 | 行数 |
 |---|---|---|
@@ -67,8 +67,8 @@ Found something out of date? Open an issue with a link to the operator's or make
 | `bands.csv` | 4G/5G 频段参数 | 148 |
 | `iot_networks.csv` | LTE-M 与 NB-IoT 网络 | 208 |
 | `model_verdicts.csv` | 每款模组与设备在每张网络上的评级与缺少的频段 | 18135 |
-| `models.csv` | 模组与物联网设备（DTU、路由器、定位器）：频段与来源 | 415 |
-| `network_bands.csv` | 每张网络在用的 4G/5G 频段 | 2075 |
+| `models.csv` | 模组与物联网设备（DTU、路由器、定位器）：频段与来源 | 440 |
+| `network_bands.csv` | 每张网络在用的 4G/5G 频段 | 2088 |
 | `networks.csv` | 网络清单（国家、运营商、技术与退网状态） | 491 |
 | `pulse.csv` | 网络脉搏：行业指标的历史数据与来源 | 44 |
 | `redcap_networks.csv` | 5G RedCap 商用、部署与试验 | 19 |
