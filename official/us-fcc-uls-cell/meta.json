@@ -1,0 +1,23 @@
+{
+ "id": "us-fcc-uls-cell",
+ "country": "US",
+ "publisher": "FCC (Universal Licensing System, weekly public access files)",
+ "what": "ULS weekly complete license data, Cellular service (850 MHz): licensee, CMA market and block A/B of every licence",
+ "url": "https://data.fcc.gov/download/pub/uls/complete/l_cell.zip",
+ "fetched": "2026-12-05T00:04:55Z",
+ "ok": true,
+ "files": [
+  {
+   "url": "https://data.fcc.gov/download/pub/uls/complete/l_cell.zip",
+   "name": "l_cell.zip",
+   "bytes": 24994184,
+   "sha256": "40735df3b333e43bacb0dd5a1190f1a96f753d4c418ec8bdd46831141e695d98",
+   "last_modified": "Sun, 29 Nov 2026 14:49:37 GMT",
+   "content_type": "application/zip"
+  }
+ ],
+ "changed": [],
+ "new": [
+  "l_cell.zip"
+ ]
+}
