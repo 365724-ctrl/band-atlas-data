@@ -6,6 +6,7 @@ US,United States,T-Mobile,yes,gsa-redcap-vp
 CN,China,China Mobile,yes,gsa-redcap-vp
 CN,China,China Telecom,yes,gsa-redcap-vp
 CN,China,China Unicom,yes,gsa-redcap-vp
+CN,China,China Broadnet,trial,"c114-cbn-wp-2025,ithome-cbn-wp-2025"
 JP,Japan,SoftBank,yes,gsa-redcap-2604
 DE,Germany,Deutsche Telekom,yes,gsa-redcap-2604
 DE,Germany,O2 Telefónica,yes,gsa-redcap-2604
@@ -14,7 +15,11 @@ SA,Saudi Arabia,stc,trial,gsa-redcap-2604
 SA,Saudi Arabia,Mobily,trial,gsa-redcap-2604
 SA,Saudi Arabia,Zain KSA,trial,gsa-redcap-2604
 KW,Kuwait,stc Kuwait,yes,gsa-redcap-2604
-CA,Canada,Rogers,unclear,gsa-redcap
+CA,Canada,Rogers,yes,"ca-rogers-redcap-2025,gsa-redcap-2609"
 SG,Singapore,M1,yes,gsa-redcap-2604
 ES,Spain,MasOrange,yes,gsa-redcap
 AU,Australia,Optus,yes,gsa-redcap
+MO,Macao,CTM,unclear,mo-ctm-55g-2025
+NO,Norway,Telenor,unclear,gsa-redcap-2609
+NO,Norway,Telia,unclear,gsa-redcap-2609
+NO,Norway,Ice,unclear,gsa-redcap-2609

@@ -12,7 +12,7 @@ KR,lg-uplus,LG U+,LG Uplus,nsa,,cms-kr,none,,,yes,"thingsmobile-ltem,lansitec-lp
 CN,china-mobile,China Mobile,中国移动,yes,,gsa-redcap-vp,yes,,gsa-redcap-vp,yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2025-12-31,jiemian,off,,hn-cn
 CN,china-telecom,China Telecom,中国电信,yes,2020,ct-20f-2020,yes,,gsa-redcap-vp,unlisted,gsma-iot,yes,"gsma-iot,lansitec-lpwa",ending,,"ithome-cu,sohu-2g3g-2025",ending,,"ithome-cu,sohu-2g3g-2025"
 CN,china-unicom,China Unicom,中国联通,yes,,gsa-redcap-vp,yes,,gsa-redcap-vp,unlisted,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",ending,,ithome-cu,ending,2026-06-15,itsb-3g
-CN,china-broadnet,China Broadnet,中国广电,unknown,,,unknown,,,unlisted,gsma-iot,unlisted,gsma-iot,never,,,never,,
+CN,china-broadnet,China Broadnet,中国广电,yes,2022-06,"c114-cbn-wp-2025,ithome-cbn-wp-2025,c114-cbn-wp-2023",trial,2025-02,"c114-cbn-wp-2025,ithome-cbn-wp-2025",unlisted,gsma-iot,unlisted,gsma-iot,never,,,never,,
 JP,ntt-docomo,NTT docomo,NTT,yes,2021-12,docomo-sa,none,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",off,eseye-nb,off,2012,itsb-3g,off,2026-03-31,yokohama-3g
 JP,kddi,KDDI (au),KDDI,yes,2022,comsoc-kddi-sa,none,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,monogoto-lpwa,off,2012,itsb-3g,off,2022-03-31,yokohama-3g
 JP,softbank,SoftBank,SoftBank Corp.,yes,2021,rcr-sb-sa,yes,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",off,2012,itsb-3g,off,2024-04-15,yokohama-3g
@@ -34,24 +34,24 @@ QA,vodafone-qa,Vodafone Qatar,Vodafone Qatar,unknown,,,none,,,unlisted,gsma-iot,
 KW,ooredoo-kw,Ooredoo Kuwait,Ooredoo Group,unknown,,,none,,,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,powertec-ooredoo-kw
 KW,zain-kw,Zain Kuwait,Zain Group,unknown,,,none,,,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,kimovil-kw
 KW,stc-kw,stc Kuwait,stc Group,yes,,gsa-redcap-2604,yes,,gsa-redcap-2604,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,kimovil-kw
-IL,partner-il,Partner,Partner Communications,unknown,,,none,,,yes,monogoto-lpwa,yes,monogoto-lpwa,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
+IL,partner-il,Partner,Partner Communications,yes,2026-05,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,yes,monogoto-lpwa,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
 IL,hot-il,HOT Mobile,HOT,unknown,,,none,,,yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,gsma-iot,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
-IL,cellcom-il,Cellcom,Cellcom Israel,unknown,,,none,,,yes,monogoto-lpwa,unlisted,gsma-iot,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
+IL,cellcom-il,Cellcom,Cellcom Israel,yes,2024-12,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,unlisted,gsma-iot,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
 IL,pelephone-il,Pelephone,Bezeq,unknown,,,none,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa",never,,kimovil-il,off,2025-12-31,partner-sunset
-CA,rogers-ca,Rogers,Rogers Communications,unknown,,,unclear,,gsa-redcap,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2025,ms-3g-ca
-CA,bell-ca,Bell,BCE,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,ct-3g-ca
-CA,telus-ca,TELUS,TELUS,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,telus-3g
+CA,rogers-ca,Rogers,Rogers Communications,yes,2022-03,ca-rogers-sa-2022,yes,2026,"ca-rogers-redcap-2025,gsa-redcap-2609",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2025,ms-3g-ca
+CA,bell-ca,Bell,BCE,yes,2026-03,"ca-bell-sa-2026,ca-ctv-bell-sa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,ct-3g-ca
+CA,telus-ca,TELUS,TELUS,yes,2024-01,ca-telus-sa-2024,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,telus-3g
 IT,tim-it,TIM,Telecom Italia,unknown,,,none,,gsa-redcap-2604,yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2028-09,wl-sunset,off,2022,sostariffe-3g-it
 IT,vodafone-it,Vodafone,Fastweb + Vodafone (Swisscom),unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2030-12,wl-sunset,off,2021,sostariffe-3g-it
-IT,windtre-it,WindTre,CK Hutchison,unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,ending,,tecnoandroid-windtre-2026
-IT,iliad-it,Iliad,Iliad,unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,never,,kimovil-it,none,,tecnoandroid-iliad
+IT,windtre-it,WindTre,CK Hutchison,b2b,2025,"it-windtre-sa-2025,it-corcom-windtre-sa",none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,ending,,tecnoandroid-windtre-2026
+IT,iliad-it,Iliad,Iliad,rolling,2026-04,it-segugio-iliad-sa-2026,none,,gsa-redcap-2604,unlisted,,unlisted,,never,,kimovil-it,none,,tecnoandroid-iliad
 NL,kpn,KPN,KPN,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",unlisted,,planned,2027-12-01,wl-sunset,off,2022,totaltele-kpn
 NL,vodafone-nl,Vodafone,VodafoneZiggo,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2028,wl-sunset,off,2020,bright-2g
 NL,odido,Odido,Odido (formerly T-Mobile Netherlands),unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",off,2023,acm-2g3g,ending,,odido-3g-2026
-PL,orange-pl,Orange,Orange Polska,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,gsma-iot,none,,,off,2025,gsmmaniak-orange-3g
-PL,tmobile-pl,T-Mobile,Deutsche Telekom,unknown,,,none,,gsa-redcap-2604,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2023,telepolis-pl
-PL,play-pl,Play,Iliad,unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,ending,2026,prepaid-pl
-PL,plus-pl,Plus,Polkomtel (Cyfrowy Polsat),unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,none,,
+PL,orange-pl,Orange,Orange Polska,nsa,2026-11,pl-imagazine-sa-2026,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,gsma-iot,none,,,off,2025,gsmmaniak-orange-3g
+PL,tmobile-pl,T-Mobile,Deutsche Telekom,nsa,2026-11,pl-imagazine-sa-2026,none,,gsa-redcap-2604,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2023,telepolis-pl
+PL,play-pl,Play,Iliad,rolling,2026-11,"pl-play-sa-2026,pl-dcd-play-sa-2026",none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,ending,2026,prepaid-pl
+PL,plus-pl,Plus,Polkomtel (Cyfrowy Polsat),nsa,2026-11,pl-imagazine-sa-2026,none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,none,,
 MX,telcel,Telcel,América Móvil,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"monogoto-lpwa,lansitec-lpwa",none,,,none,,
 MX,att-mx,AT&T,AT&T,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",never,,operatorwatch-mx,none,,
 MX,altan,Altán,"Altán Redes (Red Compartida, wholesale)",unknown,,,none,,gsa-redcap-2604,yes,lansitec-lpwa,yes,lansitec-lpwa,never,,altan-redes,never,,altan-redes
@@ -62,9 +62,9 @@ IN,jio,Jio,Reliance Jio,unknown,,,none,,gsa-redcap-2604,unlisted,,yes,gsma-iot,n
 IN,airtel,Airtel,Bharti Airtel,unknown,,,none,,gsa-redcap-2604,unlisted,,yes,monogoto-lpwa,none,,telenet-airtel,off,2020,telenet-airtel
 IN,vi-in,Vi,Vodafone Idea,unknown,,,none,,gsa-redcap-2604,yes,monogoto-lpwa,unlisted,,none,,voicendata-vi,ending,,voicendata-vi
 IN,bsnl,BSNL,Government of India,unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,none,,,none,,
-SG,singtel,Singtel,Singtel,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
-SG,starhub,StarHub,StarHub,unknown,,,none,,gsa-redcap-2604,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
-SG,m1,M1,M1 (Keppel),unknown,,,yes,,gsa-redcap-2604,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
+SG,singtel,Singtel,Singtel,yes,2022,"sg-singtel-sa-2022,sg-imda-5g-2020",none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
+SG,starhub,StarHub,StarHub,yes,,"sg-starhub-sa,sg-starhub-sa-2021",none,,gsa-redcap-2604,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
+SG,m1,M1,M1 (Keppel),yes,2022,"sg-rcr-m1-sa-2022,sg-imda-5g-2020",yes,,gsa-redcap-2604,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,ptw-sg-2g,off,2024,abi-3g-sg
 SG,simba,SIMBA,"SIMBA Telecom (Tuas, formerly TPG Singapore)",unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,never,,powertec-simba,never,,powertec-simba
 ID,telkomsel,Telkomsel,Telkom Indonesia,unknown,,,none,,gsa-redcap-2604,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,ending,2022,prepaid-id
 ID,indosat,Indosat,Indosat Ooredoo Hutchison,unknown,,,none,,gsa-redcap-2604,unlisted,,yes,monogoto-lpwa,none,,,ending,2022,prepaid-id
@@ -72,15 +72,15 @@ ID,xlsmart,XLSMART,XL Axiata and Smartfren (merged),unknown,,,none,,gsa-redcap-2
 TR,turkcell,Turkcell,Turkcell,unknown,,,none,,gsa-redcap-2604,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2026,cullen-mena-2023,planned,2029,cullen-mena-2023
 TR,vodafone-tr,Vodafone,Vodafone Türkiye,unknown,,,none,,gsa-redcap-2604,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2026,cullen-mena-2023,planned,2029,cullen-mena-2023
 TR,turktelekom,Türk Telekom,Türk Telekom,unknown,,,none,,gsa-redcap-2604,unlisted,,unlisted,,planned,2026,cullen-mena-2023,planned,2029,cullen-mena-2023
-ES,movistar-es,Movistar,Telefónica,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027,telefonica-q1-2026,ending,2027-12-31,wl-sunset
-ES,vodafone-es,Vodafone,Zegona (Vodafone brand),unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027,wl-sunset,off,2024,xataka-3g-es
+ES,movistar-es,Movistar,Telefónica,yes,2023-07,"es-movistar-sa-2023,es-ericsson-movistar-sa-2023",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027,telefonica-q1-2026,ending,2027-12-31,wl-sunset
+ES,vodafone-es,Vodafone,Zegona (Vodafone brand),rolling,,"es-vodafone-sa,es-mwl-vodafone-sa",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027,wl-sunset,off,2024,xataka-3g-es
 ES,masorange-es,MasOrange,"MasOrange (Orange, Yoigo, MásMóvil)",yes,,gsa-redcap,yes,,gsa-redcap,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",planned,2030-12-31,roams-masorange,planned,2027-12-31,roams-masorange
-AU,telstra-au,Telstra,Telstra,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",none,,,off,2024-10-28,bizgov-3g-au
+AU,telstra-au,Telstra,Telstra,yes,,au-telstra-sa,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",none,,,off,2024-10-28,bizgov-3g-au
 AU,optus-au,Optus,Singtel,yes,,gsa-redcap,yes,,gsa-redcap,unlisted,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2024-10-28,bizgov-3g-au
-AU,vodafone-au,Vodafone,TPG Telecom,unknown,,,unknown,,,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2024-01,dcd-au-3g
-NZ,spark-nz,Spark,Spark New Zealand,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,lansitec-lpwa,none,,,off,2026-03-31,dcd-spark-3g
-NZ,one-nz,One NZ,One New Zealand (formerly Vodafone NZ),unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",off,2026-03,nzb-2g,off,2026-03,dcd-spark-3g
-NZ,2degrees-nz,2degrees,2degrees,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,gsma-iot,none,,,off,2026-02,dcd-spark-3g
+AU,vodafone-au,Vodafone,TPG Telecom,yes,2021,au-tpg-sa-2021,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2024-01,dcd-au-3g
+NZ,spark-nz,Spark,Spark New Zealand,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,lansitec-lpwa,none,,,off,2026-03-31,dcd-spark-3g
+NZ,one-nz,One NZ,One New Zealand (formerly Vodafone NZ),unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",off,2026-03,nzb-2g,off,2026-03,dcd-spark-3g
+NZ,2degrees-nz,2degrees,2degrees,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,gsma-iot,none,,,off,2026-02,dcd-spark-3g
 RU,ru-mts,MTS,MTS,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
 RU,ru-megafon,MegaFon,MegaFon,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
 RU,ru-beeline,Beeline,VimpelCom,unknown,,,unknown,,,yes,monogoto-lpwa,yes,monogoto-lpwa,unknown,,,unknown,,
@@ -138,9 +138,9 @@ MN,mn-unitel,Unitel,Unitel,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unk
 MN,mn-mobicom,MobiCom,KDDI,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 MN,mn-skytel,Skytel,Skytel,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 MN,mn-gmobile,G-Mobile,G-Mobile,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-MO,mo-ctm,CTM,CTM,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-MO,mo-china-telecom,China Telecom,China Telecom,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-MO,mo-three,3,CK Hutchison,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
+MO,mo-ctm,CTM,CTM,yes,2022-11,"mo-ctm-5g-2022,mo-ctm-sa-roam-2024",unclear,2025-07,mo-ctm-55g-2025,unlisted,,unlisted,,unknown,,,unknown,,
+MO,mo-china-telecom,China Telecom,China Telecom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+MO,mo-three,3,CK Hutchison,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
 BN,bn-dst,UNN (DST · imagine · Progresif),Unified National Networks,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 AZ,az-azercell,Azercell,Azercell,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 AZ,az-bakcell,Bakcell,Bakcell,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
@@ -376,95 +376,95 @@ OM,om-vodafone,Vodafone,Vodafone Oman,unknown,,,unknown,,,unlisted,,unlisted,,no
 BH,bh-batelco,Batelco,Beyon,unknown,,,unknown,,,unlisted,,unlisted,,off,2021,wl-sunset,none,,
 BH,bh-zain,Zain,Zain,unknown,,,unknown,,,unlisted,,unlisted,,none,,,ending,2022-07,wl-sunset
 BH,bh-stc,stc,stc,unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
-HK,hk-csl,csl,HKT,unknown,,,unknown,,,yes,monogoto-lpwa,yes,monogoto-lpwa,off,2021,wl-sunset,none,,
-HK,hk-smartone,SmarTone,SmarTone,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2022-10,wl-sunset,ending,2026-09,wl-sunset
-HK,hk-three,3 (Three),CK Hutchison,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2021,wl-sunset,planned,2026-10,wl-sunset
-HK,hk-chinamobilehongkong,China Mobile Hong Kong,China Mobile,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,none,,
-TW,tw-chunghwatelecom,Chunghwa Telecom,Chunghwa Telecom,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,wl-sunset,off,2024-12,wl-sunset
-TW,tw-fareastone,FarEasTone,Far EasTone,unknown,,,unknown,,,yes,monogoto-lpwa,yes,"gsma-iot,lansitec-lpwa",off,2017,wl-sunset,off,2024-06,wl-sunset
-TW,tw-taiwanmobile,Taiwan Mobile,Taiwan Mobile,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa",off,2017,wl-sunset,off,2024-06,wl-sunset
-IE,ie-vodafone,Vodafone,Vodafone,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",ending,2025-12,wl-sunset,off,2024-12,wl-sunset
-IE,ie-three,Three,CK Hutchison,unknown,,,unknown,,,yes,monogoto-lpwa,yes,monogoto-lpwa,none,,,off,2024-12,wl-sunset
-IE,ie-eir,Eir,eir,unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
-BE,be-proximus,Proximus,Proximus,unknown,,,unknown,,,yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2029-06,wl-sunset,off,2024-12,wl-sunset
-BE,be-base,BASE,Telenet (Liberty Global),unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,none,,
-BE,be-orange,Orange,Orange,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2028-12,wl-sunset,off,2025-07,wl-sunset
-CH,ch-swisscom,Swisscom,Swisscom,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2020,wl-sunset,off,2026-04,wl-sunset
-CH,ch-sunrise,Sunrise,Sunrise,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa",off,2023,wl-sunset,off,2025-06,wl-sunset
-CH,ch-salt,Salt,Salt,unknown,,,unknown,,,unlisted,,unlisted,,off,2020,wl-sunset,none,,
-AT,at-a1,A1,A1 Group,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2025-06,wl-sunset
-AT,at-magenta,Magenta,Deutsche Telekom,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",yes,"monogoto-lpwa,lansitec-lpwa",none,,,none,,
-AT,at-drei,Drei,CK Hutchison,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,none,,,none,,
-PT,pt-meo,MEO,Altice,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",yes,lansitec-lpwa,none,,,ending,2023-09,wl-sunset
-PT,pt-nos,NOS,NOS,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",none,,,none,,
-PT,pt-vodafone,Vodafone,Vodafone,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",ending,2025-12,wl-sunset,off,2024,wl-sunset
-PT,pt-digi,Digi,Digi,unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
-SE,se-telia,Telia,Telia,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",planned,2027-12,wl-sunset,off,2023,wl-sunset
-SE,se-tele2,Tele2,Tele2,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,dt-iot-roaming-2026,off,2025-12,wl-sunset,off,2025-12,wl-sunset
-SE,se-telenor,Telenor,Telenor,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,gsma-iot,off,2025-12,wl-sunset,off,2025-12,wl-sunset
-SE,se-tre,Tre,CK Hutchison,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,none,,,off,2025-12,wl-sunset
-DK,dk-tdc,TDC,TDC Net,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2030,wl-sunset,off,2023-11,wl-sunset
-DK,dk-telenor,Telenor,Telenor,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2030,wl-sunset,off,2023-10,wl-sunset
-DK,dk-telia,Norlys (formerly Telia Denmark),Norlys,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",none,,,off,2023,wl-sunset
-DK,dk-three,3 (Three),CK Hutchison,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,none,,,off,2025-12,wl-sunset
-NO,no-telenor,Telenor,Telenor,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027-12,wl-sunset,off,2021,wl-sunset
-NO,no-telia,Telia,Telia,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",off,2025-12,wl-sunset,off,2021,wl-sunset
-NO,no-ice,Ice,Lyse,unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
+HK,hk-csl,csl,HKT,yes,,hk-csl-5g-sa,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,monogoto-lpwa,off,2021,wl-sunset,none,,
+HK,hk-smartone,SmarTone,SmarTone,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2022-10,wl-sunset,ending,2026-09,wl-sunset
+HK,hk-three,3 (Three),CK Hutchison,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2021,wl-sunset,planned,2026-10,wl-sunset
+HK,hk-chinamobilehongkong,China Mobile Hong Kong,China Mobile,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,none,,
+TW,tw-chunghwatelecom,Chunghwa Telecom,Chunghwa Telecom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2017,wl-sunset,off,2024-12,wl-sunset
+TW,tw-fareastone,FarEasTone,Far EasTone,rolling,2026-12,"tw-cna-fet-5gsa-2026,tw-technews-5gsa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,"gsma-iot,lansitec-lpwa",off,2017,wl-sunset,off,2024-06,wl-sunset
+TW,tw-taiwanmobile,Taiwan Mobile,Taiwan Mobile,yes,2026-12,"tw-nownews-5gsa-2026,tw-technews-5gsa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"gsma-iot,monogoto-lpwa",off,2017,wl-sunset,off,2024-06,wl-sunset
+IE,ie-vodafone,Vodafone,Vodafone,nsa,2026-11,ie-vodafone-sa-plan-2026,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",ending,2025-12,wl-sunset,off,2024-12,wl-sunset
+IE,ie-three,Three,CK Hutchison,b2b,2023-12,"ie-three-sa-2023,ie-fierce-three-sa",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,monogoto-lpwa,none,,,off,2024-12,wl-sunset
+IE,ie-eir,Eir,eir,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,none,,
+BE,be-proximus,Proximus,Proximus,rolling,2026-04,"be-proximus-sa-2026,be-techzine-proximus-sa",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2029-06,wl-sunset,off,2024-12,wl-sunset
+BE,be-base,BASE,Telenet (Liberty Global),unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,none,,
+BE,be-orange,Orange,Orange,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2028-12,wl-sunset,off,2025-07,wl-sunset
+CH,ch-swisscom,Swisscom,Swisscom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",off,2020,wl-sunset,off,2026-04,wl-sunset
+CH,ch-sunrise,Sunrise,Sunrise,yes,2025,"ch-sunrise-sa,ch-comcom-coverage",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa",off,2023,wl-sunset,off,2025-06,wl-sunset
+CH,ch-salt,Salt,Salt,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,off,2020,wl-sunset,none,,
+AT,at-a1,A1,A1 Group,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2025-06,wl-sunset
+AT,at-magenta,Magenta,Deutsche Telekom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",yes,"monogoto-lpwa,lansitec-lpwa",none,,,none,,
+AT,at-drei,Drei,CK Hutchison,yes,2022-09,"at-drei-sa-ots-2026,at-rcr-drei-sa-2022",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,,none,,,none,,
+PT,pt-meo,MEO,Altice,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",yes,lansitec-lpwa,none,,,ending,2023-09,wl-sunset
+PT,pt-nos,NOS,NOS,yes,2023-11,"pt-dcd-nos-sa-2023,pt-5gobs-nos-sa-2023",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",none,,,none,,
+PT,pt-vodafone,Vodafone,Vodafone,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",ending,2025-12,wl-sunset,off,2024,wl-sunset
+PT,pt-digi,Digi,Digi,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,none,,
+SE,se-telia,Telia,Telia,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,lansitec-lpwa",planned,2027-12,wl-sunset,off,2023,wl-sunset
+SE,se-tele2,Tele2,Tele2,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,dt-iot-roaming-2026,off,2025-12,wl-sunset,off,2025-12,wl-sunset
+SE,se-telenor,Telenor,Telenor,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,gsma-iot,off,2025-12,wl-sunset,off,2025-12,wl-sunset
+SE,se-tre,Tre,CK Hutchison,yes,2025-12,"se-ericsson-tre-sa-2026,se-cw-tre-sa-2025",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,,none,,,off,2025-12,wl-sunset
+DK,dk-tdc,TDC,TDC Net,yes,2023-08,"dk-ericsson-tdc-sa-2023,dk-telecoms-tdc-sa-2023",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2030,wl-sunset,off,2023-11,wl-sunset
+DK,dk-telenor,Telenor,Telenor,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2030,wl-sunset,off,2023-10,wl-sunset
+DK,dk-telia,Norlys (formerly Telia Denmark),Norlys,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",none,,,off,2023,wl-sunset
+DK,dk-three,3 (Three),CK Hutchison,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,,none,,,off,2025-12,wl-sunset
+NO,no-telenor,Telenor,Telenor,unknown,,,unclear,2026-09,gsa-redcap-2609,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",planned,2027-12,wl-sunset,off,2021,wl-sunset
+NO,no-telia,Telia,Telia,b2b,2026-02,"no-telia-sa-2026,no-mobileeurope-telia-sa",unclear,2026-09,gsa-redcap-2609,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",off,2025-12,wl-sunset,off,2021,wl-sunset
+NO,no-ice,Ice,Lyse,b2b,2024-09,"no-ice-sa-2024,no-opensignal-2411",unclear,2026-09,gsa-redcap-2609,unlisted,,unlisted,,none,,,none,,
 RO,ro-orange,Orange,Orange,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
 RO,ro-vodafone,Vodafone,Vodafone,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
 RO,ro-digi,Digi,Digi,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 RO,ro-telekom,Telekom,Deutsche Telekom,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-CZ,cz-t-mobile,T-Mobile,Deutsche Telekom,unknown,,,unknown,,,yes,dt-iot-roam,yes,"dt-iot-roam,monogoto-lpwa",unknown,,,unknown,,
-CZ,cz-o2,O2,O2,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
-CZ,cz-vodafone,Vodafone,Vodafone,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-FI,fi-dna,DNA,Telenor,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-FI,fi-elisa,Elisa,Elisa,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-FI,fi-telia,Telia,Telia,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"dt-iot-roam,lansitec-lpwa",unknown,,,unknown,,
-GR,gr-cosmote,Cosmote,Deutsche Telekom,unknown,,,unknown,,,yes,onomondo-ltem,yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-GR,gr-vodafone,Vodafone,Vodafone,unknown,,,unknown,,,yes,"onomondo-ltem,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-GR,gr-nova,NOVA,NOVA,unknown,,,unknown,,,yes,"onomondo-ltem,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa",unknown,,,unknown,,
-HU,hu-magyar-telekom,Magyar Telekom,Deutsche Telekom,unknown,,,unknown,,,yes,"dt-iot-roam,thingsmobile-ltem",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-HU,hu-vodafone,One (formerly Vodafone Hungary),4iG (with the Hungarian state via Corvinus),unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"dt-iot-roam,lansitec-lpwa",unknown,,,unknown,,
-HU,hu-yettel,Yettel,Yettel,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,monogoto-lpwa,unknown,,,unknown,,
-SK,sk-telekom,Telekom,Deutsche Telekom,unknown,,,unknown,,,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
-SK,sk-orange,Orange,Orange,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
-SK,sk-o2,O2,O2,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-SK,sk-4ka,4ka,4ka,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
+CZ,cz-t-mobile,T-Mobile,Deutsche Telekom,nsa,2026-09,cz-opensignal-2609,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,dt-iot-roam,yes,"dt-iot-roam,monogoto-lpwa",unknown,,,unknown,,
+CZ,cz-o2,O2,O2,yes,2025-06,"cz-opensignal-2609,cz-lupa-o2-sa-2025",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
+CZ,cz-vodafone,Vodafone,Vodafone,nsa,2026-09,cz-opensignal-2609,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+FI,fi-dna,DNA,Telenor,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+FI,fi-elisa,Elisa,Elisa,yes,2024-02,"fi-elisa-sa-2024,fi-5gobs-elisa-sa-2024",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+FI,fi-telia,Telia,Telia,rolling,2022-09,fi-nokia-telia-sa-2022,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"dt-iot-roam,lansitec-lpwa",unknown,,,unknown,,
+GR,gr-cosmote,Cosmote,Deutsche Telekom,yes,2024-06,"gr-opensignal-2501,gr-cnn-cosmote-sa",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,onomondo-ltem,yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+GR,gr-vodafone,Vodafone,Vodafone,nsa,2026-09,gr-opensignal-2609,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"onomondo-ltem,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+GR,gr-nova,NOVA,NOVA,nsa,2026-09,gr-opensignal-2609,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"onomondo-ltem,monogoto-lpwa",yes,"dt-iot-roam,monogoto-lpwa",unknown,,,unknown,,
+HU,hu-magyar-telekom,Magyar Telekom,Deutsche Telekom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,thingsmobile-ltem",yes,"dt-iot-roam,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+HU,hu-vodafone,One (formerly Vodafone Hungary),4iG (with the Hungarian state via Corvinus),unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"dt-iot-roam,lansitec-lpwa",unknown,,,unknown,,
+HU,hu-yettel,Yettel,Yettel,yes,2023-11,"hu-yettel-sa-2023,hu-telex-yettel-sa-2025",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,monogoto-lpwa,unknown,,,unknown,,
+SK,sk-telekom,Telekom,Deutsche Telekom,b2b,2026-03,sk-telecompaper-sa-2026,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
+SK,sk-orange,Orange,Orange,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
+SK,sk-o2,O2,O2,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+SK,sk-4ka,4ka,4ka,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
 BG,bg-a1,A1,A1,unknown,,,unknown,,,yes,gsma-iot,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
 BG,bg-yettel,Yettel,Yettel,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,unknown,,,unknown,,
 BG,bg-vivacom,Vivacom,Vivacom,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-HR,hr-hrvatski-telekom,Hrvatski Telekom,Deutsche Telekom,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
-HR,hr-a1,A1,A1,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-HR,hr-telemach,Telemach,Telemach,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-SI,si-telekom-slovenije,Telekom Slovenije,Telekom Slovenije,unknown,,,unknown,,,unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-SI,si-a1,A1,A1,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
-SI,si-telemach,Telemach,Telemach,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-LT,lt-telia,Telia,Telia,unknown,,,unknown,,,yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
-LT,lt-bite,Bite,Bite,unknown,,,unknown,,,yes,monogoto-lpwa,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-LT,lt-tele2,Tele2,Tele2,unknown,,,unknown,,,unlisted,,yes,lansitec-lpwa,unknown,,,unknown,,
-LV,lv-lmt,LMT,LMT,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-LV,lv-tele2,Tele2,Tele2,unknown,,,unknown,,,unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-LV,lv-bite,Bite,Bite,unknown,,,unknown,,,unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-EE,ee-telia,Telia,Telia,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
-EE,ee-elisa,Elisa,Elisa,unknown,,,unknown,,,yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-EE,ee-tele2,Tele2,Tele2,unknown,,,unknown,,,unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
-LU,lu-post,POST,POST,unknown,,,unknown,,,yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
-LU,lu-orange,Orange,Orange,unknown,,,unknown,,,unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
-LU,lu-tango,Tango,Proximus,unknown,,,unknown,,,yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
-CY,cy-cyta,Cytamobile-Vodafone,Cyta,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-CY,cy-epic,Epic,Epic,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-CY,cy-primetel,PrimeTel,PrimeTel,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-MT,mt-go,GO,GO,unknown,,,unknown,,,unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
-MT,mt-epic,Epic,Epic,unknown,,,unknown,,,unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
-MT,mt-melita,Melita,Melita,unknown,,,unknown,,,unlisted,,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
-IS,is-siminn,Síminn,Síminn,unknown,,,unknown,,,yes,thingsmobile-ltem,yes,dt-iot-roaming-2026,unknown,,,unknown,,
-IS,is-nova,Nova,Nova,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,unknown,,,unknown,,
-IS,is-syn,Sýn,Sýn,unknown,,,unknown,,,yes,monogoto-lpwa,unlisted,,unknown,,,unknown,,
+HR,hr-hrvatski-telekom,Hrvatski Telekom,Deutsche Telekom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
+HR,hr-a1,A1,A1,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+HR,hr-telemach,Telemach,Telemach,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+SI,si-telekom-slovenije,Telekom Slovenije,Telekom Slovenije,yes,2026-05,"si-telekom-sa-2026,si-ericsson-sa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+SI,si-a1,A1,A1,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
+SI,si-telemach,Telemach,Telemach,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+LT,lt-telia,Telia,Telia,yes,2025-12,"lt-5gobs-telia-sa-2025,lt-gsma-telia-sa",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
+LT,lt-bite,Bite,Bite,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+LT,lt-tele2,Tele2,Tele2,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,lansitec-lpwa,unknown,,,unknown,,
+LV,lv-lmt,LMT,LMT,yes,2025-07,lv-lmt-sa-2025,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+LV,lv-tele2,Tele2,Tele2,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+LV,lv-bite,Bite,Bite,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+EE,ee-telia,Telia,Telia,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,lansitec-lpwa",unknown,,,unknown,,
+EE,ee-elisa,Elisa,Elisa,yes,2026-08,ee-elisa-sa-2026,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"dt-iot-roam,monogoto-lpwa,thingsmobile-ltem,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+EE,ee-tele2,Tele2,Tele2,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
+LU,lu-post,POST,POST,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,,unknown,,,unknown,,
+LU,lu-orange,Orange,Orange,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
+LU,lu-tango,Tango,Proximus,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
+CY,cy-cyta,Cytamobile-Vodafone,Cyta,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+CY,cy-epic,Epic,Epic,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+CY,cy-primetel,PrimeTel,PrimeTel,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
+MT,mt-go,GO,GO,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,monogoto-lpwa,unknown,,,unknown,,
+MT,mt-epic,Epic,Epic,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"monogoto-lpwa,lansitec-lpwa",unknown,,,unknown,,
+MT,mt-melita,Melita,Melita,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,yes,"gsma-iot,monogoto-lpwa",unknown,,,unknown,,
+IS,is-siminn,Síminn,Síminn,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,thingsmobile-ltem,yes,dt-iot-roaming-2026,unknown,,,unknown,,
+IS,is-nova,Nova,Nova,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,,unknown,,,unknown,,
+IS,is-syn,Sýn,Sýn,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,monogoto-lpwa,unlisted,,unknown,,,unknown,,
 ET,et-safaricom,Safaricom Ethiopia,Safaricom Telecommunications Ethiopia (Global Partnership for Ethiopia),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-DE,de-1und1,1&1,1&1 AG (United Internet),unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
-ES,es-digi,Digi,Digi Spain Telecom (DIGI Communications),unknown,,,unknown,,,unlisted,,unlisted,,none,,,none,,
-CA,ca-freedom,Freedom Mobile,"Quebecor (Vidéotron), since 2023",unknown,,,unknown,,,unlisted,,unlisted,,none,,,unknown,,
-CA,ca-videotron,Vidéotron,Quebecor,unknown,,,unknown,,,unlisted,,unlisted,,none,,,unknown,,
+DE,de-1und1,1&1,1&1 AG (United Internet),unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,none,,
+ES,es-digi,Digi,Digi Spain Telecom (DIGI Communications),unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,none,,
+CA,ca-freedom,Freedom Mobile,"Quebecor (Vidéotron), since 2023",unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,unknown,,
+CA,ca-videotron,Vidéotron,Quebecor,nsa,2026-02,"samsung-vid-nsa-2026,rcr-vid-nsa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,none,,,unknown,,
 KH,kh-seatel,Seatel (Yes),SEATEL Group,unknown,,,unknown,,,unlisted,,unlisted,,never,,,never,,
 ME,me-mtel,m:tel,Telekom Srbija / Telekom Srpske,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 SN,sn-yas,"Yas (formerly Free, Tigo)",Yas Group (AXIAN Telecom),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
@@ -486,7 +486,10 @@ TO,to-tcc,U-Call (TCC),Tonga Communications Corporation,unknown,,,unknown,,,unli
 GN,gn-areeba,Areeba (formerly MTN Guinée),State of Guinea (nationalised December 2025),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 GN,gn-cellcom,Cellcom,Cellcom Guinée,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 TG,tg-moov,Moov Africa,Maroc Telecom (Etisalat Group),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
-SI,si-t2,T-2,T-2 d.o.o.,unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
+SI,si-t2,T-2,T-2 d.o.o.,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",unlisted,,unlisted,,unknown,,,unknown,,
 LA,la-etl,ETL,Enterprise of Telecommunications Lao (ETL),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 CM,cm-camtel,Camtel (Blue),Cameroon Telecommunications (state-owned),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
 GQ,gq-getesa,Getesa,GETESA (state-owned),unknown,,,unknown,,,unlisted,,unlisted,,unknown,,,unknown,,
+IQ,iq-zain,Zain Iraq,Zain Group,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609",unlisted,,unlisted,,unknown,,,unknown,,
+IQ,iq-asiacell,Asiacell,Ooredoo Group,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609",unlisted,,unlisted,,unknown,,,unknown,,
+IQ,iq-korek,Korek Telecom,Korek Telecom,unknown,,,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609",unlisted,,unlisted,,unknown,,,unknown,,
