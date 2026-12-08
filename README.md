@@ -19,13 +19,13 @@ Spotted an error, or have an operator or regulator document, a field measurement
 | `atlas.json` | Everything in one JSON file | — |
 | `bands.csv` | 4G/5G band reference | 148 |
 | `iot_networks.csv` | LTE-M and NB-IoT networks | 208 |
-| `model_verdicts.csv` | Every module and device rated on every network, with the bands it lacks | 18135 |
+| `model_verdicts.csv` | Every module and device rated on every network, with the bands it lacks | 255398 |
 | `models.csv` | Modules and IoT devices (DTUs, routers, trackers): bands and sources | 517 |
 | `network_bands.csv` | The 4G/5G bands each network uses | 2104 |
 | `networks.csv` | Networks: market, operator, technologies and switch-off status | 494 |
 | `pulse.csv` | Network pulse: industry indicators over time, with sources | 44 |
 | `redcap_networks.csv` | 5G RedCap launches, deployments and trials | 24 |
-| `sources.csv` | Sources and evidence grades (A official / B industry / C distributors and media) | 476 |
+| `sources.csv` | Sources and evidence grades (A official / B industry / C distributors and media) | 2025 |
 | `sunset.csv` | 2G, 3G and NB-IoT switch-off events | 84 |
 | `readiness.json` / `readiness.csv` | Global IoT readiness index: score, rank and the four parts (coverage, LTE-M/NB-IoT, 5G and RedCap, device fit) per country | 172 |
 | `quality.json` | The data-quality checks run before every update, and the cross-verification shares | — |
@@ -66,13 +66,13 @@ Found something out of date? Open an issue with a link to the operator's or make
 | `atlas.json` | 全部数据（JSON） | — |
 | `bands.csv` | 4G/5G 频段参数 | 148 |
 | `iot_networks.csv` | LTE-M 与 NB-IoT 网络 | 208 |
-| `model_verdicts.csv` | 每款模组与设备在每张网络上的评级与缺少的频段 | 18135 |
+| `model_verdicts.csv` | 每款模组与设备在每张网络上的评级与缺少的频段 | 255398 |
 | `models.csv` | 模组与物联网设备（DTU、路由器、定位器）：频段与来源 | 517 |
 | `network_bands.csv` | 每张网络在用的 4G/5G 频段 | 2104 |
 | `networks.csv` | 网络清单（国家、运营商、技术与退网状态） | 494 |
 | `pulse.csv` | 网络脉搏：行业指标的历史数据与来源 | 44 |
 | `redcap_networks.csv` | 5G RedCap 商用、部署与试验 | 24 |
-| `sources.csv` | 来源清单与证据等级（A 官方 / B 行业 / C 经销商与媒体） | 476 |
+| `sources.csv` | 来源清单与证据等级（A 官方 / B 行业 / C 经销商与媒体） | 2025 |
 | `sunset.csv` | 2G、3G 与 NB-IoT 退网事件 | 84 |
 | `readiness.json` / `readiness.csv` | 全球物联网联接就绪指数：每个国家的分数、排名与四个分项（覆盖、LTE-M/NB-IoT、5G 与 RedCap、设备适配） | 172 |
 | `quality.json` | 每次更新前运行的数据校验与交叉印证比例 | — |
