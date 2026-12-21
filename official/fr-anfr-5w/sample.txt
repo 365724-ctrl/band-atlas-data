@@ -1,4 +1,4 @@
-=== 20261031-export-etalab-ref.zip (4810 bytes)
+=== 20261130-export-etalab-ref.zip (4810 bytes)
 ZIP: 4 files
   SUP_EXPLOITANT.txt  3362 bytes
   SUP_NATURE.txt  785 bytes
@@ -18,13 +18,13 @@ ADM_ID;ADM_LB_NOM
 9;PNM
 11;CNES
 
-=== 20261031-export-etalab-data.zip (64998169 bytes)
+=== 20261130-export-etalab-data.zip (65376471 bytes)
 ZIP: 5 files
-  SUP_STATION.txt  11228101 bytes
-  SUP_SUPPORT.txt  18693784 bytes
-  SUP_ANTENNE.txt  29942631 bytes
-  SUP_EMETTEUR.txt  116454084 bytes
-  SUP_BANDE.txt  200107822 bytes
+  SUP_STATION.txt  11271096 bytes
+  SUP_SUPPORT.txt  18769135 bytes
+  SUP_ANTENNE.txt  30031500 bytes
+  SUP_EMETTEUR.txt  116651319 bytes
+  SUP_BANDE.txt  200183503 bytes
 --- first lines of SUP_STATION.txt
 STA_NM_ANFR;ADM_ID;DEM_NM_COMSIS;DTE_IMPLANTATION;DTE_MODIF;DTE_EN_SERVICE;STA_NM_USER
 0010030350;2;602398;04/09/2009;;04/09/2009;003

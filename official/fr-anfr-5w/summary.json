@@ -1,23 +1,23 @@
 {
- "made": "2026-11-16T16:56:16Z",
+ "made": "2026-12-21T08:48:06Z",
  "tables": {
   "station": {
-   "file": "fr-anfr-5w__20261031-export-etalab-data.zip",
+   "file": "fr-anfr-5w__20261130-export-etalab-data.zip",
    "member": "SUP_STATION.txt",
-   "bytes": 11228101
+   "bytes": 11271096
   },
   "support": {
-   "file": "fr-anfr-5w__20261031-export-etalab-data.zip",
+   "file": "fr-anfr-5w__20261130-export-etalab-data.zip",
    "member": "SUP_SUPPORT.txt",
-   "bytes": 18693784
+   "bytes": 18769135
   },
   "emetteur": {
-   "file": "fr-anfr-5w__20261031-export-etalab-data.zip",
+   "file": "fr-anfr-5w__20261130-export-etalab-data.zip",
    "member": "SUP_EMETTEUR.txt",
-   "bytes": 116454084
+   "bytes": 116651319
   },
   "exploitant": {
-   "file": "fr-anfr-5w__20261031-export-etalab-ref.zip",
+   "file": "fr-anfr-5w__20261130-export-etalab-ref.zip",
    "member": "SUP_EXPLOITANT.txt",
    "bytes": 3362
   }
@@ -44,132 +44,131 @@
    "EMR_DT_SERVICE"
   ]
  },
- "transmitters_read": 2464000,
+ "transmitters_read": 2467208,
  "operators": {
   "BOUYGUES TELECOM": {
-   "5G NR 2100": 22620,
-   "5G NR 3500": 13074,
-   "GSM 1800": 139,
-   "GSM 900": 19281,
-   "LTE 1800": 25891,
-   "LTE 2100": 12921,
-   "LTE 2600": 19239,
-   "LTE 700": 27873,
-   "LTE 800": 33622,
-   "UMTS 2100": 596,
-   "UMTS 900": 30678
+   "5G NR 2100": 22810,
+   "5G NR 3500": 13142,
+   "GSM 1800": 136,
+   "GSM 900": 19253,
+   "LTE 1800": 26023,
+   "LTE 2100": 12363,
+   "LTE 2600": 19378,
+   "LTE 700": 28166,
+   "LTE 800": 33733,
+   "UMTS 2100": 591,
+   "UMTS 900": 30698
   },
   "SFR": {
-   "5G NR 2100": 16173,
-   "5G NR 3500": 12613,
-   "GSM 1800": 115,
-   "GSM 900": 20361,
-   "LTE 1800": 24675,
-   "LTE 2100": 22621,
-   "LTE 2600": 17724,
-   "LTE 700": 22942,
-   "LTE 800": 32192,
-   "UMTS 2100": 4173,
-   "UMTS 900": 30416
+   "5G NR 2100": 16541,
+   "5G NR 3500": 12654,
+   "GSM 1800": 108,
+   "GSM 900": 19728,
+   "LTE 1800": 24763,
+   "LTE 2100": 22566,
+   "LTE 2600": 17805,
+   "LTE 700": 23170,
+   "LTE 800": 32260,
+   "UMTS 2100": 3883,
+   "UMTS 900": 30423
   },
   "ORANGE": {
    "5G NR 1400 Expe": 6,
-   "5G NR 2100": 5001,
+   "5G NR 2100": 5099,
    "5G NR 26 GHz Expe": 1,
-   "5G NR 3500": 16964,
+   "5G NR 3500": 17040,
    "5G NR 3800-4200 Expe": 3,
-   "5G NR 700": 15870,
-   "GSM 1800": 6,
-   "GSM 900": 906,
-   "LTE 1800": 27316,
-   "LTE 2100": 19747,
-   "LTE 2600": 14490,
-   "LTE 700": 25421,
-   "LTE 800": 34037,
-   "LTE 900": 329,
-   "UMTS 2100": 1149,
-   "UMTS 900": 30977
+   "5G NR 700": 15991,
+   "GSM 900": 47,
+   "LTE 1800": 27383,
+   "LTE 2100": 19770,
+   "LTE 2600": 14536,
+   "LTE 700": 25415,
+   "LTE 800": 34126,
+   "LTE 900": 330,
+   "UMTS 2100": 1133,
+   "UMTS 900": 30994
   },
   "FREE MOBILE": {
-   "5G NR 2100": 44,
-   "5G NR 3500": 13456,
-   "5G NR 700": 26368,
-   "LTE 1800": 26918,
-   "LTE 2100": 24721,
-   "LTE 2600": 24501,
-   "LTE 700": 33314,
-   "LTE 800": 6738,
-   "LTE 900": 26774,
+   "5G NR 2100": 158,
+   "5G NR 3500": 13495,
+   "5G NR 700": 26418,
+   "LTE 1800": 26968,
+   "LTE 2100": 24768,
+   "LTE 2600": 24547,
+   "LTE 700": 33488,
+   "LTE 800": 6862,
+   "LTE 900": 26823,
    "UMTS 2100": 25,
-   "UMTS 900": 6791
+   "UMTS 900": 6913
   },
   "OUTREMER TELECOM": {
    "5G NR 3500": 234,
-   "GSM 900": 506,
-   "LTE 1800": 513,
-   "LTE 2100": 488,
-   "LTE 2600": 504,
-   "LTE 700": 305,
-   "LTE 800": 507,
+   "GSM 900": 505,
+   "LTE 1800": 514,
+   "LTE 2100": 489,
+   "LTE 2600": 505,
+   "LTE 700": 311,
+   "LTE 800": 508,
    "UMTS 2100": 493,
    "UMTS 900": 488
   },
   "SNCF RÃ©seau": {
-   "GSM R": 3779
+   "GSM R": 3780
   },
   "SRR": {
    "5G NR 3500": 265,
    "GSM 1800": 2,
-   "GSM 900": 461,
+   "GSM 900": 462,
    "LTE 1800": 466,
-   "LTE 2100": 371,
+   "LTE 2100": 372,
    "LTE 2600": 466,
-   "LTE 700": 336,
+   "LTE 700": 338,
    "LTE 800": 474,
-   "UMTS 2100": 381,
+   "UMTS 2100": 378,
    "UMTS 900": 476
   },
   "DIGICEL": {
    "5G NR 3500": 94,
-   "5G NR 700": 53,
-   "LTE 1800": 475,
-   "LTE 2100": 473,
-   "LTE 2600": 470,
-   "LTE 700": 87,
+   "5G NR 700": 54,
+   "LTE 1800": 473,
+   "LTE 2100": 471,
+   "LTE 2600": 468,
+   "LTE 700": 88,
    "LTE 800": 133,
-   "LTE 900": 299,
-   "UMTS 2100": 492,
-   "UMTS 900": 475
-  },
-  "TELCO OI": {
-   "5G NR 3500": 207,
-   "5G NR 700": 272,
-   "GSM 1800": 2,
-   "GSM 900": 355,
-   "LTE 1800": 355,
-   "LTE 2100": 291,
-   "LTE 2600": 321,
-   "LTE 700": 49,
-   "LTE 800": 355,
-   "UMTS 2100": 355,
-   "UMTS 900": 355
+   "LTE 900": 345,
+   "UMTS 2100": 490,
+   "UMTS 900": 473
   },
   "FREE CARAIBES": {
-   "5G NR 3500": 73,
-   "5G NR 700": 55,
-   "LTE 1800": 473,
-   "LTE 2100": 473,
-   "LTE 2600": 469,
+   "5G NR 3500": 74,
+   "5G NR 700": 57,
+   "LTE 1800": 472,
+   "LTE 2100": 471,
+   "LTE 2600": 468,
    "LTE 700": 20,
-   "LTE 800": 360,
-   "LTE 900": 72,
-   "UMTS 2100": 473,
-   "UMTS 900": 418
+   "LTE 800": 358,
+   "LTE 900": 108,
+   "UMTS 2100": 472,
+   "UMTS 900": 464
+  },
+  "TELCO OI": {
+   "5G NR 3500": 213,
+   "5G NR 700": 278,
+   "GSM 1800": 2,
+   "GSM 900": 359,
+   "LTE 1800": 359,
+   "LTE 2100": 297,
+   "LTE 2600": 327,
+   "LTE 700": 49,
+   "LTE 800": 359,
+   "UMTS 2100": 359,
+   "UMTS 900": 359
   },
   "Gouv Nelle CalÃ©donie (OPT)": {
    "5G NR 700": 18,
-   "GSM 900": 272,
-   "LTE 1800": 252,
+   "GSM 900": 271,
+   "LTE 1800": 253,
    "LTE 2100": 60,
    "LTE 2600": 1,
    "LTE 2600 P": 4,
@@ -179,12 +178,12 @@
    "UMTS 900": 501
   },
   "ONATI": {
-   "5G NR 3500": 28,
+   "5G NR 3500": 32,
    "GSM 900": 370,
    "LTE 1800": 245,
    "LTE 2100": 221,
    "LTE 2600": 119,
-   "LTE 800": 352,
+   "LTE 800": 357,
    "UMTS 2100": 7,
    "UMTS 900": 256
   },
@@ -201,12 +200,12 @@
    "GSM 900": 183,
    "LTE 1800": 116,
    "LTE 2100": 178,
-   "LTE 2600": 82,
-   "LTE 700": 98,
-   "LTE 800": 176,
+   "LTE 2600": 84,
+   "LTE 700": 102,
+   "LTE 800": 177,
    "UMTS 900": 183
   }
  },
- "other_holders": 16,
+ "other_holders": 15,
  "note": "stations (distinct STA_NM_ANFR) per operator and system; a system with 100 stations or more is on air nationally"
 }
