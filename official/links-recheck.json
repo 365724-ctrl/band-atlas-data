@@ -1,0 +1,1198 @@
+{
+ "note": "Source links that the site’s own weekly check could not open from its server (2026-12-22). tools/recheck_links.py opens each one from here, tries possible new addresses of the same document, and asks the Internet Archive for a copy.",
+ "items": [
+  {
+   "id": "emf-cy-cyta-2020",
+   "ids": [
+    "emf-cy-cyta-2020"
+   ],
+   "url": "http://www.emf.mcw.gov.cy/emf/metrisi_cellular.php?telco=cyta&station=Cyta_NIC_0313",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "mise-gara-5g-2018",
+   "ids": [
+    "mise-gara-5g-2018"
+   ],
+   "url": "http://www.sviluppoeconomico.gov.it/index.php/it/per-i-media/comunicati-stampa/it/194-comunicati-stampa/2038666-gara-5g",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "tcra-regulator-2018",
+   "ids": [
+    "tcra-regulator-2018"
+   ],
+   "url": "https://address.tcra.go.tz/download/sw-1619109825-July%20-%20September%202018%20Edition.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "pna-mislatel-2019",
+   "ids": [
+    "pna-mislatel-2019"
+   ],
+   "url": "https://alpha.pna.gov.ph/articles/1072403",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://www.pna.gov.ph/articles/1072403"
+   ]
+  },
+  {
+   "id": "altan-redes",
+   "ids": [
+    "altan-redes"
+   ],
+   "url": "https://altanredes.com/en/?p=1992",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://altanredes.com/en/",
+    "https://www.altanredes.com/"
+   ]
+  },
+  {
+   "id": "bnetza-auction2019",
+   "ids": [
+    "bnetza-auction2019",
+    "de-bnetza-auction-2019"
+   ],
+   "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2019/20190612_spectrumauctionends.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2019/20190612_spectrumauctionends.html",
+    "https://www.bundesnetzagentur.de/EN/Areas/Telecommunications/FrequencyManagement/ElectronicCommunicationsServices/MobileBroadbandProject2018/project2018_node.html"
+   ]
+  },
+  {
+   "id": "capacity-eand",
+   "ids": [
+    "capacity-eand"
+   ],
+   "url": "https://capacitymedia.com/article/29ot6cjix0v82lu8ppbls/news/etisalat-reveals-first-lte-a-network-for-uae",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "capacity-il",
+   "ids": [
+    "capacity-il"
+   ],
+   "url": "https://capacitymedia.com/article/29ot6yez83ccbe5yq73ls/news/israel-awards-1800mhz-band-for-4g",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "capacity-cosmote-3g-2021",
+   "ids": [
+    "capacity-cosmote-3g-2021"
+   ],
+   "url": "https://capacitymedia.com/articles/3828277/swisscom-turns-off-2g-as-cosmote-plans-to-turn-off-3g",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "cellesim-az-2026",
+   "ids": [
+    "cellesim-az-2026"
+   ],
+   "url": "https://cellesim.com/en/blog/azerbaijan-esim-2026-baku-veri-rehberi",
+   "server_said": "HTTP 410",
+   "candidates": []
+  },
+  {
+   "id": "cellesim-ge-2026",
+   "ids": [
+    "cellesim-ge-2026"
+   ],
+   "url": "https://cellesim.com/ru/blog/rouming-v-gruzii-2026-sravnenie-esim-mestnyh-simok-skorosti",
+   "server_said": "HTTP 410",
+   "candidates": []
+  },
+  {
+   "id": "dc-vivo-2g",
+   "ids": [
+    "dc-vivo-2g"
+   ],
+   "url": "https://diariodocomercio.com.br/mix/?p=53510",
+   "server_said": "HTTP 410",
+   "candidates": []
+  },
+  {
+   "id": "eds-m7350",
+   "ids": [
+    "eds-m7350"
+   ],
+   "url": "https://edshop.edsystem.cz/tp-link-m7350-prenosny-router-4g-lte/product-537443",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "kr-msit-2025-reallocation",
+   "ids": [
+    "kr-msit-2025-reallocation"
+   ],
+   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=274663&topic=P",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "emf-cy-epic",
+   "ids": [
+    "emf-cy-epic"
+   ],
+   "url": "https://emf.mcw.gov.cy/emf/?page=emfmeasurements&station=Epic_LCA_044&telco=epic&type=cellular_view",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "emf-cy-primetel-2023",
+   "ids": [
+    "emf-cy-primetel-2023"
+   ],
+   "url": "https://emf.mcw.gov.cy/emf/?page=emfmeasurements&station=Primetel_LIM_036&telco=primetel&type=cellular_view",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "q-eg25g",
+   "ids": [
+    "q-eg25g"
+   ],
+   "url": "https://enpanel.quectel.com/wp-content/uploads/2021/03/Quectel_EG25-G_LTE_Standard_Specification_V1.6-1.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://www.quectel.com/content/uploads/2021/03/Quectel_EG25-G_Hardware_Design_V1.6.pdf",
+    "https://www.quectel.com/blog/document/lte-eg25-g/",
+    "https://www.quectel.com/product/lte-eg25-g/"
+   ]
+  },
+  {
+   "id": "quectel-eg060k-spec14",
+   "ids": [
+    "quectel-eg060k-spec14"
+   ],
+   "url": "https://enpanel.quectel.com/wp-content/uploads/2022/08/Quectel_EG060K_Series_LTE-A_Specification_V1.4.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lte-a-eg060k-series/",
+    "https://quectel.com.cn/wp-content/uploads/2022/08/Quectel_EG060K系列_LTE-A_模块产品规格书_V1.4.pdf",
+    "https://www.quectel.com/product/lte-a-eg060k-series/"
+   ]
+  },
+  {
+   "id": "verizon-laa-2017",
+   "ids": [
+    "verizon-laa-2017"
+   ],
+   "url": "https://espanol2.verizon.com/about/node/909891",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.verizon.com/about/news/verizon-ericsson-and-qualcomm-technologies-achieve-gigabit-class-lte",
+    "https://www.verizon.com/about/node/909891"
+   ]
+  },
+  {
+   "id": "telkom-pr-lte2300-2013",
+   "ids": [
+    "telkom-pr-lte2300-2013"
+   ],
+   "url": "https://group.telkom.co.za/about_us/mediacentre/2013/article1204.shtml",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://group.telkom.co.za/",
+    "https://www.telkom.co.za/about_us/mediacentre/2013/article1201.shtml"
+   ]
+  },
+  {
+   "id": "polsat-5g-tdd-2020",
+   "ids": [
+    "polsat-5g-tdd-2020"
+   ],
+   "url": "https://grupapolsatplus.pl/en/print/6505",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "fibocom-fm350-ds",
+   "ids": [
+    "fibocom-fm350-ds"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/3092031827507637237",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.fibocom.com/en/products/5G-FM350-GL.html",
+    "https://www.fibocom.com/en/Products/info_itemid_1236.html",
+    "https://www.fibocom.com/en/product/FM350-GL.html"
+   ]
+  },
+  {
+   "id": "q-bg770a",
+   "ids": [
+    "q-bg770a"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/3231976866605087895",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lpwa-bg770a-gl-cat-m1-nb1-nb2/",
+    "https://www.quectel.com/blog/document/lpwa-bg770a-gl/",
+    "https://www.quectel.com/product/lpwa-bg770a-gl-cat-m1-nb1-nb2/",
+    "https://www.quectel.com/product/lpwa-bg770a-gl/"
+   ]
+  },
+  {
+   "id": "simcom-sim7672g-spec",
+   "ids": [
+    "simcom-sim7672g-spec"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/3775686650482665951",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/SIM7672.html",
+    "https://www.simcom.com/product/SIM7672.html",
+    "https://en.simcom.com/product/SIM7672G.html"
+   ]
+  },
+  {
+   "id": "quectel-eg065k-spec13",
+   "ids": [
+    "quectel-eg065k-spec13"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/3877701675043819805/Quectel_EG065K_Series_LTE-A_Specification_V1.3(2).pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lte-a-eg065k-series/",
+    "https://www.quectel.com/content/uploads/2024/02/Quectel_EG065K_Series_Hardware_Design_V1.0.pdf",
+    "https://www.quectel.com/product/lte-a-eg065k-series/"
+   ]
+  },
+  {
+   "id": "quectel-eg95-spec22",
+   "ids": [
+    "quectel-eg95-spec22"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/4446935477914620203/Quectel_EG95_Series_LTE_Standard_Specification_V2.2.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lte-eg95-series/",
+    "https://www.quectel.com/product/lte-eg95-series/",
+    "https://www.quectel.com/?p=22431"
+   ]
+  },
+  {
+   "id": "simcom-a7683e-spec",
+   "ids": [
+    "simcom-a7683e-spec"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/5140381792435127652",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/A7683E.html",
+    "https://www.simcom.com/product/A7683E.html"
+   ]
+  },
+  {
+   "id": "ublox-lara-l6-summary",
+   "ids": [
+    "ublox-lara-l6-summary"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/5198816129892379908/LARA-L6_ProductSummary_UBX-21043811.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.u-blox.com/en/product/lara-l6-series",
+    "https://www.mouser.com/datasheet/2/1025/LARA_L6_DataSheet_UBX_21047783-3180540.pdf"
+   ]
+  },
+  {
+   "id": "dt-ec25-var",
+   "ids": [
+    "dt-ec25-var"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/6810929931338552603",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "q-bg95",
+   "ids": [
+    "q-bg95"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/7810264271095923429",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lpwa-bg95-cat-m1-nb2-egprs-series/",
+    "https://www.quectel.com/blog/document/lpwa-bg95-cat-m1-nb2-egprs/",
+    "https://www.quectel.com/product/lpwa-bg95-cat-m1-nb2-egprs/",
+    "https://www.quectel.com/product/lpwa-bg95-cat-m1-nb2-egprs-series/"
+   ]
+  },
+  {
+   "id": "q-ec25",
+   "ids": [
+    "q-ec25"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/981422293622845088",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lte-ec25-series/",
+    "https://www.quectel.com/product/lte-ec25-series/"
+   ]
+  },
+  {
+   "id": "bo-mo-despacho-160-2015",
+   "ids": [
+    "bo-mo-despacho-160-2015"
+   ],
+   "url": "https://images.io.gov.mo/bo/i/2015/25/despce-160-2015.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://bo.io.gov.mo/bo/i/2015/25/despce_cn.asp",
+    "https://bo.dsaj.gov.mo/bo/i/2015/25/despce_cn.asp"
+   ]
+  },
+  {
+   "id": "bo-mo-despacho-161-2015",
+   "ids": [
+    "bo-mo-despacho-161-2015"
+   ],
+   "url": "https://images.io.gov.mo/bo/i/2015/25/despce-161-2015.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "bo-mo-despacho-163-2015",
+   "ids": [
+    "bo-mo-despacho-163-2015"
+   ],
+   "url": "https://images.io.gov.mo/bo/i/2015/25/despce-163-2015.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "ub-sara-r4-ds",
+   "ids": [
+    "ub-sara-r4-ds"
+   ],
+   "url": "https://incremental-content.u-blox.com/sites/default/files/SARA-R4_DataSheet_UBX-16024152.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.u-blox.com/en/product/sara-r4-series",
+    "https://www.u-blox.com/en/product/sara-r42-series",
+    "https://content.u-blox.com/sites/default/files/SARA-R4_DataSheet_UBX-16024152.pdf",
+    "https://cdn.sparkfun.com/assets/c/e/e/b/d/SARA-R4_DataSheet_UBX-16024152.pdf"
+   ]
+  },
+  {
+   "id": "msd-at",
+   "ids": [
+    "msd-at"
+   ],
+   "url": "https://mastdatabase.co.uk/at/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-au",
+   "ids": [
+    "msd-au"
+   ],
+   "url": "https://mastdatabase.co.uk/au/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-it",
+   "ids": [
+    "msd-it"
+   ],
+   "url": "https://mastdatabase.co.uk/it/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-kr",
+   "ids": [
+    "msd-kr"
+   ],
+   "url": "https://mastdatabase.co.uk/kr/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-lt",
+   "ids": [
+    "msd-lt"
+   ],
+   "url": "https://mastdatabase.co.uk/lt/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-lv",
+   "ids": [
+    "msd-lv"
+   ],
+   "url": "https://mastdatabase.co.uk/lv/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-pt",
+   "ids": [
+    "msd-pt"
+   ],
+   "url": "https://mastdatabase.co.uk/pt/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-ru",
+   "ids": [
+    "msd-ru"
+   ],
+   "url": "https://mastdatabase.co.uk/ru/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "msd-tt",
+   "ids": [
+    "msd-tt"
+   ],
+   "url": "https://mastdatabase.co.uk/tt/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "sequans-gm02s-pb",
+   "ids": [
+    "sequans-gm02s-pb"
+   ],
+   "url": "https://sequans.com/wp-content/uploads/2025/02/PI-GM02S-12-20250124_WEB.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://sequans.com/products/gm02s/",
+    "https://sequans.com/products/monarch-2-gm02s/",
+    "https://sequans.com/monarch-2-gm02s/"
+   ]
+  },
+  {
+   "id": "sequans-gm02s-pb13",
+   "ids": [
+    "sequans-gm02s-pb13"
+   ],
+   "url": "https://sequans.com/wp-content/uploads/2025/07/PI-GM02S-13-20250630_WEB.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "digicel-bb-help",
+   "ids": [
+    "digicel-bb-help"
+   ],
+   "url": "https://shop.digicelgroup.com/bb/help",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://www.digicelgroup.com/bb/en/help",
+    "https://www.digicelgroup.com/bb/en/support.html"
+   ]
+  },
+  {
+   "id": "telit-fe910c04-pb",
+   "ids": [
+    "telit-fe910c04-pb"
+   ],
+   "url": "https://telit.com/wp-content/uploads/2025/04/TC_FE910C04_Product_Brief.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.telit.com/devices/fe910c04/",
+    "https://www.telit.com/devices/fe910c04-redcap/",
+    "https://www.telit.com/devices/fe910c04-series/"
+   ]
+  },
+  {
+   "id": "telkom-pr-lte2300-2013b",
+   "ids": [
+    "telkom-pr-lte2300-2013b"
+   ],
+   "url": "https://telkom.co.za/about_us/mediacentre/2013/article1201.shtml",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "telegeography-ca-aws3-2015",
+   "ids": [
+    "telegeography-ca-aws3-2015"
+   ],
+   "url": "https://telnetnetworks.ca/about-telnet-networks/telnet-blog/entry/telus-bell-mop-up-residual-aws-3-licences-in-prairies.html?format=amp",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "tn-rut955-flyer",
+   "ids": [
+    "tn-rut955-flyer"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2022/12/639ae8e7c85821-60458654/rut955-flyer-2022-v10.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rut955",
+    "https://wiki.teltonika-networks.com/view/RUT955_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rutx09-ds",
+   "ids": [
+    "tn-rutx09-ds"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2023/01/63b7f7745a32a6-87050095/datasheet/723478-rutx09-datasheet-2024-v10.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rutx09",
+    "https://wiki.teltonika-networks.com/view/RUTX09_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rut200-ds",
+   "ids": [
+    "tn-rut200-ds"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2023/01/63b7fa7f395305-62244026/datasheet/rut200-datasheet-2023-v10.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rut200",
+    "https://wiki.teltonika-networks.com/view/RUT200_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rut950-ds",
+   "ids": [
+    "tn-rut950-ds"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2023/01/63b7fbe20d9ae7-47483573/614277-rut950-datasheet-2023-v10.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rut950",
+    "https://wiki.teltonika-networks.com/view/RUT950_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rut241-flyer",
+   "ids": [
+    "tn-rut241-flyer"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2024/06/667aa67385e600-84379338/data-and-flyer/rut241-flyer-2025-v15.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rut241",
+    "https://wiki.teltonika-networks.com/view/RUT241_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rut951-page",
+   "ids": [
+    "tn-rut951-page"
+   ],
+   "url": "https://teltonika-networks.com/th/product/rut951",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rut951",
+    "https://wiki.teltonika-networks.com/view/RUT951_Product_Code"
+   ]
+  },
+  {
+   "id": "tn-rutx09-page",
+   "ids": [
+    "tn-rutx09-page"
+   ],
+   "url": "https://teltonika-networks.com/th/product/rutx09",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "q-rm520n",
+   "ids": [
+    "q-rm520n"
+   ],
+   "url": "https://testhardware.iot.telekom.com/Document/1136996740329178163/Quectel_RM520N-GL_5G_Specification_V1.0.0_Preliminary_20220308.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://www.quectel.com/blog/document/5g-rm520n-series/",
+    "https://www.quectel.com/blog/document/5g-rm520n-gl/",
+    "https://www.quectel.com/product/5g-rm520n-series/"
+   ]
+  },
+  {
+   "id": "dt-5g-roam",
+   "ids": [
+    "dt-5g-roam"
+   ],
+   "url": "https://testhardware.iot.telekom.com/LoadDocument/5965643447777626880/DT%205G%20Service%20Footprint.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "traficom-fi-2ghz",
+   "ids": [
+    "traficom-fi-2ghz",
+    "traficom-fi-900",
+    "traficom-fi-licences"
+   ],
+   "url": "https://traficom.fi/en/communications/radio-licences-and-frequencies/frequencies-and-license-holders-public-mobile",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.traficom.fi/en/communications/radio-licences-and-frequencies/frequency-planning-and-use/frequencies-and-license",
+    "https://traficom.fi/en/communications/communications-networks/frequencies-and-license-holders-public-mobile-networks"
+   ]
+  },
+  {
+   "id": "dtac-blog-roaming-2023",
+   "ids": [
+    "dtac-blog-roaming-2023"
+   ],
+   "url": "https://trueblog.dtac.co.th/blog/en/network-roaming-services",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "ubb-e5577",
+   "ids": [
+    "ubb-e5577"
+   ],
+   "url": "https://ubbthreads.com/store/item/HUAWEI-E5577-320-4G-Mobile-WiFi-Black-LTE-Cat4-150Mbps-50Mbps-E5577-320-B_325236809041.html",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "abc-py-aws-2015",
+   "ids": [
+    "abc-py-aws-2015"
+   ],
+   "url": "https://www.abc.com.py/edicion-impresa/economia/paraguay-esta-rezagado-en-cesion-de-bandas-para-4g-1439328.html",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "arcotel-topes-2023",
+   "ids": [
+    "arcotel-topes-2023"
+   ],
+   "url": "https://www.arcotel.gob.ec/wp-content/uploads/2023/10/Informe-Cumplimiento-Audiencias-P%C3%BAblicas-Topes-de-Espectro-24-oct-2023_sf.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "bakom-auction-2019",
+   "ids": [
+    "bakom-auction-2019"
+   ],
+   "url": "https://www.bakom.admin.ch/bakom/en/home/frequenzen-antennen/vergabe-der-mobilfunkfrequenzen/startschuss-neuvergabe-mobilfunkfrequenzen.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.bakom.admin.ch/en/award-of-new-mobile-radio-frequencies",
+    "https://www.bakom.admin.ch/bakom/en/homepage/frequencies-and-antennas/award-of-mobile-radio-frequencies.html",
+    "https://www.news.admin.ch/en/nsb?id=73916"
+   ]
+  },
+  {
+   "id": "capacity-ntel-2016",
+   "ids": [
+    "capacity-ntel-2016"
+   ],
+   "url": "https://www.capacitymedia.com/articles/3543371/Ntel-to-launch-LTE-services-this-week",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "capacity-mtn-26-2016",
+   "ids": [
+    "capacity-mtn-26-2016"
+   ],
+   "url": "https://www.capacitymedia.com/articles/3566416/mtn-plans-nigerian-lte-after-26ghz-auction-win",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "capacity-alfa-2016",
+   "ids": [
+    "capacity-alfa-2016"
+   ],
+   "url": "https://www.capacitymedia.com/articles/3575635/alfa-and-nokia-launch-first-4g-lte-a-network-in-lebanon",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "capacity-kcell-lte-2016",
+   "ids": [
+    "capacity-kcell-lte-2016"
+   ],
+   "url": "https://www.capacitymedia.com/articles/3582057/kcell-launches-lte-and-announces-network-sharing-with-beeline",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "esccom-imt-bandplan-2017",
+   "ids": [
+    "esccom-imt-bandplan-2017"
+   ],
+   "url": "https://www.esccom.org.sz/publications/notices/docs/GENERAL-NOTICE-NUMBER-13-IMT-Band-Plan-and-Roadmap-Consultation-v2.17.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "gcf-e3372h320",
+   "ids": [
+    "gcf-e3372h320"
+   ],
+   "url": "https://www.globalcertificationforum.org/pub_product/8575.html",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "movicel-gsma-pr-2012",
+   "ids": [
+    "movicel-gsma-pr-2012"
+   ],
+   "url": "https://www.gsma.com/membership/resources/movicel-commercializes-africas-first-lte-fdd-1-8ghz-network/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "ibc-kg-o-2018",
+   "ids": [
+    "ibc-kg-o-2018"
+   ],
+   "url": "https://www.ibc.kg/en/news/ibc/3137_meet_new_ibc_members_mobile_operator_o_llc_quotnur_telecomquot",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "impo-decreto-155-2017",
+   "ids": [
+    "impo-decreto-155-2017"
+   ],
+   "url": "https://www.impo.com.uy/bases/decretos-originales/155-2017",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://impo.com.uy/bases/decretos-originales/155-2017",
+    "https://www.impo.com.uy/bases/decretos/155-2017"
+   ]
+  },
+  {
+   "id": "livedigi-bz-bands",
+   "ids": [
+    "livedigi-bz-bands"
+   ],
+   "url": "https://www.livedigi.com/esim-device-compatibility",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.livedigi.com/device-compatibility",
+    "https://www.livedigi.com/esim",
+    "https://www.livedigi.com/"
+   ]
+  },
+  {
+   "id": "looptonga-digicel-4g",
+   "ids": [
+    "looptonga-digicel-4g"
+   ],
+   "url": "https://www.looptonga.com/node/69876",
+   "server_said": "domain does not resolve",
+   "candidates": [
+    "https://looptonga.com/node/69876"
+   ]
+  },
+  {
+   "id": "ooredoo-om-national-roaming-2021",
+   "ids": [
+    "ooredoo-om-national-roaming-2021"
+   ],
+   "url": "https://www.ooredoo.om/wp-content/uploads/wholesale_b2b/vodafone/ANNEXB-12-National-Roaming-Services-new.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "ourtelekom-sb-4g",
+   "ids": [
+    "ourtelekom-sb-4g"
+   ],
+   "url": "https://www.ourtelekom.com.sb/products-xj47da/mobile/mobile-internet2/4g/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "simcom-sim7600h-pcie-spec",
+   "ids": [
+    "simcom-sim7600h-pcie-spec"
+   ],
+   "url": "https://www.promelec.ru/fs/sources/98/94/73/f4/47f94caf615e8e4d292372ba.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/SIM7600X-H-PCIE.html",
+    "https://en.simcom.com/product/SIM7600X-H-M2.html",
+    "https://en.simcom.com/product/SIM7600X-H.html",
+    "https://en.simcom.com/product/SIM7600X-PCIE.html"
+   ]
+  },
+  {
+   "id": "ptcrb-10",
+   "ids": [
+    "ptcrb-10"
+   ],
+   "url": "https://www.ptcrb.com/wp-content/uploads/2021/12/10_Steps_to_PTCRB_Cert_for_Cell_Enabled_IoT_Devices-V2.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.ptcrb.com/certification-program/",
+    "https://www.ptcrb.com/"
+   ]
+  },
+  {
+   "id": "quectel-rm502q-pr",
+   "ids": [
+    "quectel-rm502q-pr"
+   ],
+   "url": "https://www.quectel.com/?p=42018",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/5g-rm502q-ae/",
+    "https://www.quectel.com/product/5g-rm502q-ae/",
+    "https://www.quectel.com/product/5g-rm50xq-series/"
+   ]
+  },
+  {
+   "id": "rcr-entel-bo-2012",
+   "ids": [
+    "rcr-entel-bo-2012"
+   ],
+   "url": "https://www.rcrwireless.com/20121226/americas/bolivias-entel-steps-lte-700-mhz-band-2/amp",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "simcom-a7602e-h-page",
+   "ids": [
+    "simcom-a7602e-h-page"
+   ],
+   "url": "https://www.simcom.com/product/A7602E-H.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/A7602E-H.html",
+    "https://en.simcom.com/product/A7602X-H.html",
+    "https://en.simcom.com/product/A7602.html"
+   ]
+  },
+  {
+   "id": "simcom-a7606e-h-page",
+   "ids": [
+    "simcom-a7606e-h-page"
+   ],
+   "url": "https://www.simcom.com/product/A7606E-H.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/A7606E-H.html",
+    "https://en.simcom.com/product/A7606X-H.html",
+    "https://en.simcom.com/product/A7606.html"
+   ]
+  },
+  {
+   "id": "simcom-sim7022",
+   "ids": [
+    "simcom-sim7022"
+   ],
+   "url": "https://www.simcom.com/product/SIM7022.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/SIM7022.html",
+    "https://www.simcom.com/product/SIM7022.html"
+   ]
+  },
+  {
+   "id": "tcra-imt-auction-results-2022",
+   "ids": [
+    "tcra-imt-auction-results-2022"
+   ],
+   "url": "https://www.tcra.go.tz/uploads/text-editor/files/Public%20Notice%20Auction%20Result%20(1)%20pdf_1665554653.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "tutela-cl-2019",
+   "ids": [
+    "tutela-cl-2019"
+   ],
+   "url": "https://www.tutela.com/blog/keeping-up-with-lte-in-chile",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "be-bipt-5g-2022",
+   "ids": [
+    "be-bipt-5g-2022"
+   ],
+   "url": "https://bipt.be/consumers/publication/radio-spectrum-auction-brings-in-1.2-billion-euro",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.bipt.be/consumers/publication/radio-spectrum-auction-brings-in-1.2-billion-euro",
+    "https://www.bipt.be/operators/publication/radio-spectrum-auction-brings-in-1.2-billion-euro"
+   ]
+  },
+  {
+   "id": "hw-p40lite5g-specs-uk",
+   "ids": [
+    "hw-p40lite5g-specs-uk"
+   ],
+   "url": "https://consumer.huawei.com/uk/phones/p40-lite-5g/specs",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://consumer.huawei.com/en/phones/p40-lite-5g/specs/",
+    "https://consumer.huawei.com/ie-en/phones/p40-lite-5g/specs/",
+    "https://consumer.huawei.com/de/phones/p40-lite-5g/specs/",
+    "https://consumer.huawei.com/za/phones/p40-lite-5g/specs/"
+   ]
+  },
+  {
+   "id": "ub-lara-r2-summary",
+   "ids": [
+    "ub-lara-r2-summary"
+   ],
+   "url": "https://content.u-blox.com/sites/default/files/LARA-R2_ProductSummary_(UBX-15022128).pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.u-blox.com/en/product/lara-r2-series",
+    "https://content.u-blox.com/sites/default/files/documents/LARA-R2_DataSheet_UBX-16005783.pdf"
+   ]
+  },
+  {
+   "id": "q-bc66-spec",
+   "ids": [
+    "q-bc66-spec"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/1231270304667357323",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.quectel.com/blog/document/lpwa-bc66-nb1-nb2/",
+    "https://www.quectel.com/product/lpwa-bc66-nb1-nb2/",
+    "https://www.quectel.com/product/lpwa-bc66-nb2/",
+    "https://www.quectel.com/product/lpwa-nb-iot-bc66/"
+   ]
+  },
+  {
+   "id": "ub-sara-n2-summary",
+   "ids": [
+    "ub-sara-n2-summary"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/1492918501702755359",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.u-blox.com/en/product/sara-n2-series",
+    "https://content.u-blox.com/sites/default/files/SARA-N2_ProductSummary_UBX-16014015.pdf"
+   ]
+  },
+  {
+   "id": "tn-trb500-ds",
+   "ids": [
+    "tn-trb500-ds"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/7129580476168717052",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/gateways/trb500",
+    "https://wiki.teltonika-networks.com/view/TRB500_Product_Code"
+   ]
+  },
+  {
+   "id": "sc-sim7020-spec",
+   "ids": [
+    "sc-sim7020-spec"
+   ],
+   "url": "https://hardware.iot.telekom.com/Document/9005005201279798985",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://en.simcom.com/product/SIM7020X.html",
+    "https://en.simcom.com/product/SIM7020.html",
+    "https://en.simcom.com/product/SIM7020E.html",
+    "https://en.simcom.com/product/SIM7020G.html"
+   ]
+  },
+  {
+   "id": "fibocom-l860-ds",
+   "ids": [
+    "fibocom-l860-ds"
+   ],
+   "url": "https://iecho.cc/2023/10/20/Convert-eSIM-to-physical-SIM/fibocom_l860gl_datasheet_v1.0.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.fibocom.com/en/products/LTE-A-L860-GL.html",
+    "https://www.fibocom.com/en/product/L860-GL.html"
+   ]
+  },
+  {
+   "id": "ub-lena-r8-summary",
+   "ids": [
+    "ub-lena-r8-summary"
+   ],
+   "url": "https://incremental-content.u-blox.com/sites/default/files/LENA-R8_ProductSummary_UBX-21049781.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.u-blox.com/en/product/lena-r8-series",
+    "https://content.u-blox.com/sites/default/files/documents/LENA-R8_DataSheet_UBX-22003110.pdf"
+   ]
+  },
+  {
+   "id": "msd-ee",
+   "ids": [
+    "msd-ee"
+   ],
+   "url": "https://mastdatabase.co.uk/ee/arfcn-list/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "es-mintd-700-2021",
+   "ids": [
+    "es-mintd-700-2021"
+   ],
+   "url": "https://television.digital.gob.es/ayuda-ciudadano/sala-prensa/Documents/210721_np_%20subasta_700_Mhz.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://avance.digital.gob.es/ayuda-ciudadano/sala-prensa/Documents/210721_np_%20subasta_700_Mhz.pdf",
+    "https://avancedigital.mineco.gob.es/ayuda-ciudadano/sala-prensa/Documents/210721_np_%20subasta_700_Mhz.pdf"
+   ]
+  },
+  {
+   "id": "tn-rutc50-ds",
+   "ids": [
+    "tn-rutc50-ds"
+   ],
+   "url": "https://teltonika-networks.com/cdn/products/2024/03/65e573928e5f58-11603758/datasheet-pdf/rutc50-datasheet-v13.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://teltonika-networks.com/products/routers/rutc50",
+    "https://wiki.teltonika-networks.com/view/RUTC50_Product_Code"
+   ]
+  },
+  {
+   "id": "fibocom-fg150-page",
+   "ids": [
+    "fibocom-fg150-page"
+   ],
+   "url": "https://www.fibocom.com/en/products/-FG150-AE.html",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.fibocom.com/en/products/5G-FG150-AE.html",
+    "https://www.fibocom.com/en/products/5G-FG150.html",
+    "https://www.fibocom.com/en/product/FG150.html"
+   ]
+  },
+  {
+   "id": "it-mimit-bando-5g",
+   "ids": [
+    "it-mimit-bando-5g"
+   ],
+   "url": "https://www.mimit.gov.it/it/comunicazioni/servizi-alle-imprese/tecnologia-5g/bando-5g",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "ocuk-m7450",
+   "ids": [
+    "ocuk-m7450"
+   ],
+   "url": "https://www.overclockers.co.uk/tp-link-300mbps-wireless-n-4g-lte-router/NET-TPL-00890.html",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "sk-telecompaper-sa-2026",
+   "ids": [
+    "sk-telecompaper-sa-2026"
+   ],
+   "url": "https://www.pulse.bot/telecom/news/slovak-operators-prepare-to-make-5g-sa-available-to-all-customers-eventually-74c60fb8-b815-4a61-9600-9c162d87375e/",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "jp-kddi-2022-freq-layout",
+   "ids": [
+    "jp-kddi-2022-freq-layout"
+   ],
+   "url": "https://KDDI.com/extlib/files/corporate/teletora/pdf/kddi_toranomaki2022_part4_05.pdf",
+   "server_said": "HTTP 404",
+   "candidates": [
+    "https://www.kddi.com/extlib/files/corporate/teletora/pdf/kddi_toranomaki2022_part4_05.pdf"
+   ]
+  },
+  {
+   "id": "arme-cv-delib20-2023",
+   "ids": [
+    "arme-cv-delib20-2023"
+   ],
+   "url": "https://boe.incv.cv/Bulletins/Download/5501",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "techjunction-et-saf",
+   "ids": [
+    "techjunction-et-saf"
+   ],
+   "url": "https://techjunction.co/guide-to-safaricom-ethiopia-ussd-codes-data-balance-m-pesa-loan-savings-voice-bundles-send-money-apn/amp/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "techjunction-az-azercell",
+   "ids": [
+    "techjunction-az-azercell"
+   ],
+   "url": "https://techjunction.co/ultimate-guide-to-azercell-telecom-llc-azerbaijan-ussd-code-mobile-money-apn/amp/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "techjunction-km-huri",
+   "ids": [
+    "techjunction-km-huri"
+   ],
+   "url": "https://techjunction.co/ultimate-guide-to-huri-comoros-ussd-check-own-number-mobile-money-pay-bills-apn/amp/",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "llv-bua-045-2021",
+   "ids": [
+    "llv-bua-045-2021"
+   ],
+   "url": "https://www.llv.li/files/srk/bua_045_2021_abanderung-des-umweltschutzgesetzes-usg.pdf",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "techbook-3g",
+   "ids": [
+    "techbook-3g"
+   ],
+   "url": "https://www.techbook.de/mobile/3g-abschaltung-telekom-vodafone-o2",
+   "server_said": "HTTP 404",
+   "candidates": []
+  },
+  {
+   "id": "asep-imt-2026",
+   "ids": [
+    "asep-imt-2026"
+   ],
+   "url": "https://terceroperador.asep.gob.pa/private/1604b42ba5fe8f",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  },
+  {
+   "id": "trc-jo-zain-mmr",
+   "ids": [
+    "trc-jo-zain-mmr"
+   ],
+   "url": "https://www.trc.gov.jo/EchoBusV3.0/SystemAssets/PDF/AR/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA/MarketReview/19626491-5daf-478b-ac6c-23d101129bf2_Zain%20%20Response%20to%20Mobile%20Market%20Review%20.pdf",
+   "server_said": "domain does not resolve",
+   "candidates": []
+  }
+ ]
+}

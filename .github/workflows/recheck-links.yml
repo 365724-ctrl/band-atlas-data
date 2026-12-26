@@ -1,0 +1,31 @@
+name: Recheck source links
+
+on:
+  push:
+    paths: ['official/links-recheck.json', 'tools/recheck_links.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recheck-links
+  cancel-in-progress: true
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - name: PDF text tool
+        run: sudo apt-get install -y -q poppler-utils >/dev/null 2>&1 || echo "::warning::no pdftotext"
+      - name: Open every link from here
+        run: python3 tools/recheck_links.py
+      - name: Commit the result
+        run: |
+          git config user.name "band-atlas-sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add official/links-recheck-result.json
+          git commit -m "Source links: second look of $(date -u +%F)" || exit 0
+          git pull --rebase -q && git push
