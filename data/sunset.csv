@@ -59,8 +59,8 @@ SA,stc-sa,3G,2022-Q4,off,stc-3g
 SA,zain-sa,3G,2024-01,off,powertec-zain
 SA,stc-sa,2G,2025-Q4,planned,stc-3g
 QA,,3G,2025-12-31,off,cra-3g
-IL,,2G,2025-12-31,off,partner-sunset
-IL,,3G,2025-12-31,off,partner-sunset
+IL,,2G,2026-05,off,il-zmanavir-2g-2026
+IL,,3G,2027-03,planned,il-3g-2027-report
 GB,ee,3G,2024,off,csl-uk
 GB,vodafone,3G,2024,off,csl-uk
 GB,three,3G,2025-11-27,off,ispreview-three-3g

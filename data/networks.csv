@@ -34,10 +34,10 @@ QA,vodafone-qa,Vodafone Qatar,Vodafone Qatar,unknown,,,none,,,unlisted,gsma-iot,
 KW,ooredoo-kw,Ooredoo Kuwait,Ooredoo Group,unknown,,,none,,,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,powertec-ooredoo-kw
 KW,zain-kw,Zain Kuwait,Zain Group,unknown,,,none,,,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,kimovil-kw
 KW,stc-kw,stc Kuwait,stc Group,yes,,gsa-redcap-2604,yes,,gsa-redcap-2604,unlisted,gsma-iot,unlisted,gsma-iot,none,,kimovil-kw,none,,kimovil-kw
-IL,partner-il,Partner,Partner Communications,yes,2026-05,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,yes,monogoto-lpwa,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
-IL,hot-il,HOT Mobile,HOT,unknown,,,none,,,yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,gsma-iot,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
-IL,cellcom-il,Cellcom,Cellcom Israel,yes,2024-12,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,unlisted,gsma-iot,off,2025-12-31,partner-sunset,off,2025-12-31,partner-sunset
-IL,pelephone-il,Pelephone,Bezeq,unknown,,,none,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa",never,,kimovil-il,off,2025-12-31,partner-sunset
+IL,partner-il,Partner,Partner Communications,yes,2026-05,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,yes,monogoto-lpwa,off,2026-05,il-zmanavir-2g-2026,ending,,"il-ynet-2g3g-2025,il-bezeq-2025-pr"
+IL,hot-il,HOT Mobile,HOT,unknown,,,none,,,yes,"monogoto-lpwa,thingsmobile-ltem",unlisted,gsma-iot,off,2026-05,"il-hot-2g-page,il-zmanavir-2g-2026",ending,,"il-ynet-2g3g-2025,il-bezeq-2025-pr"
+IL,cellcom-il,Cellcom,Cellcom Israel,yes,2024-12,il-gadgety-5gsa-2026,none,,,yes,monogoto-lpwa,unlisted,gsma-iot,off,2026-05,il-zmanavir-2g-2026,ending,,"il-ynet-2g3g-2025,il-bezeq-2025-pr"
+IL,pelephone-il,Pelephone,Bezeq,unknown,,,none,,,yes,"gsma-iot,monogoto-lpwa,thingsmobile-ltem",yes,"gsma-iot,monogoto-lpwa",never,,kimovil-il,ending,,"il-bezeq-2025-pr,il-pelephone-3g-page"
 CA,rogers-ca,Rogers,Rogers Communications,yes,2022-03,ca-rogers-sa-2022,yes,2026,"ca-rogers-redcap-2025,gsa-redcap-2609",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",none,,,off,2025,ms-3g-ca
 CA,bell-ca,Bell,BCE,yes,2026-03,"ca-bell-sa-2026,ca-ctv-bell-sa-2026",none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,ct-3g-ca
 CA,telus-ca,TELUS,TELUS,yes,2024-01,ca-telus-sa-2024,none,2026-09,"gsa-redcap-2604,gsa-redcap-2609,gsa-lr-2611",yes,"gsma-iot,monogoto-lpwa,lansitec-lpwa",unlisted,gsma-iot,none,,,planned,2027-03-01,telus-3g

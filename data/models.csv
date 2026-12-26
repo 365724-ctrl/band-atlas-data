@@ -1,8 +1,8 @@
 ﻿id,name,vendor,kind,category,region,lte_bands,nr_bands,umts_bands,gsm_mhz,sources
 e5576-320,Huawei E5576-320,Huawei,module,MiFi · Cat 4,,B1 B3 B7 B8 B20 B28 B38,,,,lteanb-e5576 mall-e5576 hw-e5576-320-pd
-e5577-320,Huawei E5577-320,Huawei,module,MiFi · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,vms-e5577 ubb-e5577 hw-e5577-320-pd
+e5577-320,Huawei E5577-320,Huawei,module,MiFi · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,vms-e5577 hw-e5577-320-pd
 m7350,TP-Link M7350,TP-Link,module,MiFi · Cat 4,,B1 B3 B7 B8 B20,,,,eds-m7350 tfg-m7350
-m7450,TP-Link M7450,TP-Link,module,MiFi · Cat 6,,B1 B3 B7 B8 B20 B38 B40 B41,,,,ocuk-m7450 eds-m7350 tpl-m7450-v1
+m7450,TP-Link M7450,TP-Link,module,MiFi · Cat 6,,B1 B3 B7 B8 B20 B38 B40 B41,,,,eds-m7350 tpl-m7450-v1
 rm520n-gl,Quectel RM520N-GL,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n70 n71 n75 n76 n77 n78 n79,,,q-rm520n sixfab-rm520n
 eg912u-gl,Quectel EG912U-GL,Quectel,module,Cat 1 bis,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B17 B18 B19 B20 B25 B26 B28 B34 B38 B39 B40 B41 B66,,,,q-eg912u qpy-eg912u
 bg77,Quectel BG77,Quectel,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,,q-bg-intro erf-bg77
@@ -30,8 +30,8 @@ fmc130-me3,Teltonika FMC130-ME3,Teltonika,module,Vehicle tracker · Cat 1,,B1 B3
 fmc130-mcib0,Teltonika FMC130-MCIB0,Teltonika,module,Vehicle tracker · Cat 1,,B1 B2 B3 B4 B5 B7 B8 B20 B28 B40,,,,tt-fmc130 tt-fmc130-ds
 ec25-af,Quectel EC25-AF,Quectel,module,Cat 4,,B2 B4 B5 B12 B13 B14 B66 B71,,,,q-ec25 mouser-ec25 erf-ec25af
 ec25-eux,Quectel EC25-EUX,Quectel,module,Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,,,q-ec25 mouser-ec25
-ec25-mx,Quectel EC25-MX,Quectel,module,Cat 4,,B2 B4 B5 B7 B28 B66,,,,dt-ec25-var mouser-ec25
-ec25-au,Quectel EC25-AU,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,,,dt-ec25-var mouser-ec25
+ec25-mx,Quectel EC25-MX,Quectel,module,Cat 4,,B2 B4 B5 B7 B28 B66,,,,mouser-ec25
+ec25-au,Quectel EC25-AU,Quectel,module,Cat 4,,B1 B2 B3 B4 B5 B7 B8 B28 B40,,,,q-ec25 mouser-ec25
 e3372h-320,Huawei E3372h-320,Huawei,module,Dongle · Cat 4,,B1 B3 B7 B8 B20 B28,,,,gcf-e3372h320 so-e3372h320
 usr-g771-e,USR IOT USR-G771-E,USR IOT,module,DTU · Cat 1,,B1 B3 B7 B8 B20 B28,,,,gt-g771e usr-g771e-ds
 usr-dr154-e,USR IOT USR-DR154-E,USR IOT,module,DTU · Cat 1,,B1 B3 B5 B7 B8 B20 B28,,,,usr-dr154-ds sos-dr154e
@@ -98,7 +98,7 @@ nrf9151,Nordic nRF9151,Nordic Semiconductor,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B
 sim7070g,SIMCom SIM7070G,SIMCom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B14 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,simcom-sim7070g-page
 ma510-gl,Fibocom MA510-GL,Fibocom,module,LTE-M / NB-IoT,,B1 B2 B3 B4 B5 B8 B12 B13 B18 B19 B20 B25 B26 B27 B28 B66 B71 B85,,,850/900/1800/1900,fibocom-ma510-page
 rm500q-gl,Quectel RM500Q-GL,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n66 n71 n77 n78 n79,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-5g-brochure
-rm502q-ae,Quectel RM502Q-AE,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n48 n66 n71 n77 n78 n79,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-5g-brochure quectel-rm502q-pr
+rm502q-ae,Quectel RM502Q-AE,Quectel,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n20 n25 n28 n38 n40 n41 n48 n66 n71 n77 n78 n79,B1/B2/B3/B4/B5/B6/B8/B19,,quectel-5g-brochure
 fm350-gl,Fibocom FM350-GL,Fibocom,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n20 n25 n28 n30 n38 n40 n41 n48 n66 n71 n77 n78 n79,B1/B2/B4/B5/B8,,fibocom-fm350-ds
 fg132-gl,Fibocom FG132-GL,Fibocom,module,5G RedCap,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B30 B34 B38 B39 B40 B41 B42 B43 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n30 n38 n40 n41 n48 n66 n70 n71 n77 n78,,,fibocom-fg132-page
 fn990a28,Telit Cinterion FN990A28,Telit Cinterion,module,5G Sub-6,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B14 B17 B18 B19 B20 B25 B26 B28 B29 B30 B32 B34 B38 B39 B40 B41 B42 B43 B46 B48 B66 B71,n1 n2 n3 n5 n7 n8 n12 n13 n14 n18 n20 n25 n26 n28 n29 n30 n38 n40 n41 n48 n66 n71 n75 n76 n77 n78 n79,,,telit-fn990-page
@@ -439,7 +439,7 @@ me909s-120,Huawei ME909s-120,Huawei,module,Cat 4,,B1 B2 B3 B5 B7 B8 B20,,B1/B2/B
 rutm50-3,Teltonika RUTM50 (3*****),Teltonika,module,Industrial router · 5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,tn-rutm50-ds
 rutm50-0,Teltonika RUTM50 (0*****),Teltonika,module,Industrial router · 5G Sub-6,,B2 B4 B5 B7 B12 B13 B14 B17 B25 B26 B29 B30 B38 B41 B42 B43 B48 B66 B71,n2 n5 n7 n12 n13 n14 n25 n26 n29 n30 n38 n41 n48 n66 n70 n71 n77 n78,,,tn-rutm50-ds
 rutc50,Teltonika RUTC50,Teltonika,module,Router · 5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n75 n76 n77 n78,B1/B5/B8,,tn-rutc50-ds
-trb500-0,Teltonika TRB500 (0*****),Teltonika,module,DTU / Gateway · 5G Sub-6,,B1 B3 B5 B7 B8 B20 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n38 n40 n41 n77 n78,B1/B8,,tn-trb500-ds
+trb500-0,Teltonika TRB500 (0*****),Teltonika,module,DTU / Gateway · 5G Sub-6,,B1 B3 B5 B7 B8 B20 B28 B32 B38 B40 B41 B42 B43,n1 n3 n5 n7 n8 n20 n28 n38 n40 n41 n77 n78,B1/B5/B8,,tn-trb500-ds
 rut956-2,Teltonika RUT956 (2*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B7 B8 B20 B28 B38 B40 B41,,B1/B8,900/1800,tn-rut956-ds
 rut956-1,Teltonika RUT956 (1*****),Teltonika,module,Industrial router · Cat 4,,B1 B3 B5 B7 B8 B20 B40,,B1/B5/B8,900/1800,tn-rut956-ds
 rut956-4,Teltonika RUT956 (4*****),Teltonika,module,Industrial router · Cat 4,,B1 B2 B3 B4 B5 B7 B8 B12 B13 B18 B19 B20 B25 B26 B28 B38 B39 B40 B41,,B1/B2/B4/B5/B6/B8/B19,850/900/1800/1900,tn-rut956-ds
